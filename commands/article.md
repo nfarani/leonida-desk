@@ -15,8 +15,10 @@ Use `.venv/bin/python` if `python` is not on PATH.
    plus `--angle "<one line>"` once you know the angle). This writes an evidence packet to
    `data/evidence/` and lists the stored sources with ids (s1, s2, ...).
 
-2. **Fetch and recheck the sources.** Open every source you intend to cite. If a page is blocked, try
-   once more with curl and a browser user agent; if it still fails, do not cite it. Mark what you
+2. **Fetch and recheck the sources.** Open every source you intend to cite with
+   `python scripts/read_source.py <url>`: it prints the page's own text (read it, not a summary) and
+   identifies itself honestly. Never disguise the request. If a site refuses it, do not cite that page.
+   Prefer the publisher's own URL over a news.google.com link. Mark what you
    opened: `python scripts/article.py opened <packet> s1 s4 ...`. Only stored sources may be cited.
    Never add a URL from memory.
 
