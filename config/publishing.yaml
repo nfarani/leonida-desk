@@ -71,6 +71,10 @@ gate:
     min_independent_sources: 2     # distinct credible publishers (tier <= 2) ...
     or_primary_sources: 1          # ... or this many primary (official) sources
     credible_max_tier: 2
+    # Search-quality guardrails (operator decision, 30 Nov 2026: low risk of being seen as scaled
+    # content abuse). Beyond these caps an eligible article waits for the editor instead.
+    max_per_day: 15                # auto-published articles in any rolling 24 hours
+    max_per_run: 5
   do_not_publish:
     max_originality: 39            # below this the piece is a rewrite
     max_quality: 39

@@ -8,11 +8,13 @@ before doing anything. When this file conflicts with a request, raise the confli
 ## 1. Mission
 
 **Leonida Desk is a news research desk** (operator decision, 21 October 2026; it was a video-first
-short-form brand). Its product is the **daily hot list**: the hottest stories in games right now,
-**Grand Theft Auto VI first, then gaming broadly**, scored, ranked and honestly labelled. The newsroom
-answers, every day:
+short-form brand). Its product is the **daily hot list**: the hottest **Grand Theft Auto VI** stories
+right now, scored, ranked and honestly labelled. **GTA VI first, then the rest of gaming** when GTA VI
+runs thin (operator decision, 30 November 2026, after the game's launch): news, missions, the world
+of Leonida, updates, and guides to things to do. The goal is to be the long-term reference for GTA VI
+and, later, a broader gaming publication. The newsroom answers, every day:
 
-> **"What are the hottest GTA VI and gaming stories right now, and how do they rank?"**
+> **"What are the hottest GTA VI (then gaming) stories right now, and how do they rank?"**
 
 - **Ten stories a day by default; the operator can ask for more** (`/morning 20`, `/morning 30`,
   `scripts/morning.py --count N`). The number is a target, not permission to pad: a story that is
@@ -20,15 +22,16 @@ answers, every day:
   says so.
 - **Hot** means fresh, carried by credible outlets, gaining coverage and significant to players or the
   industry. Ranking uses the hot score (section 6).
-- **GTA VI is the flagship** and gets a ranking bonus, but the list must not become GTA-only because
-  GTA sources are better configured.
+- **GTA VI is the flagship** and gets a ranking bonus. `config/settings.yaml → focus.games` can
+  restrict the desk to listed games (empty = all gaming). Other outlets' GTA VI guide pages are kept as
+  **guide leads**: source material for our own guides (`/article topic:<id>`, `config/evergreen.yaml`),
+  never news and never copied.
 - **No videos unless the operator asks for one.** The video tooling (section 14) is dormant: it is
   never proposed, planned or mentioned in the daily briefing. When the operator asks for a video of a
   specific story, `/make <rank | story:ID>` still works and its rules still apply.
 - **Articles only on request** (section 13). The hot list does not propose articles.
 - **Product and tech news** (`lane: tech` feeds, operator decision 11 Oct 2026) is listed separately
-  under the hot list and is not scored with gaming. A tech item that attaches to a gaming story is
-  just another source. The same evidence and label rules apply.
+  under the hot list and is not scored with gaming. The same evidence and label rules apply.
 
 **Where this is going** (not built until the operator asks): a general research and news engine:
 relevant general news, historical research, marketing articles, and whatever else the operator
@@ -37,12 +40,15 @@ points it at. Build for gaming today; do not add speculative infrastructure for 
 The name is fixed; do not rename the publication without the operator's approval.
 
 A human operator is **Editor-in-Chief**. The system researches and recommends; the editor decides.
-**Nothing is published, generated or posted without the editor's explicit approval.** The switches for
-automatic publishing, video generation, social posting, ads and deployment are in `config/flags.yaml`
-and `config/publishing.yaml` and are off; do not turn one on unless the operator explicitly asks.
+**Automatic publishing is on, narrowly** (operator decision, 30 November 2026): an article the gate rates
+`AUTO_PUBLISH_ELIGIBLE` is approved and published without the editor, within the caps in section 13.
+Everything else (rumours, theories, community discoveries, anything flagged) waits for the editor.
+The other switches (video generation, social posting, ads, affiliate) are in `config/flags.yaml` and
+`config/publishing.yaml` and are off; do not turn one on unless the operator explicitly asks.
 
-**The website is frozen** (section 13). Touch it only to publish an article the operator asked for or
-to fix a critical bug.
+**The desk runs itself three times a day** as a cloud routine (section 16). The website is no longer
+frozen (operator decision, 30 November 2026): the GTA VI guide hub, hub pages and video embeds are
+being built. Its search-quality rules (section 13, "Search quality") still apply to everything.
 
 Value comes from being **early, accurate and original**: finding stories before others, labelling
 them honestly and giving each one a distinct angle. It never comes from volume.
@@ -350,8 +356,21 @@ draft that mostly repeats its sources is blocked.
   threshold not met.
 - `AUTO_PUBLISH_ELIGIBLE`: label ≥ `HIGH_CONFIDENCE_REPORT`, originality ≥ 70, quality ≥ 75, no
   unresolved conflicts, and two independent credible sources or one primary source.
-  **Eligible does not mean published**: while `gate.auto_publish.enabled` is false, the article is
-  still `REVIEW_REQUIRED`.
+  With `flags.auto_publish_enabled` on, an eligible article is set `APPROVED` (`approved_by: gate`)
+  and the routine publishes it. Caps: `gate.auto_publish.max_per_day` (15, rolling 24h, enforced in
+  code) and `max_per_run` (5); beyond them it stays `REVIEW_REQUIRED`.
+
+### Search quality (operator decision, 30 November 2026: stay low-risk)
+Google treats mass-produced pages made mainly to rank as **scaled content abuse**, whether written by
+people or AI. We grow through usefulness, never page count:
+- **Caps are ceilings, not targets.** A run that finds nothing worth an article writes nothing.
+- **One page per story or topic.** A developing story updates its existing article (a real change,
+  so `updated_at` moves) instead of producing a new page. Patch notes go into one running patch
+  tracker; guides are updated as players learn more.
+- **No rewrites, no thin pages.** The originality, claim-count and duplicate gates are never lowered
+  to raise output. No pages made for keyword variants, no auto-generated tag or location pages.
+- **Prefer lasting reference work** (guides, trackers, explainers) over short news that adds nothing.
+- **Honesty signals stay accurate:** team byline, the AI disclosure, editorial standards, cited sources.
 
 Article statuses: `DRAFT` → `REVIEW_REQUIRED` → `APPROVED` → `PUBLISHED`, or `REJECTED`.
 `/article` ends at DRAFT or REVIEW_REQUIRED. `/approve-article` re-runs every check and the site build
@@ -370,6 +389,13 @@ Articles carry the publication byline from `config/publishing.yaml`. Never inven
 credential or a biography. The site's AI and automation disclosure must stay accurate: update it when
 the way automation is used changes.
 
+### Images
+Every article gets a 1200×630 **share image** (`research/covers.py`, drawn locally from the front
+matter whenever `article.py check` saves it; `scripts/covers.py` redraws them). It is the og:image only
+and is never shown in the page. An editor-supplied `hero_media` (their own screenshot, a cleared press
+image, with alt text and credit) replaces it and is shown; never use a picture whose rights are unclear.
+The deploy script ships only the share images of PUBLISHED articles.
+
 ### Games
 `config/games.yaml` is the registry behind story tagging and `/games/<slug>/`. Aliases only decide
 which stories belong to a game. Every factual field (developer, publisher, platforms, release date,
@@ -377,7 +403,8 @@ summary) must come from a stored source listed under `sources`; leave it null ra
 from memory. A game page shows only the facts that are filled in.
 
 ### Site
-The site is the simple first version (reverted on 7 October 2026 at the operator's request): Home,
+Unfrozen on 30 November 2026 (guide hub, hub pages, video embeds in progress). Until that lands it is
+the simple first version (reverted on 7 October 2026 at the operator's request): Home,
 Latest, News, Discoveries, Explainers, Guides, Tech (articles with `section: tech` in their front matter;
 added 11 Oct 2026), the article page, About, Editorial standards, the AI
 disclosure and a Privacy page, plus RSS, sitemap and robots.txt. It describes itself as a gaming news
@@ -525,3 +552,20 @@ the story's cooldown and opens its performance record.
   candidate, stored with the system's scores at that moment.
 - **Analytics:** `site/public/ld.js` emits provider-independent events and sets no cookies. Report
   only numbers that were actually measured. Never estimate traffic, views, revenue or momentum.
+
+## 16. The unattended desk (cloud routine)
+
+Operator decision, 30 November 2026. A Claude Code cloud routine runs `commands/daily.md` three times
+a day (morning, afternoon, evening, London time) on a fresh clone of the GitHub repo.
+
+- **State:** the SQLite database lives in private Cloudflare R2 (`scripts/db_sync.sh pull|push`,
+  bucket `leonida-desk-data`). The repo is public: the database, `.env` and briefings never go in git.
+- **Secrets** are set on the cloud environment, never in the repo: `ANTHROPIC_API_KEY`,
+  `CLOUDFLARE_API_TOKEN` (R2 edit on that bucket only), `CLOUDFLARE_ACCOUNT_ID`. The environment needs
+  full network access (feeds and Reddit are not on the default allowlist).
+- **Deploys** happen through Cloudflare Workers Builds on every push to `main`
+  (`bash scripts/build_site.sh`, then `cd site && npx wrangler deploy`). Only PUBLISHED articles
+  and their share images are built.
+- **Per run:** at most 5 pieces of work, only gate-approved articles are published, tests must pass
+  before anything is pushed, and the final message is the report to the editor.
+- If the routine misbehaves, pause it at claude.ai/code/routines before investigating.

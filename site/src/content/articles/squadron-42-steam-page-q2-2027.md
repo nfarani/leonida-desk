@@ -2,7 +2,11 @@
 story_id: 1239
 parent_event_id: null
 angle_id: steam-page-and-date
-hero_media: null
+hero_media:
+  src: /covers/squadron-42-steam-page-q2-2027.png
+  alt: 'Squadron 42 gets a Steam page and a Q2 2027 date: what that settles'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: 'Squadron 42 gets a Steam page and a Q2 2027 date: what that settles'

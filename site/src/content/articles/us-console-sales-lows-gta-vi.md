@@ -2,7 +2,11 @@
 story_id: 1195
 parent_event_id: null
 angle_id: us-hardware-numbers
-hero_media: null
+hero_media:
+  src: /covers/us-console-sales-lows-gta-vi.png
+  alt: US console sales are at record lows. Can GTA VI fix that?
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: US console sales are at record lows. Can GTA VI fix that?

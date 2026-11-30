@@ -33,7 +33,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
           </li>)}</ol>
         </aside>}
       </section>
-    : <p class="empty">Nothing has been published yet. Articles appear here only after an editor approves them.</p>}
+    : <p class="empty">Nothing has been published yet. Articles appear here once they pass our checks.</p>}
   {more.length > 0 && <section class="section">
     <div class="section-head"><h2>More stories</h2><a href="/latest/">See everything</a></div>
     <div class="grid">{more.slice(0, 6).map((a) => <ArticleCard article={a} />)}</div>

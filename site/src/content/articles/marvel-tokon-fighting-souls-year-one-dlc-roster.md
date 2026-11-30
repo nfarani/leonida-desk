@@ -2,7 +2,11 @@
 story_id: 1392
 parent_event_id: null
 angle_id: year-one-roster
-hero_media: null
+hero_media:
+  src: /covers/marvel-tokon-fighting-souls-year-one-dlc-roster.png
+  alt: 'Marvel Tokon Year 1 DLC: every character, date and price in one place'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: 'Marvel Tokon Year 1 DLC: every character, date and price in one place'

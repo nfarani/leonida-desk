@@ -10,7 +10,7 @@ import { SITE } from '../config';
       <li>AI systems assist with research, drafting and production.</li>
       <li>Source verification and editorial rules govern every factual claim.</li>
       <li>Automation is used to monitor and organise gaming information.</li>
-      <li>A human Editor-in-Chief approves what is published.</li>
+      <li>Articles that pass every automated check, including at least two independent credible sources or an official one, are published without a human reading them first. Everything else waits for a human Editor-in-Chief.</li>
     </ul>
     <h2>What automation does</h2>
     <ul>
@@ -18,11 +18,15 @@ import { SITE } from '../config';
       <li><strong>Labelling.</strong> Each story gets a verification label limited by its evidence. The limits are fixed in code: an AI model can lower a label but cannot raise it above what the sources support.</li>
       <li><strong>Drafting.</strong> An AI model drafts articles from an evidence file listing each claim, its source and its date. It is not allowed to add facts from its own memory.</li>
       <li><strong>Checking.</strong> Automated checks flag uncited statements, quotes that do not appear in the evidence, duplicates and thin stories.</li>
+      <li><strong>Publishing.</strong> An article is published automatically only when it is labelled at least a high-confidence report, is supported by two independent credible sources or an official source, adds analysis beyond its sources and has no unresolved problems. The number published this way each day is capped. Rumours, theories, community discoveries and anything flagged are always reviewed by a human.</li>
+      <li><strong>Share images.</strong> The image shown when an article is shared is a text graphic generated from the headline. It is not a picture of the game.</li>
     </ul>
     <h2>What humans do</h2>
     <ul>
       <li>Decide what is worth covering and what is not.</li>
-      <li>Review and approve every article before it is published.</li>
+      <li>Set the rules and thresholds the automation follows.</li>
+      <li>Review and approve every article that does not meet the automatic publishing rules.</li>
+      <li>Read published articles after the fact, and correct or remove them when needed.</li>
       <li>Handle corrections.</li>
     </ul>
     <h2>Limits you should know about</h2>

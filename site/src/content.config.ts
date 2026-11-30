@@ -14,7 +14,8 @@ const articles = defineCollection({
     title: z.string(),
     slug: z.string(),
     description: z.string(),
-    hero_media: z.object({ src: z.string(), alt: z.string(), credit: z.string().optional() }).nullable().optional(),
+    // generated: the share image drawn by research/covers.py (og:image only, never shown in the page)
+    hero_media: z.object({ src: z.string(), alt: z.string(), credit: z.string().optional(), generated: z.boolean().optional() }).nullable().optional(),
     author: z.string(),
     published_at: date,
     updated_at: date,

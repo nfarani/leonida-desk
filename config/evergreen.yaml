@@ -55,3 +55,31 @@ topics:
     title: "GTA VI editions and release information"
     keywords: ["edition", "pre-order", "preorder", "release date", "collector"]
     format: "Structured reference article"
+
+  # ---- post-launch guides (operator decision, 30 Nov 2026: GTA VI only; guides and things to do)
+  # Fed mostly by "guide leads": other outlets' guide pages, kept as source material, never copied.
+  # A guide must add structure, comparison or synthesis across several sources.
+  things_to_do:
+    title: "Things to do in GTA VI: side activities across Leonida"
+    keywords: ["activity", "activities", "side", "hobby", "hobbies", "minigame", "things to do", "fishing", "golf"]
+    format: "Structured reference article"
+  vehicle_locations:
+    title: "Where to find GTA VI's rare vehicles"
+    keywords: ["location", "where to find", "rare", "growler", "gauntlet", "sultan", "supercar"]
+    format: "Structured reference article"
+  secrets_easter_eggs:
+    title: "GTA VI secrets and easter eggs players have found"
+    keywords: ["secret", "secrets", "easter egg", "easter eggs", "hidden"]
+    format: "Structured reference article"
+  money_businesses:
+    title: "Making money in GTA VI: businesses, heists and jobs"
+    keywords: ["money", "business", "businesses", "heist", "heists", "property", "properties", "cash"]
+    format: "Structured reference article"
+  patches_updates:
+    title: "Every GTA VI patch so far, and what each one fixed"
+    keywords: ["patch", "update", "hotfix", "fixes", "bug", "bugs", "title update"]
+    format: "Timeline article"
+  missions_story:
+    title: "GTA VI missions: choices, failures and alternate outcomes"
+    keywords: ["mission", "missions", "choice", "choices", "ending", "endings", "fail"]
+    format: "Explainer article"

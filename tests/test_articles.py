@@ -142,12 +142,12 @@ def test_primary_sourced_article_can_be_auto_publish_eligible_but_is_not_publish
     specs = [("Synthetic Studio confirms GTA 6 moves to Zeptember 2031", "official.test", "primary", 3),
              ("GTA 6 delayed to Zeptember 2031, studio says", "tierone-a.test", "aggregator", 2),
              ("Studio explains GTA 6 delay to Zeptember 2031", "tierone-b.test", "aggregator", 2)]
+    cfg["publishing"]["gate"]["auto_publish"]["enabled"] = False
     meta, body, p = good_article(cfg, make, label="CONFIRMED", specs=specs)
     path, report = A.save_article(meta, body, p, cfg)
     assert report["gate"] == "AUTO_PUBLISH_ELIGIBLE", report
     saved = A.parse(path.read_text())[0]
-    # The master switch is off: eligible still means a human approves, and nothing is published
-    assert cfg["publishing"]["gate"]["auto_publish"]["enabled"] is False
+    # With the master switch off, eligible still means a human approves, and nothing is published
     assert saved["status"] == "REVIEW_REQUIRED" and saved["published_at"] is None
     assert cfg["publishing"]["deployment"]["auto_deploy"] is False
     assert "nothing was pushed" in deploy_if_enabled(cfg, "site", [saved["slug"]])
@@ -247,3 +247,17 @@ def test_site_is_the_simple_version_with_nothing_commercial_on_it():
         for label in ("Latest", "News", "Discoveries", "Explainers", "Guides", "About"):
             assert f">{label}</a>" in home, label
         assert "ad-slot" not in home and "data-newsletter" not in home and 'rel="sponsored' not in home and "ld.js" not in home
+
+
+def test_auto_publish_approves_eligible_articles_up_to_the_daily_cap(cfg, make):
+    specs = [("Synthetic Studio confirms GTA 6 moves to Zeptember 2031", "official.test", "primary", 3),
+             ("GTA 6 delayed to Zeptember 2031, studio says", "tierone-a.test", "aggregator", 2),
+             ("Studio explains GTA 6 delay to Zeptember 2031", "tierone-b.test", "aggregator", 2)]
+    ap = cfg["publishing"]["gate"]["auto_publish"]
+    ap.update(enabled=True, max_per_day=1)
+    meta, body, p = good_article(cfg, make, label="CONFIRMED", specs=specs)
+    path, _ = A.save_article(meta, body, p, cfg)
+    saved = A.parse(path.read_text())[0]
+    assert saved["status"] == "APPROVED" and saved["approved_by"] == "gate" and saved["published_at"] is None
+    # The cap is reached: the next eligible article waits for the editor
+    assert A.status_for("AUTO_PUBLISH_ELIGIBLE", cfg) == "REVIEW_REQUIRED"

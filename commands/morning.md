@@ -1,5 +1,5 @@
 ---
-description: Daily hot list. The hottest GTA VI and gaming stories right now, scored and ranked. Optional: how many (default 10).
+description: Daily hot list. The hottest GTA VI stories right now, scored and ranked. Optional: how many (default 10).
 allowed-tools: Bash, Read, WebSearch, WebFetch, Task
 argument-hint: [how many, default 10]
 ---

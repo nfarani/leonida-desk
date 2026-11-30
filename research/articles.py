@@ -15,6 +15,7 @@ from pathlib import Path
 import yaml
 
 from .config import resolve
+from .covers import ensure_cover
 from .desk import BUCKETS, label_at_least
 from .models import CONFIDENCE_ORDER, LABELS, Story
 from .text import similarity, tokens
@@ -45,6 +46,10 @@ def articles_dir(cfg: dict) -> Path:
 
 def evidence_dir(cfg: dict) -> Path:
     return resolve(cfg, cfg["publishing"].get("evidence_dir", "data/evidence"))
+
+
+def covers_dir(cfg: dict) -> Path:
+    return resolve(cfg, cfg["publishing"].get("covers_dir", "site/public/covers"))
 
 
 def slugify(title: str) -> str:
@@ -486,12 +491,24 @@ def evaluate(meta: dict, body: str, packet: dict, cfg: dict) -> dict:
             "source_overlap": source_overlap(body, packet), "gate": decision, "gate_reasons": reasons}
 
 
+def auto_published_recently(cfg: dict, hours: int = 24) -> int:
+    """Articles approved by the gate (not by the editor) in the last `hours`: the daily cap counts these."""
+    since = now_utc().timestamp() - hours * 3600
+    n = 0
+    for meta, _, _ in all_articles(cfg):
+        if meta.get("status") in ("APPROVED", "PUBLISHED") and meta.get("approved_by") == "gate":
+            t = _dt(meta.get("approved_at"))
+            n += bool(t and t.timestamp() >= since)
+    return n
+
+
 def status_for(decision: str, cfg: dict) -> str:
     """/article never publishes. A blocked draft stays DRAFT; everything else waits for an editor.
     Even an auto-publish-eligible piece is REVIEW_REQUIRED while the master switch is off."""
     if decision == "DO_NOT_PUBLISH":
         return "DRAFT"
-    if decision == "AUTO_PUBLISH_ELIGIBLE" and cfg["publishing"]["gate"]["auto_publish"]["enabled"]:
+    ap = cfg["publishing"]["gate"]["auto_publish"]
+    if decision == "AUTO_PUBLISH_ELIGIBLE" and ap["enabled"] and auto_published_recently(cfg) < ap.get("max_per_day", 15):
         return "APPROVED"
     return "REVIEW_REQUIRED"
 
@@ -521,7 +538,10 @@ def save_article(meta: dict, body: str, packet: dict, cfg: dict) -> tuple[Path, 
                 gate=report["gate"], gate_reasons=report["gate_reasons"])
     if meta["status"] in ("DRAFT", "REVIEW_REQUIRED"):
         meta["status"] = status_for(report["gate"], cfg)
+        if meta["status"] == "APPROVED":
+            meta.update(approved_by="gate", approved_at=iso(now_utc()))
     elif changed and meta["status"] in ("APPROVED", "PUBLISHED"):
         meta["status"] = "REVIEW_REQUIRED"      # an edited article needs approving again
+    meta = ensure_cover(meta, covers_dir(cfg))   # the share image; an editor's own image is kept
     path.write_text(dump(meta, body))
     return path, report

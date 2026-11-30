@@ -5,10 +5,20 @@ from datetime import datetime, timedelta
 
 from .community import community_types, is_community_only
 from .models import Story
-from .normalise import story_out_of_scope
+from .normalise import scope_check, story_out_of_scope
 
 CHATTER_REASON = "community chatter (demand signal only)"
 TECH_REASON = "product and tech news: article desk only, not judged or ranked for video"
+FOCUS_REASON = "outside the desk's focus (settings.yaml -> focus.games)"
+GUIDE_REASON = "guide or reference page: source material for guide articles, not news"
+
+
+def _names_focus(s: Story, cfg: dict) -> bool:
+    """An untagged story still belongs to the focus when its text names the focus game."""
+    if s.desk.get("game"):
+        return False
+    patterns, _ = scope_check(cfg)
+    return any(p.search(f"{i.title} {i.snippet}") for i in s.items for p in patterns)
 
 
 def held_back(s: Story, cfg: dict, now: datetime) -> str | None:
@@ -30,7 +40,12 @@ def held_back(s: Story, cfg: dict, now: datetime) -> str | None:
         standalone = set(cfg["settings"]["community"]["standalone_types"])
         if not standalone & set(community_types(s, cfg)):
             return CHATTER_REASON
+    focus = (cfg["settings"].get("focus") or {}).get("games")
+    if focus and s.desk.get("game") not in focus and not _names_focus(s, cfg):
+        return FOCUS_REASON
     scope = s.desk.get("out_of_scope") or story_out_of_scope(s, cfg)
+    if scope == "low_value" and (cfg["settings"].get("focus") or {}).get("keep_guides"):
+        return GUIDE_REASON
     if scope:
         return {"tech": TECH_REASON, "not_gaming": "not a gaming story (film, TV, shopping or celebrity coverage)",
                 "low_value": "low-value page (listicle, roundup, guide or review): nothing new to make a story from"

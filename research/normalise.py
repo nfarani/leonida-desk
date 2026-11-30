@@ -125,8 +125,12 @@ def normalise(items: list[Item], cfg: dict, known: set[str]) -> tuple[list[Item]
     patterns, check = scope_check(cfg)
     max_age = timedelta(hours=cfg["settings"]["discovery"]["max_item_age_hours"])
     now = datetime.now(timezone.utc)
+    focus = cfg["settings"].get("focus") or {}
+    focused = bool(focus.get("games"))
+    focus_feeds = set(focus.get("feeds") or [])
+    keep_guides = focus.get("keep_guides", False)   # guide pages about a tracked game (GTA VI) are source material
     stats = {"raw": len(items), "irrelevant": 0, "too_old": 0, "dup_url": 0, "known": 0,
-             "not_gaming": 0, "low_value": 0}
+             "not_gaming": 0, "low_value": 0, "guides_kept": 0}
     seen: set[str] = set()
     new, old = [], []
     for it in items:
@@ -136,7 +140,8 @@ def normalise(items: list[Item], cfg: dict, known: set[str]) -> tuple[list[Item]
             continue
         seen.add(it.url)
         text = f"{it.title} {it.snippet}"
-        if not it.always_relevant and not any(p.search(text) for p in patterns):
+        skips_patterns = it.discovered_via in focus_feeds if focused else it.always_relevant
+        if not skips_patterns and not any(p.search(text) for p in patterns):
             stats["irrelevant"] += 1
             continue
         if lane_of(it, cfg) == TECH:
@@ -145,7 +150,9 @@ def normalise(items: list[Item], cfg: dict, known: set[str]) -> tuple[list[Item]
                 continue
         elif it.source_type != "community":
             reason = check(it)
-            if reason:
+            if reason == "low_value" and keep_guides and any(p.search(text) for p in patterns):
+                stats["guides_kept"] += 1      # source material for guide articles; never on the hot list
+            elif reason:
                 stats[reason] += 1
                 continue
         if it.published_at and now - it.published_at > max_age:

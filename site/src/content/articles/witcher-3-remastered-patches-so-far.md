@@ -2,7 +2,11 @@
 story_id: 221
 parent_event_id: null
 angle_id: remaster-patch-timeline
-hero_media: null
+hero_media:
+  src: /covers/witcher-3-remastered-patches-so-far.png
+  alt: 'The Witcher 3 Remastered, one week on: every patch and what is still open'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: PUBLISHED
 title: 'The Witcher 3 Remastered, one week on: every patch and what is still open'

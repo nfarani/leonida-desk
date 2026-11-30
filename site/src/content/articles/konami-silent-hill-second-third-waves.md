@@ -2,7 +2,11 @@
 story_id: 1210
 parent_event_id: null
 angle_id: next-waves
-hero_media: null
+hero_media:
+  src: /covers/konami-silent-hill-second-third-waves.png
+  alt: 'Konami is planning more Silent Hill: what the producer said and what we know'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: 'Konami is planning more Silent Hill: what the producer said and what we know'

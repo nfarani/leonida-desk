@@ -91,12 +91,15 @@ def test_one_parent_event_cannot_fill_the_briefing(cfg, make):
 
 def test_feature_flags_start_safe(cfg):
     f = cfg["flags"]
-    for off in ("ads_enabled", "accounts_enabled", "comments_enabled", "reactions_enabled", "auto_publish_enabled",
+    for off in ("ads_enabled", "accounts_enabled", "comments_enabled", "reactions_enabled",
                 "auto_video_generation_enabled", "auto_social_publish_enabled"):
         assert f[off] is False, off
     assert f["newsletter_enabled"] is True
     assert f["affiliate_enabled"] is bool(cfg["affiliates"]["products"])   # on only when real products exist
-    assert cfg["publishing"]["gate"]["auto_publish"]["enabled"] is False
+    # Auto-publish is on (operator decision, 30 Nov 2026) only with its search-quality caps
+    ap = cfg["publishing"]["gate"]["auto_publish"]
+    assert ap["enabled"] is f["auto_publish_enabled"]
+    assert ap["max_per_day"] <= 15 and ap["max_per_run"] <= 5 and ap["min_originality"] >= 70
 
 
 # ------------------------------------------------------------------ /make
@@ -389,3 +392,46 @@ def test_performance_log_and_calibration_persist(cfg, make):
     conn.execute("INSERT INTO video_metrics(post_id, checkpoint, captured_at, views, avg_pct_viewed) VALUES (1, '24h', 'x', 1200, 71.5)")
     row = conn.execute("SELECT views, avg_pct_viewed FROM video_metrics m JOIN video_posts p ON p.id=m.post_id WHERE p.video_id='v1'").fetchone()
     assert (row["views"], row["avg_pct_viewed"]) == (1200, 71.5)
+
+
+# ---- focus mode (operator decision, 30 Nov 2026: GTA VI only)
+
+def focused(cfg):
+    cfg["settings"]["focus"] = {"games": ["gta-vi"], "feeds": ["gta_feed"], "keep_guides": True}
+    return cfg
+
+
+def test_focus_drops_other_games_even_from_general_feeds(cfg, make):
+    new, _, stats = normalise([general(make, "Studio lays off staff after publisher cancels its next game")],
+                              focused(cfg), set())
+    assert new == [] and stats["irrelevant"] == 1
+
+
+def test_focus_keeps_gta_news_and_focus_feed_posts(cfg, make):
+    post = general(make, "Found this in the swamp last night", path="p1")
+    post.discovered_via = "gta_feed"
+    new, _, _ = normalise([general(make, "Rockstar ships a GTA 6 patch with 120 fixes", path="n1"), post],
+                          focused(cfg), set())
+    assert len(new) == 2
+
+
+def test_focus_keeps_gta_guides_as_source_material_not_news(cfg, make):
+    from research.rank import GUIDE_REASON, held_back
+    from datetime import datetime, timezone
+    guide = general(make, "GTA 6 walkthrough: how to unlock the Pfister Growler", path="guide/gta-6-growler")
+    new, _, stats = normalise([guide], focused(cfg), set())
+    assert len(new) == 1 and stats["guides_kept"] == 1
+    s = Story(headline=guide.title, items=[guide])
+    s.desk["game"] = "gta-vi"
+    s.freshness = 1.0
+    assert held_back(s, cfg, datetime.now(timezone.utc)) == GUIDE_REASON
+
+
+def test_focus_holds_back_stored_stories_about_other_games(cfg, make):
+    from research.rank import FOCUS_REASON, held_back
+    from datetime import datetime, timezone
+    it = general(make, "Gears of War: E-Day gets a release window", path="g9")
+    s = Story(headline=it.title, items=[it])
+    s.desk["game"] = "gears-of-war-e-day"
+    s.freshness = 1.0
+    assert held_back(s, focused(cfg), datetime.now(timezone.utc)) == FOCUS_REASON

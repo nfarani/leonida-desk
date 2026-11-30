@@ -2,7 +2,11 @@
 story_id: 1685
 parent_event_id: null
 angle_id: apple-home-lineup
-hero_media: null
+hero_media:
+  src: /covers/apple-homeview-reported-details.png
+  alt: 'Apple''s reported HomeView hub: everything claimed before Tuesday''s event'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: 'Apple''s reported HomeView hub: everything claimed before Tuesday''s event'

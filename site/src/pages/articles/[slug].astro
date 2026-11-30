@@ -45,7 +45,7 @@ const jsonLd = published ? {
     </header>
     <div class="article-layout">
       <div class="article-main">
-        {d.hero_media && <figure><img src={d.hero_media.src} alt={d.hero_media.alt} loading="eager" />{d.hero_media.credit && <figcaption>{d.hero_media.credit}</figcaption>}</figure>}
+        {d.hero_media && !d.hero_media.generated && <figure><img src={d.hero_media.src} alt={d.hero_media.alt} loading="eager" />{d.hero_media.credit && <figcaption>{d.hero_media.credit}</figcaption>}</figure>}
         <div class="prose"><Content /></div>
         {d.tags.length > 0 && <ul class="tags" aria-label="Tags">{d.tags.map((t) => <li>{t}</li>)}</ul>}
       </div>

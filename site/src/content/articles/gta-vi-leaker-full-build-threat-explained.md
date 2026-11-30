@@ -2,7 +2,11 @@
 story_id: 1237
 parent_event_id: null
 angle_id: full-build-threat
-hero_media: null
+hero_media:
+  src: /covers/gta-vi-leaker-full-build-threat-explained.png
+  alt: 'GTA VI leaker threatens a full build: what is claimed and what is not known'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: 'GTA VI leaker threatens a full build: what is claimed and what is not known'

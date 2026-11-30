@@ -1,0 +1,11 @@
+# The research desk and article pipeline only (what the cloud routine installs). Video production
+# needs requirements.txt.
+feedparser>=6.0
+requests>=2.31
+PyYAML>=6.0
+python-dateutil>=2.9
+anthropic>=0.40
+pytest>=8.0
+pillow>=10.0
+fonttools>=4.40
+brotli>=1.0

@@ -2,7 +2,11 @@
 story_id: 1104
 parent_event_id: null
 angle_id: final-dlc-crossover
-hero_media: null
+hero_media:
+  src: /covers/dave-the-diver-subnautica-2-final-dlc.png
+  alt: Dave the Diver's last DLC is a free Subnautica 2 crossover
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: Dave the Diver's last DLC is a free Subnautica 2 crossover

@@ -5,7 +5,11 @@ angle_id: pegi-listing-explained
 title: 'GTA VI''s withdrawn PEGI listing: what it said and what it doesn''t prove'
 slug: gta-vi-withdrawn-pegi-listing-explained
 description: Europe's ratings board briefly published an 18 rating for GTA VI with unusually specific detail. What it said, how we know, and the limits of reading it.
-hero_media: null
+hero_media:
+  src: /covers/gta-vi-withdrawn-pegi-listing-explained.png
+  alt: 'GTA VI''s withdrawn PEGI listing: what it said and what it doesn''t prove'
+  credit: Leonida Desk
+  generated: true
 author: Leonida Desk
 game: gta-vi
 content_type: explainer

@@ -2,7 +2,11 @@
 story_id: 1093
 parent_event_id: null
 angle_id: radio-stations-and-podcasts
-hero_media: null
+hero_media:
+  src: /covers/gta-vi-radio-stations-podcasts-guide.png
+  alt: 'GTA VI radio: the first six stations, their hosts and the new ways to listen'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: 'GTA VI radio: the first six stations, their hosts and the new ways to listen'

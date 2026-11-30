@@ -8,3 +8,5 @@ pillow>=10.0
 imageio-ffmpeg>=0.5
 numpy>=2.0
 faster-whisper>=1.0     # local speech check on generated audio (optional: the check is skipped without it)
+fonttools>=4.40         # share images: reads the site fonts
+brotli>=1.0             # share images: WOFF2 fonts

@@ -27,6 +27,8 @@ def cfg(tmp_path):
     c["publishing"]["articles_dir"] = str(tmp_path / "articles")
     c["publishing"]["evidence_dir"] = str(tmp_path / "evidence")
     c["publishing"]["videos_dir"] = str(tmp_path / "videos")
+    c["publishing"]["covers_dir"] = str(tmp_path / "covers")
+    c["settings"]["focus"] = {"games": []}       # broad coverage; focus mode has its own tests
     return c
 
 

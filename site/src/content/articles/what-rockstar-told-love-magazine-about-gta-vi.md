@@ -5,7 +5,11 @@ angle_id: love-interview
 title: What Rockstar's developers told Love Magazine about GTA VI
 slug: what-rockstar-told-love-magazine-about-gta-vi
 description: Five outlets have relayed one Rockstar interview. Here is what was said about politics, realism, NPCs and research, who said it, and where the reports differ.
-hero_media: null
+hero_media:
+  src: /covers/what-rockstar-told-love-magazine-about-gta-vi.png
+  alt: What Rockstar's developers told Love Magazine about GTA VI
+  credit: Leonida Desk
+  generated: true
 author: Leonida Desk
 game: gta-vi
 content_type: news

@@ -9,18 +9,30 @@ discovery:
   web_search:
     enabled: true                # requires ANTHROPIC_API_KEY
     max_searches: 10
-    # Broad gaming first, then the flagship. Half of these look for visual stories rather than headlines.
+    # GTA VI only (operator decision, 30 Nov 2026): news, the world, updates, and guide material.
     queries:
-      - "video game news today"
-      - "new game announcement trailer this week"
-      - "PlayStation Xbox Nintendo announcement today"
-      - "Steam new release trending players"
-      - "players discover hidden detail game this week"
-      - "game patch notes update changes this week"
-      - "game physics NPC AI detail players noticed"
       - "GTA 6 news today"
-      - "GTA VI Rockstar new details"
-      - "GTA 6 leak report"
+      - "GTA VI Rockstar update patch notes"
+      - "GTA 6 players discover hidden detail Leonida"
+      - "GTA 6 things to do side activities"
+      - "GTA 6 guide map locations"
+      - "GTA 6 secrets easter eggs found"
+      - "GTA 6 sales record launch"
+      - "GTA 6 performance PS5 Xbox analysis"
+      - "GTA Online GTA 6 Rockstar announcement"
+      - "GTA 6 bug glitch fix Rockstar"
+
+# FOCUS. Operator decision, 30 Nov 2026: GTA VI first, the rest of gaming when GTA VI runs thin
+# (the flagship bonus does the ordering). With `games` set, the desk covers only those games:
+# - every item must match the relevance patterns, whatever feed it came from, except items from
+#   `feeds`, which only carry the focus game (their posts often do not name it in the title);
+# - a stored story about any other game is held back.
+# `keep_guides`: guide and reference pages that name GTA VI are kept as source material for our own
+# guides (evergreen topics). They never take a hot-list slot: they are not news.
+focus:
+  games: []
+  feeds: [reddit_gta6_new, reddit_gta6_top_day, gtaforums_gta6]
+  keep_guides: true
 
 relevance:
   # An item must match at least one pattern (case-insensitive regex) to enter the pipeline.
@@ -58,6 +70,7 @@ relevance:
     - "\\b(tier list|best .* to buy|gift guide|buying guide)\\b"
     # Guides and reviews: reference pages, not stories. We review only what we have played.
     - "\\b(walkthrough|how to (get|find|unlock|beat|solve|farm)|best (faction|class|build|builds|settings|loadout|weapons?) (to|for|in)|faq)\\b"
+    - "\\b(where to (find|get)|locations?$|location guide|all .* locations|every .*, (reviewed|ranked))\\b"
     - "^(mini )?review\\b|\\breview:|\\breview$|\\breview \\(|\\b(hands-on|preview) (with|of)\\b"
   # URL sections that hold guides, reviews and shopping rather than stories.
   low_value_url_sections: ["guide", "guides", "reviews", "review", "how-to", "hardware", "buying-guides"]
@@ -195,6 +208,7 @@ ranking:
       preorders: ["pre-order", "pre-orders", "preorder", "preorders"]
       delay: ["delay", "delays", "delayed", "postponed"]
       price: ["price", "prices", "pricing", "cost"]
+      patches: ["patch", "patches", "title update", "hotfix", "bug fixes", "fixes"]
   post_now:
     count: 3
     min_opportunity: 55

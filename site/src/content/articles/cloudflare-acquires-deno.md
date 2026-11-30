@@ -2,7 +2,11 @@
 story_id: 1660
 parent_event_id: null
 angle_id: cloudflare-deno
-hero_media: null
+hero_media:
+  src: /covers/cloudflare-acquires-deno.png
+  alt: 'Cloudflare is buying Deno: what was announced and what was left out'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: 'Cloudflare is buying Deno: what was announced and what was left out'

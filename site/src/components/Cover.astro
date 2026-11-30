@@ -1,5 +1,6 @@
 ---
-// A designed panel where a photograph would go: we publish no image we do not hold the rights to.
+// The editor's own image when the article has one; otherwise a designed panel. We publish no image we
+// do not hold the rights to. A generated share image is not shown here: it repeats the headline.
 import { BUCKETS } from '../config';
 import type { Article } from '../lib/articles';
 interface Props { article: Article; lead?: boolean }
@@ -7,8 +8,10 @@ const { article, lead = false } = Astro.props;
 const d = article.data;
 const topic = d.tags[0] ?? BUCKETS[d.editorial_bucket].label;
 const cls = `cover c-${d.editorial_bucket}${d.game ? ` g-${d.game}` : ''}${lead ? ' lead' : ''}`;
+const photo = d.hero_media && !d.hero_media.generated ? d.hero_media : null;
 ---
 <div class={cls} aria-hidden={lead ? undefined : 'true'}>
+  {photo && <img class="photo" src={photo.src} alt="" loading="lazy" />}
   <span class="sec">{BUCKETS[d.editorial_bucket].label}</span>
   {lead ? <slot /> : <span class="topic">{topic}</span>}
 </div>

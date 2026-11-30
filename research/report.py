@@ -5,7 +5,7 @@ import json
 from datetime import datetime
 
 from .models import Story
-from .rank import CHATTER_REASON, TECH_REASON
+from .rank import CHATTER_REASON, FOCUS_REASON, GUIDE_REASON, TECH_REASON
 
 BADGE = {"CONFIRMED": "🟢 CONFIRMED", "HIGH_CONFIDENCE_REPORT": "🔵 HIGH-CONFIDENCE REPORT",
          "CREDIBLE_RUMOUR": "🟡 CREDIBLE RUMOUR", "COMMUNITY_DISCOVERY": "🟣 COMMUNITY DISCOVERY",
@@ -82,7 +82,7 @@ def render(recs: list[tuple[Story, bool]], held: list[Story], stats: dict, now: 
     count = len(recs)
     target = stats.get("hot_list_count", 10)
     lines = [f"# Leonida Desk · Daily Hot List · {now:%A %d %B %Y, %H:%M} UTC", "",
-             "_The hottest stories in GTA VI and gaming right now, ranked._", "",
+             "_The hottest GTA VI stories right now, ranked._", "",
              "> Labels are evidence-based. Anything below 🟢 CONFIRMED must be framed as such wherever it is used. "
              "A short list is a valid result: the list is never padded.", ""]
     if stats.get("warnings"):
@@ -129,7 +129,16 @@ def render(recs: list[tuple[Story, bool]], held: list[Story], stats: dict, now: 
         lines += [f"- #{s.id} · {BADGE[s.verification_status]} · {pubs(s)} outlet(s) · {s.best_item().publisher} · "
                   f"{s.event_time:%d %b %H:%M} · {s.headline[:110]}" for s in tech[:12]]
         lines.append("")
-    shown = [s for s in held if s.held_back_reason and s.held_back_reason not in ("stale", CHATTER_REASON, TECH_REASON)
+    guides = [s for s in held if s.held_back_reason == GUIDE_REASON]
+    if guides:
+        guides.sort(key=lambda s: s.event_time, reverse=True)
+        lines += ["## 🧭 Guide leads", "",
+                  "_Guide and reference pages from other outlets: source material for our own guides "
+                  "(`/article topic:<id>`), never news and never copied._", ""]
+        lines += [f"- #{s.id} · {s.best_item().publisher} · {s.event_time:%d %b} · {s.headline[:110]}" for s in guides[:12]]
+        lines.append("")
+    shown = [s for s in held if s.held_back_reason and s.held_back_reason not in ("stale", CHATTER_REASON, TECH_REASON,
+                                                                                 GUIDE_REASON, FOCUS_REASON)
              and not s.held_back_reason.startswith(("not a gaming story", "low-value page"))]
     scope = [s for s in held if (s.held_back_reason or "").startswith(("not a gaming story", "low-value page", "unrelated items"))]
     if scope:

@@ -70,6 +70,7 @@ main { padding: 1.5rem 0 3.5rem; }
 .cover.c-EXPLAINER { background: linear-gradient(135deg, #0b2a5c, #1f6fd6 60%, #58b6ff); }
 .cover.c-EVERGREEN { background: linear-gradient(135deg, #073b33, #0e8f6e 60%, #5fd6a8); }
 .cover.g-gta-vi { background: linear-gradient(135deg, #3a0f5c, #e0257d 50%, #ff9a3d); }
+.cover .photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
 
 /* ---------- home: lead and latest rail */
 .top { display: grid; gap: 1.25rem; grid-template-columns: 1fr; margin-bottom: 2rem; }

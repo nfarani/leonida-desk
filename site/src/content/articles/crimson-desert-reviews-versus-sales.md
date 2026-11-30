@@ -2,7 +2,11 @@
 story_id: 1175
 parent_event_id: null
 angle_id: reviews-versus-sales
-hero_media: null
+hero_media:
+  src: /covers/crimson-desert-reviews-versus-sales.png
+  alt: 'Crimson Desert: why an exec says the reviews missed what 6 million buyers found'
+  credit: Leonida Desk
+  generated: true
 related_content: []
 status: REVIEW_REQUIRED
 title: 'Crimson Desert: why an exec says the reviews missed what 6 million buyers found'
