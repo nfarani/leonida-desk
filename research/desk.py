@@ -180,6 +180,7 @@ def evergreen_topics(stories: list[Story], cfg: dict, covered: set[str] = frozen
     """Reference topics that the stored, well-labelled evidence can already support.
     Keywords only SELECT supporting stories; they are never a source of facts."""
     ev = cfg["publishing"]["buckets"]["evergreen"]
+    game_patterns = [re.compile(p, re.I) for p in cfg["settings"]["relevance"]["patterns"]]
     out = []
     for tid, spec in cfg["evergreen"]["topics"].items():
         if tid in covered:
@@ -189,10 +190,11 @@ def evergreen_topics(stories: list[Story], cfg: dict, covered: set[str] = frozen
         for s in stories:
             if s.status == "rejected" or s.published_at is None:
                 continue
+            # the topics are about GTA VI: one headline must name the game and the topic
+            titles = [i.title.lower() for i in s.items if any(g.search(i.title) for g in game_patterns)]
             if not label_at_least(s.verification_status, ev["min_label"]):
                 continue
-            text = " ".join(i.title.lower() for i in s.items)
-            if any(p.search(text) for p in pats):
+            if any(p.search(t) for t in titles for p in pats):
                 support.append(s)
         if len(support) < ev["min_supporting_stories"]:
             continue

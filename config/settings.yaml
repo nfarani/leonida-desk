@@ -7,7 +7,7 @@ discovery:
   request_timeout_seconds: 20
   user_agent: "gta6-intel/0.1 (editorial research bot; contact: set-me)"
   web_search:
-    enabled: true                # requires ANTHROPIC_API_KEY
+    enabled: false               # paid API (operator decision 30 Nov 2026: no paid APIs). Needs ANTHROPIC_API_KEY
     max_searches: 10
     # GTA VI only (operator decision, 30 Nov 2026): news, the world, updates, and guide material.
     queries:
@@ -217,6 +217,9 @@ ranking:
     excluded_labels: [SPECULATION, THEORY]
 
 llm:
+  # Off (operator decision, 30 Nov 2026: no paid APIs). The pipeline scores heuristically; the Claude
+  # session running the desk does the editorial judgement and writing itself.
+  enabled: false
   model: claude-sonnet-5-5
   max_tokens: 32000              # the model's thinking counts against this, so leave headroom
   editorial_batch_size: 10       # stories per Claude editorial call

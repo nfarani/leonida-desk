@@ -25,10 +25,10 @@ def run(cfg: dict, use_llm: bool = True, use_web_search: bool = True, items_over
     st = cfg["settings"]
     conn = db.connect(db_path or resolve(cfg, st["database_path"]))
     run_id = db.create_run(conn)
-    llm_ok = use_llm and llm.available()
+    llm_ok = use_llm and st["llm"].get("enabled", True) and llm.available()
     stats: dict = {"warnings": []}
     if not llm_ok:
-        stats["warnings"].append("heuristic mode: no Claude editorial judgement (set ANTHROPIC_API_KEY)")
+        stats["warnings"].append("heuristic mode: no Claude editorial judgement (settings.yaml -> llm.enabled, ANTHROPIC_API_KEY)")
 
     log("DISCOVER")
     if items_override is not None:
