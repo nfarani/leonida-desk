@@ -560,9 +560,11 @@ a day (morning, afternoon, evening, London time) on a fresh clone of the GitHub 
 
 - **State:** the SQLite database lives in private Cloudflare R2 (`scripts/db_sync.sh pull|push`,
   bucket `leonida-desk-data`). The repo is public: the database, `.env` and briefings never go in git.
-- **Secrets** are set on the cloud environment, never in the repo: `ANTHROPIC_API_KEY`,
-  `CLOUDFLARE_API_TOKEN` (R2 edit on that bucket only), `CLOUDFLARE_ACCOUNT_ID`. The environment needs
-  full network access (feeds and Reddit are not on the default allowlist).
+- **No paid APIs** (operator decision, 30 November 2026): `llm.enabled` and web search are off; the
+  routine's own Claude session does the judging and writing. **Secrets** are set on the cloud
+  environment, never in the repo: `CLOUDFLARE_API_TOKEN` (R2 edit on that bucket only),
+  `CLOUDFLARE_ACCOUNT_ID`. The environment needs full network access, and the Claude GitHub App must
+  be installed on the repo so the routine can push.
 - **Deploys** happen through Cloudflare Workers Builds on every push to `main`
   (`bash scripts/build_site.sh`, then `cd site && npx wrangler deploy`). Only PUBLISHED articles
   and their share images are built.

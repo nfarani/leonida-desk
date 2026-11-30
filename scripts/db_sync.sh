@@ -18,14 +18,17 @@ W() { (cd site && npx --yes wrangler "$@"); }
 case "${1:-}" in
   pull)
     tmp="$(mktemp)"
-    if W r2 object get "$BUCKET/$KEY" --remote --file "$tmp" >/dev/null 2>&1 && [ -s "$tmp" ]; then
+    if out="$(W r2 object get "$BUCKET/$KEY" --remote --file "$tmp" 2>&1)" && [ -s "$tmp" ]; then
       gunzip -c "$tmp" > "$DB.incoming"
       # never replace a database with one that is not a database
       python3 -c "import sqlite3,sys; sqlite3.connect(sys.argv[1]).execute('select count(*) from stories')" "$DB.incoming"
       mv "$DB.incoming" "$DB"
       echo "pulled $BUCKET/$KEY -> $DB ($(du -h "$DB" | cut -f1))"
-    else
+    elif echo "$out" | grep -qiE "does not exist|not found|NoSuchKey"; then
       echo "no database in $BUCKET yet; keeping the local one (run init_db.py if there is none)"
+    else
+      # unreachable is not empty: a run on a fresh database would treat old stories as new
+      echo "could not reach R2: $(echo "$out" | tail -3)"; rm -f "$tmp"; exit 1
     fi
     rm -f "$tmp" ;;
   push)

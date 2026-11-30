@@ -9,11 +9,12 @@ Unattended desk run: $ARGUMENTS
 You are running without an editor watching. Read CLAUDE.md first; every rule in it applies, in
 particular sections 2 (editorial standards), 4 (verification) and 13 (articles, the gate and
 **Search quality**). When a rule and this run book disagree, the rule wins and you say so in the report.
-Use `python` (or `.venv/bin/python`).
+Use `python` (or `.venv/bin/python`). No paid APIs: the pipeline runs on feeds and heuristics
+(`llm.enabled: false`); you do the editorial judgement and the writing yourself, in this session.
 
 ## 1. Set up
 ```bash
-pip install -q -r requirements-desk.txt
+python -m pip install -q -r requirements-desk.txt
 bash scripts/db_sync.sh pull          # the research database lives in R2, never in git
 [ -f data/gta6_intel.db ] || python scripts/init_db.py
 ```
