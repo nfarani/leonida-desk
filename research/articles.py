@@ -105,6 +105,23 @@ def build_packet(stories: list[Story], cfg: dict, angle: str = "", angle_id: str
             "media": {"status": "none", "note": "No hero media selected."}, "sensitive": False}
 
 
+def add_source(packet: dict, url: str, title: str, cfg: dict, published_at: str | None = None) -> dict:
+    """Add a source found by web search to a packet, classified by its domain (unknown domains are tier 3).
+    Only for URLs that came from a web-search result and were opened in this session (CLAUDE.md
+    section 2): it is marked opened. Its claims can never rise above what its tier allows."""
+    from .normalise import classify_domain
+    from .text import domain_of
+    if any(s["url"] == url for s in packet["sources"]):
+        return next(s for s in packet["sources"] if s["url"] == url)
+    dom = domain_of(url)
+    stype, name, tier = classify_domain(dom, cfg["sources"]["domains"]) or ("journalism", dom, 3)
+    src = {"id": f"s{len(packet['sources']) + 1}", "story_id": packet.get("story_id"), "publisher": name,
+           "url": url, "title": title, "published_at": published_at, "tier": tier, "source_type": stype,
+           "opened": True, "opened_at": iso(now_utc()), "note": "added from a web search"}
+    packet["sources"].append(src)
+    return src
+
+
 def add_claim(packet: dict, claim: str, source_id: str, evidence: str, quote: str | None = None,
               verification: str | None = None) -> dict:
     """Add a claim that the writer verified by opening the source. The claim inherits the source's

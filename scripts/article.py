@@ -6,6 +6,7 @@
   python scripts/article.py packet topic:weather     # evergreen topic from config/evergreen.yaml
   python scripts/article.py claim <packet> --source s2 --claim "..." --evidence "..." [--quote "..."]
   python scripts/article.py opened <packet> s1 s2    # mark sources as opened and rechecked
+  python scripts/article.py source <packet> --url <url> --title "..."   # a second outlet found by web search
   python scripts/article.py conflict <packet> "VGC and Polygon give different first names"
   python scripts/article.py check <slug>             # fact-check, score, gate, restamp the file
   python scripts/article.py list
@@ -81,6 +82,13 @@ def cmd_opened(cfg, args):
     print(f"Marked opened: {', '.join(args.sources)}")
 
 
+def cmd_source(cfg, args):
+    p = A.load_packet(args.packet, cfg)
+    s = A.add_source(p, args.url, args.title, cfg, args.published)
+    A.save_packet(p, cfg)
+    print(f"Added {s['id']}  tier {s['tier']}  {s['publisher']}: {s['title'][:80]} (marked opened)")
+
+
 def cmd_conflict(cfg, args):
     p = A.load_packet(args.packet, cfg)
     p["conflicts"].append({"description": args.description, "resolved": False})
@@ -125,13 +133,15 @@ def main():
     p.add_argument("--claim", required=True); p.add_argument("--evidence", required=True)
     p.add_argument("--quote"); p.add_argument("--verification")
     p = sub.add_parser("opened"); p.add_argument("packet"); p.add_argument("sources", nargs="+")
+    p = sub.add_parser("source"); p.add_argument("packet"); p.add_argument("--url", required=True)
+    p.add_argument("--title", required=True); p.add_argument("--published")
     p = sub.add_parser("conflict"); p.add_argument("packet"); p.add_argument("description")
     p = sub.add_parser("check"); p.add_argument("slug"); p.add_argument("--json", action="store_true")
     sub.add_parser("list")
     args = ap.parse_args()
     cfg = load_config()
     {"packet": cmd_packet, "claim": cmd_claim, "opened": cmd_opened, "conflict": cmd_conflict,
-     "check": cmd_check, "list": cmd_list}[args.cmd](cfg, args)
+     "check": cmd_check, "list": cmd_list, "source": cmd_source}[args.cmd](cfg, args)
 
 
 if __name__ == "__main__":

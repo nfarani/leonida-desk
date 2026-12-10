@@ -263,3 +263,14 @@ def test_auto_publish_approves_eligible_articles_up_to_the_daily_cap(cfg, make):
     assert saved["status"] == "APPROVED" and saved["approved_by"] == "gate" and saved["published_at"] is None
     # The cap is reached: the next eligible article waits for the editor
     assert A.status_for("AUTO_PUBLISH_ELIGIBLE", cfg) == "REVIEW_REQUIRED"
+
+
+def test_a_source_found_by_web_search_is_classified_by_its_domain(cfg):
+    """news.md: a second outlet found by web search joins the packet with its real tier, marked opened."""
+    packet = {"story_id": 1, "sources": [], "claims": []}
+    cfg["sources"]["domains"].setdefault("journalism", {})["tierone-z.test"] = {"name": "Tier One Z", "tier": 1}
+    s = A.add_source(packet, "https://www.tierone-z.test/news/a", "A headline", cfg)
+    assert (s["id"], s["publisher"], s["tier"], s["opened"]) == ("s1", "Tier One Z", 1, True)
+    u = A.add_source(packet, "https://unknown-blog.test/x", "Another", cfg)
+    assert u["tier"] == 3 and len(packet["sources"]) == 2
+    assert A.add_source(packet, "https://unknown-blog.test/x", "Another", cfg) is packet["sources"][1]

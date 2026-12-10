@@ -28,17 +28,21 @@ python scripts/morning.py --count 20
 ```
 Read `outputs/briefings/latest.md`: the hot list, the tech list, the entertainment list and the radar.
 
-## 3. Choose about 5 stories
-Five is a ceiling, not a quota; fewer good ones beat five thin ones. Aim for a mix across:
-- **Gaming** (including GTA VI *news*: sales, updates, Rockstar; not Leonida Desk material, which the
-  editor researches from reels),
-- **Tech** (the tech list),
-- **Entertainment** (the entertainment list): film, TV and music. Prefer game-related stories (🎮:
-  adaptations, soundtracks, gaming culture); when there are none worth writing, take general film, TV or
-  music news. No celebrity gossip.
-Pick stories that are fresh, carried by at least two credible outlets or an official source, and not
-already covered (`python scripts/article.py list`). Update an existing article instead of writing a
-new one when a story we cover develops.
+## 3. Choose 5 stories (operator decision, 10 Dec 2026: 5 a day, mostly gaming)
+**Write 5 drafts.** The mix: **at least 3 Gaming** (GTA VI news first when there is any: sales, updates,
+Rockstar, GTA Online; then the biggest other gaming stories), **1 Tech**, **1 Entertainment** (film, TV,
+music; game-related first; no celebrity gossip). If a section has nothing usable, give its slot to Gaming.
+Write fewer than 5 only if you have genuinely worked through the whole hot list, the tech list and the
+entertainment list, and say in the report which stories you tried and why each one failed.
+
+Work down the lists; do not stop at the first problem:
+- **One readable source is not a reason to skip.** Some sites block automated readers (GameSpot, Android
+  Authority and others return 403). Use the other stored sources, then **WebSearch for the same story at
+  another credible outlet** (IGN, Eurogamer, VGC, The Verge, Kotaku, PC Gamer, Polygon, Push Square,
+  Insider Gaming, the publisher's own site), open it, add it with `article.py source` or as a claim
+  source, and carry on. Only a story with no second credible source anywhere is skipped.
+- A story we already cover: update that article instead (same slug, real new facts), and it counts.
+- Skip guides, listicles, deals and pure rumours with no credible outlet behind them.
 
 ## 4. Write each one
 Follow `commands/article.md` step by step: packet, open every cited source, claims, angle, draft,
@@ -51,6 +55,9 @@ Follow `commands/article.md` step by step: packet, open every cited source, clai
   "Image: <publisher> (official Steam screenshot)"), else a free Wikimedia Commons photo with its
   author and license in the credit. Resize to 1600px into `site/public/images/<slug>.jpg`. If nothing
   fits, leave it: the newspaper clipping is drawn automatically. Never use another outlet's images.
+
+Delete the evidence packets of stories you did not write (`data/evidence/story-<id>.json`), so the
+repo only keeps packets that back an article.
 
 ## 5. Save and ship the drafts
 ```bash
