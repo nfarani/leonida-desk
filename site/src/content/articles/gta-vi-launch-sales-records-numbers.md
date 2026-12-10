@@ -6,10 +6,9 @@ title: 'GTA VI sales and records: every launch number so far'
 slug: gta-vi-launch-sales-records-numbers
 description: 'GTA VI''s launch in numbers: 32.5 million copies on day one, 39 million PS5 players, console sales doubling, and a livestream record. Who reported each figure.'
 hero_media:
-  src: /covers/gta-vi-launch-sales-records-numbers.png
-  alt: 'GTA VI sales and records: every launch number so far'
-  credit: Leonida Desk
-  generated: true
+  src: /images/gta-vi-launch-sales-records-numbers.jpg
+  alt: The Vice City sign at sunset with a plane overhead in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 author: Leonida Desk
 game: gta-vi
 content_type: reference

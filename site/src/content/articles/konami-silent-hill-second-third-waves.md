@@ -3,12 +3,11 @@ story_id: 1210
 parent_event_id: null
 angle_id: next-waves
 hero_media:
-  src: /covers/konami-silent-hill-second-third-waves.png
-  alt: 'Konami is planning more Silent Hill: what the producer said and what we know'
-  credit: Leonida Desk
-  generated: true
+  src: /images/konami-silent-hill-second-third-waves.jpg
+  alt: A foggy, empty street in Silent Hill f
+  credit: 'Image: KONAMI (official Steam screenshot)'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: 'Konami is planning more Silent Hill: what the producer said and what we know'
 slug: konami-silent-hill-second-third-waves
 description: Producer Motoi Okamoto says a second and third wave of Silent Hill games are being considered. What he said, the one project already known, and what is still open.
@@ -23,8 +22,8 @@ tags:
 article_id: konami-silent-hill-second-third-waves
 author: Leonida Desk
 created_at: '2026-10-11T19:20:48+00:00'
-published_at: null
-updated_at: '2026-10-11T19:20:48+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 385cf0d8f10034b1
 sources:
 - name: IGN

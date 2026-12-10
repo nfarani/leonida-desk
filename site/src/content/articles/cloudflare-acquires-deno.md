@@ -3,12 +3,11 @@ story_id: 1660
 parent_event_id: null
 angle_id: cloudflare-deno
 hero_media:
-  src: /covers/cloudflare-acquires-deno.png
-  alt: 'Cloudflare is buying Deno: what was announced and what was left out'
-  credit: Leonida Desk
-  generated: true
+  src: /images/cloudflare-acquires-deno.jpg
+  alt: The wall of lava lamps at Cloudflare's office
+  credit: 'Photo: HaeB, CC BY-SA 4.0, via Wikimedia Commons'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: 'Cloudflare is buying Deno: what was announced and what was left out'
 slug: cloudflare-acquires-deno
 description: Cloudflare is acquiring the company behind the Deno runtime to build up Workers. The stated reasons, the people involved, and the questions not yet answered.
@@ -25,8 +24,8 @@ tags:
 article_id: cloudflare-acquires-deno
 author: Leonida Desk
 created_at: '2026-10-11T19:20:49+00:00'
-published_at: null
-updated_at: '2026-10-11T19:20:49+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 9ccf471928a24b1a
 sources:
 - name: TechCrunch

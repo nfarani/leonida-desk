@@ -3,12 +3,11 @@ story_id: 1104
 parent_event_id: null
 angle_id: final-dlc-crossover
 hero_media:
-  src: /covers/dave-the-diver-subnautica-2-final-dlc.png
-  alt: Dave the Diver's last DLC is a free Subnautica 2 crossover
-  credit: Leonida Desk
-  generated: true
+  src: /images/dave-the-diver-subnautica-2-final-dlc.jpg
+  alt: The Subnautica 2 content pack in Dave the Diver
+  credit: 'Image: MINTROCKET (official Steam screenshot)'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: Dave the Diver's last DLC is a free Subnautica 2 crossover
 slug: dave-the-diver-subnautica-2-final-dlc
 description: Mintrocket's final expansion sends Dave to Subnautica 2's ocean. What is in it, when it arrives, what it costs, and what has not been said.
@@ -24,8 +23,8 @@ tags:
 article_id: dave-the-diver-subnautica-2-final-dlc
 author: Leonida Desk
 created_at: '2026-10-11T19:20:48+00:00'
-published_at: null
-updated_at: '2026-10-11T19:20:48+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 13cde223ae154e08
 sources:
 - name: Gematsu

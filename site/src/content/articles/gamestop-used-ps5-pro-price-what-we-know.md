@@ -3,10 +3,9 @@ story_id: 1062
 parent_event_id: null
 angle_id: used-ps5-pro-price
 hero_media:
-  src: /covers/gamestop-used-ps5-pro-price-what-we-know.png
-  alt: 'GameStop is charging more for a used PS5 Pro than a new one: what we know'
-  credit: Leonida Desk
-  generated: true
+  src: /images/gamestop-used-ps5-pro-price-what-we-know.jpg
+  alt: A GameStop store front
+  credit: 'Photo: Dwight Burdette, CC BY 3.0, via Wikimedia Commons'
 related_content: []
 status: PUBLISHED
 title: 'GameStop is charging more for a used PS5 Pro than a new one: what we know'

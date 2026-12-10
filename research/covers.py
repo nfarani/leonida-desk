@@ -98,39 +98,96 @@ def _headline(draw, text: str, width: int, max_h: int) -> tuple[ImageFont.FreeTy
     return font, lines, lh
 
 
+PAPER = (243, 236, 220)
+INK = (26, 24, 22)
+STAMP = (178, 34, 34)
+CLIP_LABELS = {**LABELS, "CREDIBLE_RUMOUR": "Credible rumor"}
+
+
+def _paper() -> Image.Image:
+    """Newsprint: warm paper, fine grain, darker toward the edges."""
+    import random
+    rnd = random.Random(7)                                      # fixed seed: the same paper every time
+    img = Image.new("RGB", (W, H), PAPER)
+    px = img.load()
+    for y in range(H):
+        for x in range(W):
+            n = rnd.randint(-9, 9)
+            edge = min(x, y, W - 1 - x, H - 1 - y)
+            v = int(max(0, 26 - edge) * .9)
+            r, g, b = PAPER
+            px[x, y] = (r + n - v, g + n - v, b + n - v - 4)
+    return img.convert("RGBA")
+
+
+def _clip_headline(draw, text: str, width: int, max_h: int):
+    for size in range(84, 33, -3):
+        font = _font("barlow-condensed-700.woff2", size)
+        lines = _wrap(draw, text, font, width)
+        lh = int(size * 1.0)
+        if len(lines) <= 4 and lh * len(lines) <= max_h:
+            return font, lines, lh
+    lines = _wrap(draw, text, font, width)[:4]
+    lines[-1] = lines[-1].rstrip(".,;:") + "…"
+    return font, lines, lh
+
+
 def render(meta: dict) -> Image.Image:
+    """A clipping from Leonida's local paper: masthead, edition line, headline, a few columns of type."""
     bucket = meta.get("editorial_bucket", "BREAKING")
-    img = _background(GAME_GRADIENTS.get(meta.get("game") or "", GRADIENTS.get(bucket, GRADIENTS["BREAKING"])))
+    img = _paper()
     d = ImageDraw.Draw(img)
+    x0, x1 = PAD, W - PAD
 
-    # section pill, top left
-    pill = _font("barlow-condensed-700.woff2", 30)
-    sec = SECTIONS.get(bucket, "News").upper()
-    tw = d.textlength(sec, font=pill)
-    d.rounded_rectangle([PAD, PAD, PAD + tw + 28, PAD + 46], radius=5, fill=(0, 0, 0, 115))
-    d.text((PAD + 14, PAD + 6), sec, font=pill, fill="white")
+    # masthead between double rules
+    d.line([(x0, 40), (x1, 40)], fill=INK, width=3)
+    d.line([(x0, 47), (x1, 47)], fill=INK, width=1)
+    mf = _font("barlow-condensed-700.woff2", 64)
+    name = "THE LEONIDA DESK"
+    d.text(((W - d.textlength(name, font=mf)) / 2, 50), name, font=mf, fill=INK)
+    d.line([(x0, 126), (x1, 126)], fill=INK, width=1)
+    d.line([(x0, 132), (x1, 132)], fill=INK, width=3)
+    ef = _font("barlow-condensed-600.woff2", 22)
+    left, right = "VICE CITY EDITION", SECTIONS.get(bucket, "News").upper()
+    d.text((x0, 140), left, font=ef, fill=INK)
+    d.text((x1 - d.textlength(right, font=ef), 140), right, font=ef, fill=INK)
+    mid = "ALL THE NEWS LEONIDA WILL ALLOW"
+    d.text(((W - d.textlength(mid, font=ef)) / 2, 140), mid, font=ef, fill=INK)
+    d.line([(x0, 172), (x1, 172)], fill=INK, width=1)
 
-    # verification label, top right: the label travels with the picture
-    label = LABELS.get(meta.get("verification_status", ""), "")
-    if label:
-        lf = _font("barlow-condensed-600.woff2", 30)
-        lw = d.textlength(label.upper(), font=lf)
-        d.rounded_rectangle([W - PAD - lw - 28, PAD, W - PAD, PAD + 46], radius=5, fill=(255, 255, 255, 235))
-        d.text((W - PAD - lw - 14, PAD + 6), label.upper(), font=lf, fill=(15, 18, 24))
-
-    # brand, bottom left
-    bf = _font("barlow-condensed-700.woff2", 34)
-    by = H - PAD - 34
-    d.rounded_rectangle([PAD, by + 2, PAD + 8, by + 36], radius=2, fill=BRAND)
-    d.text((PAD + 22, by - 2), "LEONIDA DESK", font=bf, fill="white")
-
-    # headline, above the brand
-    top, bottom = PAD + 46 + 40, by - 34
-    font, lines, lh = _headline(d, meta["title"].upper(), W - 2 * PAD, bottom - top)
-    y = bottom - lh * len(lines)
+    # headline
+    top, bottom = 196, H - 150
+    font, lines, lh = _clip_headline(d, meta["title"].upper(), x1 - x0, bottom - top)
+    y = top
     for line in lines:
-        d.text((PAD, y), line, font=font, fill="white")
+        d.text((x0, y), line, font=font, fill=INK)
         y += lh
+
+    # columns of grey "type" under a rule
+    y = max(y + 18, H - 130)
+    d.line([(x0, y), (x1, y)], fill=INK, width=1)
+    cols, gap = 4, 28
+    cw = (x1 - x0 - gap * (cols - 1)) / cols
+    import random
+    rnd = random.Random(len(meta["title"]))
+    for c in range(cols):
+        cx = x0 + c * (cw + gap)
+        for ly in range(int(y) + 16, H - 34, 13):
+            w = cw if rnd.random() > .15 else cw * rnd.uniform(.4, .8)
+            d.line([(cx, ly), (cx + w, ly)], fill=(140, 132, 120), width=4)
+
+    # verification label as a red stamp, when the post has one
+    label = CLIP_LABELS.get(meta.get("verification_status") or "", "")
+    if label:
+        sf = _font("barlow-condensed-700.woff2", 40)
+        text = label.upper()
+        tw = int(d.textlength(text, font=sf))
+        stamp = Image.new("RGBA", (tw + 40, 70), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(stamp)
+        sd.rectangle([2, 2, tw + 37, 67], outline=STAMP + (220,), width=4)
+        sd.text((20, 10), text, font=sf, fill=STAMP + (220,))
+        stamp = stamp.rotate(-8, expand=True, resample=Image.BICUBIC)
+        img.alpha_composite(stamp, (W - PAD - stamp.width + 10, H - 130 - stamp.height // 2))
     return img.convert("RGB")
 
 

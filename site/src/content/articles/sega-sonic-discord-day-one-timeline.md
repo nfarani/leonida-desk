@@ -3,10 +3,9 @@ story_id: 886
 parent_event_id: null
 angle_id: sonic-discord-launch
 hero_media:
-  src: /covers/sega-sonic-discord-day-one-timeline.png
-  alt: 'Sega''s Sonic Discord: what happened on day one, and Sega''s side of it'
-  credit: Leonida Desk
-  generated: true
+  src: /images/sega-sonic-discord-day-one-timeline.jpg
+  alt: Sonic running from an explosion in Sonic X Shadow Generations
+  credit: 'Image: SEGA (official Steam screenshot)'
 related_content: []
 status: PUBLISHED
 title: 'Sega''s Sonic Discord: what happened on day one, and Sega''s side of it'

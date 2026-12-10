@@ -3,12 +3,11 @@ story_id: 1392
 parent_event_id: null
 angle_id: year-one-roster
 hero_media:
-  src: /covers/marvel-tokon-fighting-souls-year-one-dlc-roster.png
-  alt: 'Marvel Tokon Year 1 DLC: every character, date and price in one place'
-  credit: Leonida Desk
-  generated: true
+  src: /images/marvel-tokon-fighting-souls-year-one-dlc-roster.jpg
+  alt: 'Marvel Tokon: Fighting Souls Year 1 Character and Stage Pass artwork'
+  credit: 'Image: PlayStation Publishing LLC (official Steam screenshot)'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: 'Marvel Tokon Year 1 DLC: every character, date and price in one place'
 slug: marvel-tokon-fighting-souls-year-one-dlc-roster
 description: Phoenix Cyclops in November, then Jane Foster's Thor, Venom and Jubilee through 2027. The dates, the cost, and why the roadmap matters for a game with a rough PC launch.
@@ -24,8 +23,8 @@ tags:
 article_id: marvel-tokon-fighting-souls-year-one-dlc-roster
 author: Leonida Desk
 created_at: '2026-10-11T19:09:51+00:00'
-published_at: null
-updated_at: '2026-10-11T19:09:51+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 7a76fc0db185003e
 sources:
 - name: IGN

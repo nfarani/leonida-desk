@@ -8,6 +8,6 @@ flags:
   accounts_enabled: false
   comments_enabled: false
   reactions_enabled: false
-  auto_publish_enabled: true            # operator decision 30 Nov 2026: only AUTO_PUBLISH_ELIGIBLE articles, capped (publishing.yaml -> gate.auto_publish)
+  auto_publish_enabled: false           # operator decision 10 Dec 2026: the routine is retired; nothing publishes without the editor
   auto_video_generation_enabled: false  # Higgsfield generation is manual until credentials and workflow are validated
   auto_social_publish_enabled: false

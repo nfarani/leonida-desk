@@ -162,3 +162,13 @@ main { padding: 1.5rem 0 3.5rem; }
 .site-footer a { color: var(--mast-ink); } .site-footer a:hover { color: var(--brand); }
 html, body { overflow-x: clip; }
 @media (max-width: 720px) { .site-header .wrap { flex-wrap: wrap; gap: 0; padding-top: .6rem; } .nav { flex: 0 0 100%; min-width: 0; margin-left: 0; } .nav a { padding: .75rem .9rem .7rem 0; margin-right: .5rem; } .ticker .focus { display: none; } .intro h1 { font-size: 1.25rem; } }
+
+/* ---------- newspaper clipping covers (research/covers.py): the picture carries its own headline */
+.cover.clip { background: #f3ecdc; aspect-ratio: 1200 / 630; padding: 0; }
+.cover.clip::before, .cover.clip::after { display: none; }
+.cover.clip .photo { object-fit: cover; z-index: 0; }
+.lead.clip-lead { display: block; max-height: none; min-height: 0; padding: 0; background: #16181f; }
+.lead.clip-lead::before, .lead.clip-lead::after { display: none; }
+.clip-lead .clip-img { display: block; width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; }
+.clip-lead .clip-body { position: relative; padding: 1.1rem 1.5rem 1.3rem; }
+.clip-lead .clip-body h2 { margin-top: 0; }

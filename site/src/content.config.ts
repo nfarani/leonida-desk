@@ -20,7 +20,8 @@ const articles = defineCollection({
     published_at: date,
     updated_at: date,
     editorial_bucket: z.enum(['BREAKING', 'DISCOVERY', 'EXPLAINER', 'EVERGREEN']),
-    verification_status: z.enum(['CONFIRMED', 'HIGH_CONFIDENCE_REPORT', 'CREDIBLE_RUMOUR', 'COMMUNITY_DISCOVERY', 'THEORY', 'SPECULATION', 'FALSE_OR_DEBUNKED']),
+    // Optional: blog posts written from the editor's own notes carry no label (operator decision, 10 Dec 2026).
+    verification_status: z.enum(['CONFIRMED', 'HIGH_CONFIDENCE_REPORT', 'CREDIBLE_RUMOUR', 'COMMUNITY_DISCOVERY', 'THEORY', 'SPECULATION', 'FALSE_OR_DEBUNKED']).nullable().optional(),
     game: z.string().nullable().optional(),
     section: z.enum(['gaming', 'tech']).default('gaming'),
     tags: z.array(z.string()).default([]),

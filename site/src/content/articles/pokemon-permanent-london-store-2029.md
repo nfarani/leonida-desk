@@ -6,10 +6,9 @@ title: A permanent Pokémon store is coming to London by 2029, the first of seve
 slug: pokemon-permanent-london-store-2029
 description: The Pokémon Company plans a permanent London store, the first of several outside Asia. What was announced, what London has had before, and what is still unknown.
 hero_media:
-  src: /covers/pokemon-permanent-london-store-2029.png
-  alt: A permanent Pokémon store is coming to London by 2029, the first of several outside Asia
-  credit: Leonida Desk
-  generated: true
+  src: /images/pokemon-permanent-london-store-2029.jpg
+  alt: Inside the Pokémon Center Mega Tokyo store
+  credit: 'Photo: Maplestrip, CC BY 3.0, via Wikimedia Commons'
 author: Leonida Desk
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT

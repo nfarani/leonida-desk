@@ -3,12 +3,11 @@ story_id: 1239
 parent_event_id: null
 angle_id: steam-page-and-date
 hero_media:
-  src: /covers/squadron-42-steam-page-q2-2027.png
-  alt: 'Squadron 42 gets a Steam page and a Q2 2027 date: what that settles'
-  credit: Leonida Desk
-  generated: true
+  src: /images/squadron-42-steam-page-q2-2027.jpg
+  alt: A ship in a hangar in Squadron 42
+  credit: 'Image: Roberts Space Industries International Ltd (official Steam screenshot)'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: 'Squadron 42 gets a Steam page and a Q2 2027 date: what that settles'
 slug: squadron-42-steam-page-q2-2027
 description: A trailer, a cast list, system requirements and a 150GB install size. What is now on the record for Star Citizen's single-player game, and what is not.
@@ -24,8 +23,8 @@ tags:
 article_id: squadron-42-steam-page-q2-2027
 author: Leonida Desk
 created_at: '2026-10-11T19:20:48+00:00'
-published_at: null
-updated_at: '2026-10-11T19:20:48+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 7bc92ea31d03f8f1
 sources:
 - name: IGN

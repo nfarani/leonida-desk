@@ -6,10 +6,9 @@ title: 'Cyberpunk 2077 update 2.5: dual wielding, console mods and an Edgerunner
 slug: cyberpunk-2077-update-2-5-edgerunners-2-guide
 description: What the free Edgerunners 2 update adds to Cyberpunk 2077, which platforms get mods, and how the Netflix tie-in quest fits the new anime season.
 hero_media:
-  src: /covers/cyberpunk-2077-update-2-5-edgerunners-2-guide.png
-  alt: 'Cyberpunk 2077 update 2.5: dual wielding, console mods and an Edgerunners 2 prequel'
-  credit: Leonida Desk
-  generated: true
+  src: /images/cyberpunk-2077-update-2-5-edgerunners-2-guide.jpg
+  alt: Two characters in a car in Cyberpunk 2077
+  credit: 'Image: CD PROJEKT RED (official Steam screenshot)'
 author: Leonida Desk
 editorial_bucket: BREAKING
 verification_status: CONFIRMED

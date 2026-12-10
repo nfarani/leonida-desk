@@ -6,10 +6,9 @@ title: What Rockstar's developers told Love Magazine about GTA VI
 slug: what-rockstar-told-love-magazine-about-gta-vi
 description: Five outlets have relayed one Rockstar interview. Here is what was said about politics, realism, NPCs and research, who said it, and where the reports differ.
 hero_media:
-  src: /covers/what-rockstar-told-love-magazine-about-gta-vi.png
-  alt: What Rockstar's developers told Love Magazine about GTA VI
-  credit: Leonida Desk
-  generated: true
+  src: /images/what-rockstar-told-love-magazine-about-gta-vi.jpg
+  alt: Jason and Lucia by the water in Vice City in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 author: Leonida Desk
 game: gta-vi
 content_type: news

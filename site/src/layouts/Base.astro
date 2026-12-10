@@ -48,7 +48,7 @@ const [newest] = await visibleArticles();
     {newest && <div class="ticker"><div class="wrap">
       <b>Latest</b>
       <a href={`/articles/${newest.data.slug}/`}>{newest.data.title}</a>
-      <span class="focus">Gaming and tech news · focus: <strong>GTA VI</strong></span>
+      <span class="focus">Local news from game worlds · now reporting from <strong>Leonida</strong></span>
     </div></div>}
     <main id="main"><div class="wrap"><slot /></div></main>
     <footer class="site-footer">
@@ -64,8 +64,8 @@ const [newest] = await visibleArticles();
         <nav aria-label="About this site">
           <h2>About</h2>
           <a href="/about/">About</a>
-          <a href="/editorial-standards/">Editorial standards</a>
-          <a href="/ai-disclosure/">AI and automation disclosure</a>
+          <a href="/editorial-standards/">How we write</a>
+          <a href="/ai-disclosure/">AI disclosure</a>
           <a href="/privacy/">Privacy</a>
           <a href="/rss.xml">RSS</a>
         </nav>

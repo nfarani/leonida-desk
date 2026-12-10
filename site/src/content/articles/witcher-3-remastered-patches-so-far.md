@@ -3,10 +3,9 @@ story_id: 221
 parent_event_id: null
 angle_id: remaster-patch-timeline
 hero_media:
-  src: /covers/witcher-3-remastered-patches-so-far.png
-  alt: 'The Witcher 3 Remastered, one week on: every patch and what is still open'
-  credit: Leonida Desk
-  generated: true
+  src: /images/witcher-3-remastered-patches-so-far.jpg
+  alt: Geralt watching a griffin fly over hills in The Witcher 3
+  credit: 'Image: CD PROJEKT RED (official Steam screenshot)'
 related_content: []
 status: PUBLISHED
 title: 'The Witcher 3 Remastered, one week on: every patch and what is still open'

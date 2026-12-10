@@ -3,12 +3,11 @@ story_id: 1093
 parent_event_id: null
 angle_id: radio-stations-and-podcasts
 hero_media:
-  src: /covers/gta-vi-radio-stations-podcasts-guide.png
-  alt: 'GTA VI radio: the first six stations, their hosts and the new ways to listen'
-  credit: Leonida Desk
-  generated: true
+  src: /images/gta-vi-radio-stations-podcasts-guide.jpg
+  alt: Jason and Lucia driving in a convertible in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: 'GTA VI radio: the first six stations, their hosts and the new ways to listen'
 slug: gta-vi-radio-stations-podcasts-guide
 description: Six stations named, podcasts for the first time, and radio that follows you out of the car. A reference guide to what Rockstar has revealed about GTA VI's audio.
@@ -24,8 +23,8 @@ tags:
 article_id: gta-vi-radio-stations-podcasts-guide
 author: Leonida Desk
 created_at: '2026-10-11T19:09:51+00:00'
-published_at: null
-updated_at: '2026-10-11T19:10:04+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 392041020c4ff4a6
 sources:
 - name: The Verge (games)

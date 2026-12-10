@@ -6,10 +6,9 @@ title: Red Dead Redemption 2 breaks its Steam record as PC players wait for GTA 
 slug: red-dead-redemption-2-steam-record-gta-vi-pc
 description: Red Dead Redemption 2 passed 100,000 players on Steam for the first time, the week GTA VI launched on consoles only. The numbers, the sale, and what Rockstar does next.
 hero_media:
-  src: /covers/red-dead-redemption-2-steam-record-gta-vi-pc.png
-  alt: Red Dead Redemption 2 breaks its Steam record as PC players wait for GTA VI
-  credit: Leonida Desk
-  generated: true
+  src: /images/red-dead-redemption-2-steam-record-gta-vi-pc.jpg
+  alt: Two riders in the snow in Red Dead Redemption 2
+  credit: 'Image: Rockstar Games (official Steam screenshot)'
 author: Leonida Desk
 game: gta-vi
 content_type: news

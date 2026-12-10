@@ -6,10 +6,9 @@ title: 'Who is speaking for GTA VI: Rockstar''s named voices and their roles'
 slug: who-is-speaking-for-gta-vi-rockstar-voices
 description: 'A reference list of the Rockstar people quoted about GTA VI so far: their roles as reported, what each has spoken about, and where the reports disagree.'
 hero_media:
-  src: /covers/who-is-speaking-for-gta-vi-rockstar-voices.png
-  alt: 'Who is speaking for GTA VI: Rockstar''s named voices and their roles'
-  credit: Leonida Desk
-  generated: true
+  src: /images/who-is-speaking-for-gta-vi-rockstar-voices.jpg
+  alt: A tree on a hill at sunset in Leonida in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 author: Leonida Desk
 game: gta-vi
 content_type: guide

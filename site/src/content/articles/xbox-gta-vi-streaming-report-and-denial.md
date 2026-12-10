@@ -3,10 +3,9 @@ story_id: 1001
 parent_event_id: null
 angle_id: streaming-claim-and-denial
 hero_media:
-  src: /covers/xbox-gta-vi-streaming-report-and-denial.png
-  alt: 'Xbox and GTA VI streaming: what was reported and what Xbox denied'
-  credit: Leonida Desk
-  generated: true
+  src: /images/xbox-gta-vi-streaming-report-and-denial.jpg
+  alt: A neon gas station at dusk in Vice City in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 related_content: []
 status: PUBLISHED
 title: 'Xbox and GTA VI streaming: what was reported and what Xbox denied'

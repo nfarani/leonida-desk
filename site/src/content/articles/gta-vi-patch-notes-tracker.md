@@ -6,10 +6,9 @@ title: 'GTA VI patch notes tracker: every update so far and what it fixed'
 slug: gta-vi-patch-notes-tracker
 description: Every GTA VI update in one place. Update 1.003.000 fixes progress blockers in every chapter, the weather, and removes the Xbox 60fps and first-person phone tricks.
 hero_media:
-  src: /covers/gta-vi-patch-notes-tracker.png
-  alt: 'GTA VI patch notes tracker: every update so far and what it fixed'
-  credit: Leonida Desk
-  generated: true
+  src: /images/gta-vi-patch-notes-tracker.jpg
+  alt: Vice City streets and skyline by day in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 author: Leonida Desk
 game: gta-vi
 content_type: tracker
@@ -21,12 +20,12 @@ tags:
 - updates
 - bugs
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-3731-gta-vi-patch-tracker
 article_id: gta-vi-patch-notes-tracker
 created_at: '2026-11-30T16:00:03+00:00'
-published_at: null
-updated_at: '2026-11-30T16:00:31+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 37fc510d2a0e4c7a
 sources:
 - name: Push Square

@@ -3,12 +3,11 @@ story_id: 1175
 parent_event_id: null
 angle_id: reviews-versus-sales
 hero_media:
-  src: /covers/crimson-desert-reviews-versus-sales.png
-  alt: 'Crimson Desert: why an exec says the reviews missed what 6 million buyers found'
-  credit: Leonida Desk
-  generated: true
+  src: /images/crimson-desert-reviews-versus-sales.jpg
+  alt: A rider overlooking a valley in Crimson Desert
+  credit: 'Image: Pearl Abyss (official Steam screenshot)'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: 'Crimson Desert: why an exec says the reviews missed what 6 million buyers found'
 slug: crimson-desert-reviews-versus-sales
 description: A Pearl Abyss executive says critics played a different build with too little time. Her argument, the facts around it, and the reply from critics.
@@ -23,8 +22,8 @@ tags:
 article_id: crimson-desert-reviews-versus-sales
 author: Leonida Desk
 created_at: '2026-10-11T19:20:48+00:00'
-published_at: null
-updated_at: '2026-10-11T19:20:48+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: a94563e88879c2e7
 sources:
 - name: Kotaku

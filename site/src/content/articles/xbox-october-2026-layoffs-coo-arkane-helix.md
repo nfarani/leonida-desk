@@ -6,10 +6,9 @@ title: 'Xbox''s October: more layoffs, a departing COO, Arkane''s deadline and a
 slug: xbox-october-2026-layoffs-coo-arkane-helix
 description: Four Xbox stories from one week, side by side. What Microsoft has said, what is only reported, and which dates to watch in November.
 hero_media:
-  src: /covers/xbox-october-2026-layoffs-coo-arkane-helix.png
-  alt: 'Xbox''s October: more layoffs, a departing COO, Arkane''s deadline and an $1,800 console'
-  credit: Leonida Desk
-  generated: true
+  src: /images/xbox-october-2026-layoffs-coo-arkane-helix.jpg
+  alt: Xbox Series X and Series S consoles
+  credit: 'Photo: Kyu3a, CC BY-SA 4.0, via Wikimedia Commons'
 author: Leonida Desk
 editorial_bucket: EXPLAINER
 verification_status: HIGH_CONFIDENCE_REPORT

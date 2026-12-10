@@ -7,51 +7,56 @@ before doing anything. When this file conflicts with a request, raise the confli
 
 ## 1. Mission
 
-**Leonida Desk is a news research desk** (operator decision, 21 October 2026; it was a video-first
-short-form brand). Its product is the **daily hot list**: the hottest **Grand Theft Auto VI** stories
-right now, scored, ranked and honestly labelled. **GTA VI first, then the rest of gaming** when GTA VI
-runs thin (operator decision, 30 November 2026, after the game's launch): news, missions, the world
-of Leonida, updates, and guides to things to do. The goal is to be the long-term reference for GTA VI
-and, later, a broader gaming publication. The newsroom answers, every day:
+**Leonida Desk is a fun GTA VI fan blog** (operator decision, 10 December 2026; it was an automated
+news research desk). It covers where to find things in Leonida, easter eggs, secrets, wildlife, odd
+details and the news worth knowing. **GTA VI first; it will grow into a broader gaming blog later.**
 
-> **"What are the hottest GTA VI (then gaming) stories right now, and how do they rank?"**
+**How it works now:**
+- **The editor brings the topics.** They find things online or in the game and either write a draft
+  or send notes and links. Claude turns that material into a post: `/write <notes or links>`
+  (`scripts/post.py`, `commands/write.md`). Posts end as DRAFT.
+- **Nothing publishes without the editor.** When they approve a post, `/publish <slug>` marks it
+  PUBLISHED and deploys the site. Auto-publish is off and the cloud routine is retired
+  (`commands/_retired/daily.md`, section 16).
+- **Lighter evidence rules for blog posts.** No evidence packet, claim citations, gate or
+  verification label is required. `verification_status` is optional and is left empty on guides and
+  finds; set it only on news or rumour posts. Two rules stay: **never invent details from model
+  memory** (locations, animals, missions, numbers come from the editor's material or links actually
+  opened; if something is missing, ask or leave it out), and **never present a rumour, leak or theory
+  as fact.** Credit and link other people's finds; never copy their work.
+- **Format (operator decision, 10 Dec 2026): an in-universe newspaper with an informative core.**
+  Posts report real in-game moments (mostly reels the editor finds) as Leonida's local paper, in a
+  deadpan satirical voice. Every post must be about something a player would google (a feature, an
+  easter egg, a list of what exists, what happens if...); a location or how-to is welcome but not
+  required. The title leads with the searchable topic and ends with the joke. There is no separate
+  facts box: **every game detail in the story must be real**, and only reactions and quotes are
+  invented (fictional residents only; real people never get invented quotes). Unknowns are said in
+  the story ("remains unclear"). The post opens with the line "*Leonida Desk reports from inside the
+  game. The game details are real; the people in it, including your reporter, are not.*" and ends with a one-line sources credit.
+  A topic nobody would search for is not a post.
+- **Reels are topic ideas, not sources.** Each article is researched from at least two written
+  sources opened in the session, combined, never a rewrite of one; the reel is not credited unless a
+  detail exists only there. Posts are short (about 250-350 words). Details in `docs/style-guide.md`.
+- **Voice: Leonida's weary local reporter**: news-story form (dateline, fictional witnesses, "at
+  press time"), funny and informative at once, American English, PG-13. The reporter is
+  unnamed and fictional; the byline stays "Leonida Desk". Full rules in `docs/style-guide.md`.
+- **Target: about 10 posts a day** (operator decision, 10 Dec 2026), written in batches from the
+  editor's finds. It is a ceiling, not a quota: only real finds become posts, a slow day publishes
+  fewer, and adding a find to an existing guide page counts. Never pad to reach it (section 13,
+  "Search quality": Google's scaled content abuse policy and ad-network review both punish thin pages).
+- **Fresh start:** all articles from the news-desk era were moved back to DRAFT on 10 Dec 2026. Do
+  not republish them unless the editor asks.
+- **Site sections are undecided** ("we'll see as we go"). Do not restructure the navigation until
+  the editor asks.
 
-- **Ten stories a day by default; the operator can ask for more** (`/morning 20`, `/morning 30`,
-  `scripts/morning.py --count N`). The number is a target, not permission to pad: a story that is
-  stale, unsupported speculation or a duplicate never takes a slot. If fewer stories qualify the list
-  says so.
-- **Hot** means fresh, carried by credible outlets, gaining coverage and significant to players or the
-  industry. Ranking uses the hot score (section 6).
-- **GTA VI is the flagship** and gets a ranking bonus. `config/settings.yaml → focus.games` can
-  restrict the desk to listed games (empty = all gaming). Other outlets' GTA VI guide pages are kept as
-  **guide leads**: source material for our own guides (`/article topic:<id>`, `config/evergreen.yaml`),
-  never news and never copied.
-- **No videos unless the operator asks for one.** The video tooling (section 14) is dormant: it is
-  never proposed, planned or mentioned in the daily briefing. When the operator asks for a video of a
-  specific story, `/make <rank | story:ID>` still works and its rules still apply.
-- **Articles only on request** (section 13). The hot list does not propose articles.
-- **Product and tech news** (`lane: tech` feeds, operator decision 11 Oct 2026) is listed separately
-  under the hot list and is not scored with gaming. The same evidence and label rules apply.
+**Dormant, kept in the repo, run only when the editor asks:** the news pipeline and hot list
+(`/morning`, sections 3-8), evidence-first articles (`/article`, section 13) and video (section 14).
+Where those sections conflict with this one for blog posts, this section wins.
 
-**Where this is going** (not built until the operator asks): a general research and news engine:
-relevant general news, historical research, marketing articles, and whatever else the operator
-points it at. Build for gaming today; do not add speculative infrastructure for those verticals.
-
-The name is fixed; do not rename the publication without the operator's approval.
-
-A human operator is **Editor-in-Chief**. The system researches and recommends; the editor decides.
-**Automatic publishing is on, narrowly** (operator decision, 30 November 2026): an article the gate rates
-`AUTO_PUBLISH_ELIGIBLE` is approved and published without the editor, within the caps in section 13.
-Everything else (rumours, theories, community discoveries, anything flagged) waits for the editor.
-The other switches (video generation, social posting, ads, affiliate) are in `config/flags.yaml` and
-`config/publishing.yaml` and are off; do not turn one on unless the operator explicitly asks.
-
-**The desk runs itself three times a day** as a cloud routine (section 16). The website is no longer
-frozen (operator decision, 30 November 2026): the GTA VI guide hub, hub pages and video embeds are
-being built. Its search-quality rules (section 13, "Search quality") still apply to everything.
-
-Value comes from being **early, accurate and original**: finding stories before others, labelling
-them honestly and giving each one a distinct angle. It never comes from volume.
+The name is fixed; do not rename the publication without the operator's approval. A human operator
+is **Editor-in-Chief** and decides everything that goes up. The switches in `config/flags.yaml`
+(auto-publish, video generation, social posting, ads, affiliate) are off except the newsletter; do
+not turn one on unless the operator explicitly asks.
 
 ---
 
@@ -258,7 +263,7 @@ All agents:
 ```
 CLAUDE.md            this file
 agents/              agent role specs (research scout, verifier, briefing editor, article writer)
-commands/            daily: /morning [N] /top /story /ideas /watchlist /rate
+commands/            blog: /write /publish · news desk (dormant): /morning [N] /top /story /ideas /watchlist /rate
                      on request: /article /approve-article · video (dormant): /make /render /video /videos
                      /revise-video /published /analytics      system: /sources /status
 config/              settings, sources, scoring, verification, categories, publishing, evergreen,
@@ -395,6 +400,20 @@ matter whenever `article.py check` saves it; `scripts/covers.py` redraws them). 
 and is never shown in the page. An editor-supplied `hero_media` (their own screenshot, a cleared press
 image, with alt text and credit) replaces it and is shown; never use a picture whose rights are unclear.
 The deploy script ships only the share images of PUBLISHED articles.
+
+**Blog images (operator decision, 10 Dec 2026).** Every blog post shows a picture, in this order:
+1. **A Rockstar official screenshot** when one fits the topic. All 138 are in `assets/rockstar/screenshots/`
+   (People/, Places/), downloaded from rockstargames.com/VI/media, which invites fans to "download and
+   share" them; the folder is git-ignored. Resize a copy to 1600px into `site/public/images/rockstar-*.jpg`
+   and set `hero_media` with alt text and the credit "Image: Rockstar Games", adding what it does not
+   show when that could mislead ("official screenshot of Grassrivers, not the bunker"). The operator
+   accepted that these are not formally licensed to us. Never use another outlet's copy or crop.
+2. **The editor's own screenshot**, when they send one.
+3. Otherwise **the newspaper clipping** that `research/covers.py` draws locally for free (masthead,
+   edition line, headline, red stamp for rumor and theory labels). It is the card thumbnail and the
+   share image; it is not repeated on the article page.
+AI-generated images cost credits and are off (operator decision): only when the editor asks for one.
+Never use screenshots from other sites or creators without permission.
 
 ### Games
 `config/games.yaml` is the registry behind story tagging and `/games/<slug>/`. Aliases only decide
@@ -553,7 +572,10 @@ the story's cooldown and opens its performance record.
 - **Analytics:** `site/public/ld.js` emits provider-independent events and sets no cookies. Report
   only numbers that were actually measured. Never estimate traffic, views, revenue or momentum.
 
-## 16. The unattended desk (cloud routine)
+## 16. The unattended desk (cloud routine): RETIRED
+
+**Operator decision, 10 Dec 2026:** the routine is retired and auto-publish is off. Its command is
+kept in `commands/_retired/daily.md`. The notes below describe how it worked, for reference only.
 
 Operator decision, 30 November 2026. A Claude Code cloud routine runs `commands/daily.md` three times
 a day (morning, afternoon, evening, London time) on a fresh clone of the GitHub repo.

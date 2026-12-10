@@ -35,3 +35,6 @@ __pycache__/
 *.mov
 *.mkv
 *.webm
+
+# Rockstar official screenshots (downloaded from rockstargames.com/VI/media); only the resized copies used in posts are committed
+assets/rockstar/

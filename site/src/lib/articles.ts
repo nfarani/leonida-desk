@@ -50,5 +50,5 @@ export function related(article: Article, all: Article[], limit = 3): Article[] 
 
 export function fmtDate(d: Date | null | undefined): string {
   if (!d) return 'Not yet published';
-  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 }

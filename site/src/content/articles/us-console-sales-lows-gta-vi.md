@@ -3,12 +3,11 @@ story_id: 1195
 parent_event_id: null
 angle_id: us-hardware-numbers
 hero_media:
-  src: /covers/us-console-sales-lows-gta-vi.png
-  alt: US console sales are at record lows. Can GTA VI fix that?
-  credit: Leonida Desk
-  generated: true
+  src: /images/us-console-sales-lows-gta-vi.jpg
+  alt: Jason and Lucia in a car on a coastal road in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: US console sales are at record lows. Can GTA VI fix that?
 slug: us-console-sales-lows-gta-vi
 description: Xbox units down 33%, PlayStation down 25%, and average prices at all-time highs. The numbers behind Circana's warning, and the limits of a GTA VI rescue.
@@ -25,8 +24,8 @@ tags:
 article_id: us-console-sales-lows-gta-vi
 author: Leonida Desk
 created_at: '2026-10-11T19:20:48+00:00'
-published_at: null
-updated_at: '2026-10-11T19:20:48+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 43a3dddc18e73faf
 sources:
 - name: Eurogamer

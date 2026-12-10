@@ -6,10 +6,9 @@ title: 'Rockstar staff vote 75% against union recognition: what it changes'
 slug: rockstar-union-recognition-vote
 description: Rockstar employees rejected formal recognition of their union in a vote held over GTA VI's launch. The numbers, what each side said, and what happens next.
 hero_media:
-  src: /covers/rockstar-union-recognition-vote.png
-  alt: 'Rockstar staff vote 75% against union recognition: what it changes'
-  credit: Leonida Desk
-  generated: true
+  src: /images/rockstar-union-recognition-vote.jpg
+  alt: Vice City towers along the waterfront in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 author: Leonida Desk
 game: gta-vi
 content_type: news

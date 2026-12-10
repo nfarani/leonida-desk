@@ -1,11 +1,11 @@
 // Publication identity. Keep in step with config/publishing.yaml -> publication.
 export const SITE = {
   name: 'Leonida Desk',
-  tagline: 'Gaming and tech news, discoveries and explainers, with the sources shown.',
+  tagline: 'Local news from the worlds of video games. First stop: Leonida.',
   description:
-    'An independent gaming news blog with a close focus on Grand Theft Auto VI, plus product news from the wider world of gadgets and software. Every factual claim is traced to a source and carries a verification label.',
+    'Local news from the worlds of video games, starting with GTA VI and the state of Leonida: secrets, easter eggs, wildlife and strange happenings, reported by a weary local reporter, with the game details kept real.',
   byline: 'Leonida Desk',
-  locale: 'en-GB',
+  locale: 'en-US',
 };
 
 export const BUCKETS = {

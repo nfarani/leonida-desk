@@ -3,12 +3,11 @@ story_id: 1685
 parent_event_id: null
 angle_id: apple-home-lineup
 hero_media:
-  src: /covers/apple-homeview-reported-details.png
-  alt: 'Apple''s reported HomeView hub: everything claimed before Tuesday''s event'
-  credit: Leonida Desk
-  generated: true
+  src: /images/apple-homeview-reported-details.jpg
+  alt: Aerial view of Apple Park in Cupertino
+  credit: 'Photo: Nils Huenerfuerst (CC0), via Wikimedia Commons'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: 'Apple''s reported HomeView hub: everything claimed before Tuesday''s event'
 slug: apple-homeview-reported-details
 description: A name, four colours, no App Store and a mid-November release, all from one Bloomberg report. What is claimed about Apple's home line-up, in one table.
@@ -25,8 +24,8 @@ tags:
 article_id: apple-homeview-reported-details
 author: Leonida Desk
 created_at: '2026-10-11T19:20:49+00:00'
-published_at: null
-updated_at: '2026-10-11T19:21:01+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 273cb7e537090e60
 sources:
 - name: Engadget

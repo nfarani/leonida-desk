@@ -6,10 +6,9 @@ title: 'BioWare closed a week ago: what we know about the cancelled Mass Effect'
 slug: bioware-closure-one-week-on
 description: BioWare is closed and its next Mass Effect is cancelled. What the studio said, what the leaked trailer and insider claims show, and what is still unclear.
 hero_media:
-  src: /covers/bioware-closure-one-week-on.png
-  alt: 'BioWare closed a week ago: what we know about the cancelled Mass Effect'
-  credit: Leonida Desk
-  generated: true
+  src: /images/bioware-closure-one-week-on.jpg
+  alt: A sunrise over the Citadel in Mass Effect Legendary Edition
+  credit: 'Image: Electronic Arts (official Steam screenshot)'
 author: Leonida Desk
 editorial_bucket: EXPLAINER
 verification_status: HIGH_CONFIDENCE_REPORT

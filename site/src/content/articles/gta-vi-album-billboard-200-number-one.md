@@ -6,10 +6,9 @@ title: 'GTA VI: The Album hits No. 1 on the Billboard 200, a first for a game so
 slug: gta-vi-album-billboard-200-number-one
 description: GTA VI's soundtrack is the first game album to top the Billboard 200. The numbers behind it, and how far it outran every game soundtrack before it.
 hero_media:
-  src: /covers/gta-vi-album-billboard-200-number-one.png
-  alt: 'GTA VI: The Album hits No. 1 on the Billboard 200, a first for a game soundtrack'
-  credit: Leonida Desk
-  generated: true
+  src: /images/gta-vi-album-billboard-200-number-one.jpg
+  alt: A crowded nightclub dance floor in Vice City in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 author: Leonida Desk
 game: gta-vi
 content_type: news

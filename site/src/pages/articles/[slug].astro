@@ -41,7 +41,7 @@ const jsonLd = published ? {
         {updated && <time datetime={d.updated_at?.toISOString()}>Updated {fmtDate(d.updated_at)}</time>}
         {!published && <span class="status">{d.status.replace('_', ' ')}</span>}
       </div>
-      <div class="label-note"><Badge label={d.verification_status} /> <span>{LABELS[d.verification_status].meaning}</span></div>
+      {d.verification_status && <div class="label-note"><Badge label={d.verification_status} /> <span>{LABELS[d.verification_status].meaning}</span></div>}
     </header>
     <div class="article-layout">
       <div class="article-main">
@@ -52,8 +52,9 @@ const jsonLd = published ? {
       <aside class="aside">
         <section class="box sources" aria-labelledby="sources-h">
           <h2 id="sources-h">Sources</h2>
-          <ol>{d.sources.map((s) => <li><a href={s.url} rel="noopener nofollow">{s.name}{s.title ? `: ${s.title}` : ''}</a>{s.published_at ? `, ${s.published_at.slice(0, 10)}` : ''}</li>)}</ol>
-          <p><a href="/editorial-standards/">How we label and check claims</a> · <a href="/ai-disclosure/">How automation is used</a></p>
+          {d.sources.length > 0 && <ol>{d.sources.map((s) => <li><a href={s.url} rel="noopener nofollow">{s.name}{s.title ? `: ${s.title}` : ''}</a>{s.published_at ? `, ${s.published_at.slice(0, 10)}` : ''}</li>)}</ol>}
+          {d.sources.length === 0 && <p>No outside sources for this post.</p>}
+          <p><a href="/editorial-standards/">How we write</a> · <a href="/ai-disclosure/">How automation is used</a></p>
         </section>
         {latest.length > 0 && <section class="rail" aria-labelledby="latest-h">
           <h2 class="rail-head" id="latest-h">Latest</h2>

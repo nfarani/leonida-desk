@@ -1,6 +1,6 @@
 ---
 import { LABELS } from '../config';
 const { label } = Astro.props;
-const l = LABELS[label];
+const l = label ? LABELS[label] : undefined;
 ---
-<span class={`badge ${l.tone}`} title={l.meaning}>{l.text}</span>
+{l && <span class={`badge ${l.tone}`} title={l.meaning}>{l.text}</span>}

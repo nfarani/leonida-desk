@@ -16,7 +16,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
 <Base jsonLd={jsonLd}>
   <div class="intro">
     <h1>{SITE.tagline}</h1>
-    <span>Every article carries a verification label and links its sources. <a href="/editorial-standards/">How we work</a></span>
+    <span>A fan blog about exploring Leonida. <a href="/about/">About us</a></span>
   </div>
   {lead
     ? <section class="top" aria-label="Top stories">
@@ -33,7 +33,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
           </li>)}</ol>
         </aside>}
       </section>
-    : <p class="empty">Nothing has been published yet. Articles appear here once they pass our checks.</p>}
+    : <p class="empty">Nothing here yet. The first posts are on their way.</p>}
   {more.length > 0 && <section class="section">
     <div class="section-head"><h2>More stories</h2><a href="/latest/">See everything</a></div>
     <div class="grid">{more.slice(0, 6).map((a) => <ArticleCard article={a} />)}</div>

@@ -3,12 +3,11 @@ story_id: 1237
 parent_event_id: null
 angle_id: full-build-threat
 hero_media:
-  src: /covers/gta-vi-leaker-full-build-threat-explained.png
-  alt: 'GTA VI leaker threatens a full build: what is claimed and what is not known'
-  credit: Leonida Desk
-  generated: true
+  src: /images/gta-vi-leaker-full-build-threat-explained.jpg
+  alt: Vice City skyline at night in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 title: 'GTA VI leaker threatens a full build: what is claimed and what is not known'
 slug: gta-vi-leaker-full-build-threat-explained
 description: A leaker says a full GTA VI build goes out if a crypto target is hit. What the message says, what outlets have verified, and why the terms deserve suspicion.
@@ -25,8 +24,8 @@ sensitive: true
 article_id: gta-vi-leaker-full-build-threat-explained
 author: Leonida Desk
 created_at: '2026-10-11T19:09:51+00:00'
-published_at: null
-updated_at: '2026-10-11T19:10:04+00:00'
+published_at: '2026-12-10T21:34:37+00:00'
+updated_at: '2026-12-10T21:34:37+00:00'
 content_hash: 811bba0cb59d07cf
 sources:
 - name: IGN

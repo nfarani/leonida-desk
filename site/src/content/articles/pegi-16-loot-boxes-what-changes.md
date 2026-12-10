@@ -6,10 +6,9 @@ title: 'PEGI is re-rating loot box games to 16: what changes and what does not'
 slug: pegi-16-loot-boxes-what-changes
 description: Digital games with paid random items are moving from PEGI 3, 7 or 12 to PEGI 16. Which games are affected, why, and what the change leaves out.
 hero_media:
-  src: /covers/pegi-16-loot-boxes-what-changes.png
-  alt: 'PEGI is re-rating loot box games to 16: what changes and what does not'
-  credit: Leonida Desk
-  generated: true
+  src: /images/pegi-16-loot-boxes-what-changes.jpg
+  alt: A mockup of a video game loot box screen
+  credit: 'Photo: Sameboat, CC BY-SA 4.0, via Wikimedia Commons'
 author: Leonida Desk
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT
