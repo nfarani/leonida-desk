@@ -44,7 +44,7 @@ details and the news worth knowing. **GTA VI first; it will grow into a broader 
   editor's finds. It is a ceiling, not a quota: only real finds become posts, a slow day publishes
   fewer, and adding a find to an existing guide page counts. Never pad to reach it (section 13,
   "Search quality": Google's scaled content abuse policy and ad-network review both punish thin pages).
-- **Comments ("Letters to the Desk", operator decision 10 Dec 2026).** Readers comment under every
+- **Comments (operator decision 10 Dec 2026).** Readers comment under every
   published article with a display name only. Comments live in Cloudflare D1 (`leonida-desk-comments`,
   binding `COMMENTS`, schema in `site/migrations/`) and **every comment is pending until the editor
   approves it** at `/moderate/` (sign in once with `/moderate/?token=<MODERATION_TOKEN>`; the token

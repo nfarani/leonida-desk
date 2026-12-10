@@ -5,15 +5,15 @@ interface Props { slug: string }
 const { slug } = Astro.props;
 ---
 <section class="comments section" aria-labelledby="comments-h" data-slug={slug}>
-  <div class="section-head"><h2 id="comments-h">Letters to the Desk</h2></div>
+  <div class="section-head"><h2 id="comments-h">Comments</h2></div>
   <ol class="comment-list" aria-live="polite"><li class="comment-empty">Loading comments…</li></ol>
   <form class="comment-form" novalidate>
     <label>Name <input name="name" maxlength="40" autocomplete="nickname" required /></label>
     <label>Comment <textarea name="body" rows="4" maxlength="2000" required></textarea></label>
     <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off" /></label>
     <div class="comment-foot">
-      <button type="submit">Send to the Desk</button>
-      <p class="comment-note">Comments are read before they appear. Be kind; keep it about the game. See our <a href="/privacy/">privacy page</a>.</p>
+      <button type="submit">Post comment</button>
+      <p class="comment-note">Comments appear once approved. Be kind; keep it about the game. See our <a href="/privacy/">privacy page</a>.</p>
     </div>
     <p class="comment-status" role="status"></p>
   </form>
@@ -35,7 +35,7 @@ const { slug } = Astro.props;
         if (!comments.length) {
           const li = document.createElement('li');
           li.className = 'comment-empty';
-          li.textContent = 'No letters yet. Be the first.';
+          li.textContent = 'No comments yet. Be the first.';
           list.append(li);
         }
         for (const c of comments) {
@@ -69,7 +69,7 @@ const { slug } = Astro.props;
         const res = await r.json().catch(() => ({}));
         if (r.ok) {
           form.reset();
-          status.textContent = 'Thanks. Your letter will appear once the Desk has read it.';
+          status.textContent = 'Thanks! Your comment will appear once it has been approved.';
         } else {
           status.textContent = res.error ?? 'Something went wrong. Try again later.';
         }
