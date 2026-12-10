@@ -13,6 +13,7 @@ BUCKET="${DB_BUCKET:-leonida-desk-data}"
 KEY="gta6_intel.db.gz"
 DB="data/gta6_intel.db"
 [ -d "$HOME/.nvm/versions/node" ] && N="$(ls -d "$HOME"/.nvm/versions/node/v22* 2>/dev/null | sort -V | tail -1)" && [ -n "${N:-}" ] && export PATH="$N/bin:$PATH"
+export WRANGLER_SEND_METRICS=false
 W() { (cd site && npx --yes wrangler "$@"); }
 
 case "${1:-}" in

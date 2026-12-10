@@ -14,10 +14,13 @@ Use `python` (or `.venv/bin/python`). No paid APIs: you do the judging and writi
 ## 1. Set up
 ```bash
 python -m pip install -q -r requirements-desk.txt
-bash scripts/db_sync.sh pull          # the research database lives in R2, never in git
-[ -f data/gta6_intel.db ] || python scripts/init_db.py
+python scripts/init_db.py             # a fresh research database every run
+python scripts/article.py list        # what we have already written: never cover these again
 ```
-If `db_sync.sh pull` fails, stop and report it: a run on an empty database re-discovers old stories.
+The research database is not kept between runs (operator decision, 10 Dec 2026: R2 storage is not
+enabled on the account). Discovery only looks at the last 7 days, and duplicates are caught by checking
+every candidate against the articles already in `site/src/content/articles/` (titles and topics, not
+just slugs). If a story is clearly one we already covered, update that article or skip it.
 
 ## 2. Research
 ```bash
@@ -52,7 +55,6 @@ Follow `commands/article.md` step by step: packet, open every cited source, clai
 ## 5. Save and ship the drafts
 ```bash
 python -m pytest -q                    # must pass; if it fails, do not push, report it
-bash scripts/db_sync.sh push
 git add site/src/content/articles site/public/covers site/public/images data/evidence
 git commit -m "News run: <n> drafts for review"
 git pull --rebase && git push origin HEAD:main

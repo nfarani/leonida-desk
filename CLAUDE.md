@@ -13,7 +13,8 @@ publication with two sides:
 1. **News**: gaming, tech and entertainment (film, TV and music, game-related stories preferred;
    no celebrity gossip; feeds in `config/sources.yaml`, lane `entertainment`), written straight and factual in an
    IGN/Eurogamer register, byline "Open World Times", evidence-first under sections 2-4 and 13.
-   **A cloud routine researches and drafts about 5 news articles every morning** (`commands/news.md`);
+   **A cloud routine researches and drafts about 5 news articles every morning** (`commands/news.md`,
+   on a fresh research database each run: R2 is not enabled on the Cloudflare account);
    the editor approves with `/publish`. Nothing publishes itself.
 2. **The Leonida Desk**: in-universe GTA VI reporting (sections below), researched by the editor from
    reels and written by Claude in the voice of **Walt Hargrove**, a fictional old-school newsman. He
