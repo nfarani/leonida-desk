@@ -1,0 +1,183 @@
+{
+  "packet_id": "story-629",
+  "story_id": 629,
+  "parent_event_id": null,
+  "story_ids": [
+    629
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:55:13+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 629,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "title": "The Mummy Officially Gets a New Release Before Book of the Dead",
+      "published_at": "2026-12-10T18:31:13+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:58:43+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 629,
+      "publisher": "imagecomics.com",
+      "url": "https://imagecomics.com/press-releases/superstar-erica-henderson-presents-the-mummy-raise-the-dead-inspired-by-universal-pictures-blockbuster-the-mummy-1999-from-skybound-image-comics-universal",
+      "title": "Superstar Erica Henderson presents The Mummy: Raise the Dead (Image Comics press release)",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:58:45+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 629,
+      "publisher": "aiptcomics.com",
+      "url": "https://aiptcomics.com/2026/12/10/skybound-the-mummy-raise-the-dead-1/",
+      "title": "Skybound announces The Mummy: Raise the Dead #1, a sequel to the 1999 film",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:58:45+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: The Mummy Officially Gets a New Release Before Book of the Dead",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "source_date": "2026-12-10T18:31:13+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Mummy returns to theaters next year with Book of the Dead, but a new comic will unveil an untold story in the series first",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Skybound, Image Comics and Universal will publish a five-issue Mummy comic miniseries, The Mummy: Raise the Dead, first revealed by SlashFilm, with the first issue due March 3, 2027.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "source_date": "2026-12-10T18:31:13+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: As revealed by SlashFilm, Image, Skybound and Universal will publish the five-issue limited series, first issue March 3, 2027.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Polygon says The Mummy: Book of the Dead is due October 15, 2027, and the comic is not a direct prequel to it but fills unexplained gaps in the timeline between the first two films.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "source_date": "2026-12-10T18:31:13+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: film slated for Oct. 15; won't be direct prequel; fill in unexplained gaps in the timeline.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Per the official synopsis cited by Polygon, the comic introduces the mysterious Shammuramat, an undead Egyptian priestess.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "source_date": "2026-12-10T18:31:13+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: According to official synopsis, introduces Shammuramat, an undead Egyptian priestess.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Polygon says Matt Bettinelli-Olpin and Tyler Gillett direct Book of the Dead, with Brendan Fraser, Rachel Weisz, John Hannah, Arnold Vosloo, Oded Fehr and Kevin J. O'Connor returning, and that the film disregards Tomb of the Dragon Emperor.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "source_date": "2026-12-10T18:31:13+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon Everything we know section.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Image's press release says the series is written, drawn and coloured by Erica Henderson, with inks by Tom Fowler and lettering by DC Hopkins.",
+      "source_id": "s2",
+      "source_url": "https://imagecomics.com/press-releases/superstar-erica-henderson-presents-the-mummy-raise-the-dead-inspired-by-universal-pictures-blockbuster-the-mummy-1999-from-skybound-image-comics-universal",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Press release: multi-award-winning writer/artist/colorist Erica Henderson, inker Tom Fowler, letterer DC Hopkins.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The press release says the story follows Rick O'Connell proving his worth to Evelyn Carnahan's high-society family, stepping into a train robbery and facing a death cult trying to resurrect an ancient priestess.",
+      "source_id": "s2",
+      "source_url": "https://imagecomics.com/press-releases/superstar-erica-henderson-presents-the-mummy-raise-the-dead-inspired-by-universal-pictures-blockbuster-the-mummy-1999-from-skybound-image-comics-universal",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Press release plot paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The press release says the series picks up after the 1999 film and fills in some of the decade between the first two movies, per Henderson.",
+      "source_id": "s2",
+      "source_url": "https://imagecomics.com/press-releases/superstar-erica-henderson-presents-the-mummy-raise-the-dead-inspired-by-universal-pictures-blockbuster-the-mummy-1999-from-skybound-image-comics-universal",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Henderson quote: pick up where we left off in 1999, and fill in some of the decade that takes place between the first two movies.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The press release says issue 1 has a main cover by Henderson and Fowler plus variants including covers by Sweeney Boo, a Joe Quinones connecting cover, and a film photo variant.",
+      "source_id": "s2",
+      "source_url": "https://imagecomics.com/press-releases/superstar-erica-henderson-presents-the-mummy-raise-the-dead-inspired-by-universal-pictures-blockbuster-the-mummy-1999-from-skybound-image-comics-universal",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Press release variant list.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "AIPT says Skybound's Universal Monsters comics have sold more than one million copies worldwide, and this series expands the partnership to Universal's blockbuster film franchises.",
+      "source_id": "s3",
+      "source_url": "https://aiptcomics.com/2026/12/10/skybound-the-mummy-raise-the-dead-1/",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "AIPT: Universal Monsters comics sold more than one million copies worldwide; marks an expansion into Universal's blockbuster film franchises.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "AIPT describes the five-issue miniseries as set between the original 1999 film and The Mummy Returns.",
+      "source_id": "s3",
+      "source_url": "https://aiptcomics.com/2026/12/10/skybound-the-mummy-raise-the-dead-1/",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "AIPT first paragraph.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,181 @@
+{
+  "packet_id": "story-745",
+  "story_id": 745,
+  "parent_event_id": null,
+  "story_ids": [
+    745
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:55:13+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 745,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+      "title": "BioWare Fans Put Billboard Truck Outside Game Awards: ‘Geoff, Help Us Save Mass Effect’",
+      "published_at": "2026-12-10T23:30:50+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:57:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 745,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+      "title": "Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
+      "published_at": "2026-12-10T23:30:54+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:57:15+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: BioWare Fans Put Billboard Truck Outside Game Awards: ‘Geoff, Help Us Save Mass Effect’",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+      "source_date": "2026-12-10T23:30:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The movement has been putting up billboards around the world following the closure of BioWare",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+      "source_date": "2026-12-10T23:30:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "We Are Mass Effect takes out another billboard, this time bringing the Save Mass Effect message to The Game Awards.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The #SaveMassEffect movement has put a mobile billboard truck in Los Angeles outside the Game Awards venue, the Peacock Theater, naming host Geoff Keighley with the message 'Geoff, help us save Mass Effect.'",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+      "source_date": "2026-12-10T23:30:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: truck circling the Peacock Theater, graphic calls on Keighley with the message Geoff, help us save Mass Effect.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The truck plays the song 'Uncharted Worlds' from the Mass Effect soundtrack.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+      "source_date": "2026-12-10T23:30:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: playing the song Uncharted Worlds from the Mass Effect soundtrack; IGN says composed by Sam Hulick.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The billboard also carries messages from the gamer advocacy group Players Alliance and the United Video Game Workers union.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+      "source_date": "2026-12-10T23:30:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: messages from Players Alliance and the United Video Game Workers union.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The movement has been putting up billboards around the world in the nearly two months since BioWare's closure and the cancellation of Mass Effect: Universe.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+      "source_date": "2026-12-10T23:30:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: in the nearly two months since BioWare's closure and the cancellation of Mass Effect: Universe, #SaveMassEffect has been putting up billboards around the world.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Representatives of We Are Mass Effect said the earlier billboards were meant to use shock factor to raise awareness, and the Game Awards one aims to highlight what developers are going through under major publishers.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+      "source_date": "2026-12-10T23:30:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku statement from We Are Mass Effect representatives.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "IGN says the campaign group We are Mass Effect, a group of fans who cover and promote the series online, is behind the mobile billboard, which was photographed driving around LA ahead of the show.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+      "source_date": "2026-12-10T23:30:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: We are Mass Effect has taken out another billboard; this one is mobile and has already been snapped driving around LA.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "IGN says the billboard is expected to be driving around the Peacock Theater, which is inside a mall, over the next few days.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+      "source_date": "2026-12-10T23:30:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: anyone in LA can expect to see the billboard over the next few days, driving around the Peacock Theater which is inside a mall.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "IGN, citing Bloomberg, reports EA shut down BioWare in part because it chose to invest in Star Wars: Battlefront 3 over Mass Effect 5.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+      "source_date": "2026-12-10T23:30:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: According to Bloomberg, EA shut down BioWare in part because it chose to invest in Star Wars: Battlefront 3 over Mass Effect 5.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The United Videogame Workers is a union representing game developers across the United States; Players Alliance is a consumer-rights group of gamers that recently opposed the acquisition of EA.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+      "source_date": "2026-12-10T23:30:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN descriptions of the two groups.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Kotaku notes Geoff Keighley has rarely named those responsible for specific injustices, though he called out Konami over barring Hideo Kojima from the event in 2015, and Kotaku says it will see whether he addresses BioWare's closure during the show.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+      "source_date": "2026-12-10T23:30:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku commentary paragraph.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

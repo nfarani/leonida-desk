@@ -1,0 +1,277 @@
+{
+  "packet_id": "story-342",
+  "story_id": 342,
+  "parent_event_id": null,
+  "story_ids": [
+    342
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:55:12+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 342,
+      "publisher": "GameSpot",
+      "url": "https://gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says",
+      "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+      "published_at": "2026-12-10T17:14:13+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 342,
+      "publisher": "GameSpot",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVC04R3RNQXlYdkYzdVVQZEZvd3lGcnBNWTZ2T1dqTmtaQmRPOXlZUV9BMGJYQ2hINmtBcDFvbmVqMjd3Skxsb2tIb1AtaEUtOTlGd3Q3ejZURDZCM1ctNjJHQW5VajNJck5GcGtvQ3V2dTBzUmcxOExCNUJoZ1hZeTluMjVyVzBybjZUOFIybUR5WU0?oc=5",
+      "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+      "published_at": "2026-12-10T17:15:39+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 342,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+      "title": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
+      "published_at": "2026-12-10T00:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:55:48+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 342,
+      "publisher": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSDl6bmJBMXZQVnVwU3NZSnhCZUtCR3A1VS1UZng4UGFWSW03X0tMNXlwRmQzcUU5bWY2XzRBdWJhRUQ1VE5IVTMzYXhCRDJlTkJhR1Z3RHZJbFVPRUxpeHhHWlpOUHNka0NqTnZhSzhUSGZIYWhyemFBb29sT2c5LWhKc25MYTR4Y3cxTlJGWGVhYnFrQ1JjSkZ2NGdfbTU4NU43R2FCVUU1TzdNZlpGNnpxbXdFazdSS1Zfc0NLT2d5SVctb1ByX2h2czlaTGx0V3VyQmhn?oc=5",
+      "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+      "published_at": "2026-12-10T17:27:18+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 342,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "title": "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:55:38+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s6",
+      "story_id": 342,
+      "publisher": "tweaktown.com",
+      "url": "https://www.tweaktown.com/news/115211/gta-6-hits-60-million-sales-in-a-month-it-took-gta-5-over-800-days-to-do-the-same/index.html",
+      "title": "GTA 6 hits 60 million sales in a month; it took GTA 5 over 800 days to do the same",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:55:39+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "GameSpot published a piece headlined: GTA 6 Online Might Not Be Here For A While, Report Says",
+      "source_id": "s1",
+      "source_url": "https://gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says",
+      "source_date": "2026-12-10T17:14:13+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Grand Theft Auto 6 launched in November and has performed exceptionally well, reportedly reaching 60 million copies sold in just 21 days . But a lot of people are interested in and excited about what's to come in terms of multiplayer. Those people may want to get comfortable because the next version of GTA Online isn't coming anytime soon, according to a new report. Multiple sources told Kotaku th",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "GameSpot published a piece headlined: GTA 6 Online Might Not Be Here For A While, Report Says",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVC04R3RNQXlYdkYzdVVQZEZvd3lGcnBNWTZ2T1dqTmtaQmRPOXlZUV9BMGJYQ2hINmtBcDFvbmVqMjd3Skxsb2tIb1AtaEUtOTlGd3Q3ejZURDZCM1ctNjJHQW5VajNJck5GcGtvQ3V2dTBzUmcxOExCNUJoZ1hZeTluMjVyVzBybjZUOFIybUR5WU0?oc=5",
+      "source_date": "2026-12-10T17:15:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GTA 6 Online Might Not Be Here For A While, Report Says GameSpot",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
+      "source_id": "s3",
+      "source_url": "https://pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+      "source_date": "2026-12-10T00:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Sit it out. GTA 6 is an immense and enormous game, but I suspect some of you may be eager to know what’s next. While Rockstar hasn’t commented on the next iteration of GTA Online in any official capacity, the ongoing success of the existing version suggests it will be an inevitability. Heck, the world of Leonida seems purpose-built for it! Read the full article on pushsquare.com",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Dailyhunt published a piece headlined: GTA 6 Online Might Not Be Here For A While, Report Says",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSDl6bmJBMXZQVnVwU3NZSnhCZUtCR3A1VS1UZng4UGFWSW03X0tMNXlwRmQzcUU5bWY2XzRBdWJhRUQ1VE5IVTMzYXhCRDJlTkJhR1Z3RHZJbFVPRUxpeHhHWlpOUHNka0NqTnZhSzhUSGZIYWhyemFBb29sT2c5LWhKc25MYTR4Y3cxTlJGWGVhYnFrQ1JjSkZ2NGdfbTU4NU43R2FCVUU1TzdNZlpGNnpxbXdFazdSS1Zfc0NLT2d5SVctb1ByX2h2czlaTGx0V3VyQmhn?oc=5",
+      "source_date": "2026-12-10T17:27:18+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Online Might Not Be Here For A While, Report Says Dailyhunt",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Kotaku reports, citing multiple sources, that GTA 6's online mode is still in development and likely won't arrive until summer 2027 or later.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku says it heard from multiple sources that the online mode is still very much in development, though it likely won't arrive until summer 2027 or later.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Rockstar has not announced a multiplayer mode for GTA 6; Kotaku contacted Rockstar but did not hear back before publication.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Article says Rockstar hasn't said anything about an online mode and that Kotaku contacted Rockstar without a reply before publication.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Kotaku says the plan was reportedly to release online roughly six months after launch, possibly in a beta form like Red Dead Online.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Writer says he heard the plan was to get online out roughly six months after launch, possibly as a beta similar to Red Dead Online.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Other sources told Kotaku it could arrive later than summer 2027, and some gave no timeframe at all.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Article says other sources said it could arrive later than summer 2027 and some didn't share a timeframe.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Kotaku says online rumours of a late-December launch are not accurate.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Writer states rumours that it could be out as early as late December are not accurate at all.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "At least one source implied the mode still needed a lot of work as recently as three months ago and would take a while to be ready.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Writer says at least one source implied it still had a lot of work to do as recently as three months ago.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Court documents have shown GTA 6 developers have been working on a multiplayer mode supporting at least 32 players.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Article: we know from court documents that devs have been working on a multiplayer mode that would support at least 32 players.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Players have spotted apartment buildings in GTA 6 with banners saying they will open soon, at least one mentioning 'Summer'; Kotaku calls a link to online plausible but it is speculation.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Article notes banners promising apartments will open soon, one mentioning summer, and asks if it could hint at online.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "GTA V held back its online mode for two weeks and Red Dead Online's beta arrived 30 days after Red Dead Redemption 2; GTA IV, the original Red Dead Redemption and Max Payne 3 had multiplayer on day one.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Article compares earlier Rockstar rollouts: GTA IV, RDR and Max Payne 3 day one; GTA V two weeks; RDR2 30 days.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "One source said the longer wait is because players have plenty to do in GTA 6 already.",
+      "source_id": "s5",
+      "source_url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_date": "2026-12-09T00:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Writer: one source explained the reasoning is that people have plenty to do and explore already.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "Push Square reports Kotaku's account and notes Rockstar has not commented on the next version of GTA Online in any official capacity.",
+      "source_id": "s3",
+      "source_url": "https://pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+      "source_date": "2026-12-10T00:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square says Rockstar hasn't commented officially and cites Kotaku's report of summer 2027 or later.",
+      "quote": null
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Push Square notes GTA Online took two weeks to launch after GTA 5, while Red Dead Online arrived 30 days after Red Dead Redemption 2.",
+      "source_id": "s3",
+      "source_url": "https://pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+      "source_date": "2026-12-10T00:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square article closing paragraph.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,207 @@
+{
+  "packet_id": "story-525",
+  "story_id": 525,
+  "parent_event_id": null,
+  "story_ids": [
+    525
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-10T23:55:13+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 525,
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2026/12/10/youtube-tv-now-has-over-10-million-subscribers-despite-price-hikes",
+      "title": "YouTube TV now has over 10 million subscribers despite price hikes",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:58:16+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 525,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/youtube-tv-10-million-subscribers-price-hikes-3745288",
+      "title": "YouTube TV subscriptions pass 10 million, even with prices at their highest yet",
+      "published_at": "2026-12-10T18:50:47+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 525,
+      "publisher": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/media-advertising/articles/parks-associates-traditional-pay-tv-135600490.html",
+      "title": "Parks Associates: Traditional Pay-TV Spend Declines 17% Since 2022 as YouTube TV Leads vMVPD Market with 10+ million Subscribers",
+      "published_at": "2026-12-10T13:56:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:58:16+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 525,
+      "publisher": "androidpolice.com",
+      "url": "https://www.androidpolice.com/youtube-tv-has-over-10-million-subscribers/",
+      "title": "YouTube TV has become as expensive as cable, yet 10 million people still pay",
+      "published_at": "2026-12-10T21:03:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:58:18+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "9to5Google published a piece headlined: YouTube TV now has over 10 million subscribers despite price hikes",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/10/youtube-tv-now-has-over-10-million-subscribers-despite-price-hikes",
+      "source_date": "2026-12-10T15:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Despite recent price hikes, YouTube TV has just hit a major milestone with over 10 million subscribers. But that’s slower than previously thought. more…",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: YouTube TV subscriptions pass 10 million, even with prices at their highest yet",
+      "source_id": "s2",
+      "source_url": "https://androidauthority.com/youtube-tv-10-million-subscribers-price-hikes-3745288",
+      "source_date": "2026-12-10T18:50:47+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Growth still falls short of expectations.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "9to5Google reports YouTube TV has passed 10 million subscribers, with 10.4 million from Parks Associates.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/10/youtube-tv-now-has-over-10-million-subscribers-despite-price-hikes",
+      "source_date": "2026-12-10T15:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: number, specifically 10.4 million, comes from Parks Associates.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Parks Associates says YouTube TV is nearly twice the size of its nearest competitor, DirecTV, with Hulu + Live TV third.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/10/youtube-tv-now-has-over-10-million-subscribers-despite-price-hikes",
+      "source_date": "2026-12-10T15:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: nearly twice the size of DirecTV; Hulu + Live TV third.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "YouTube TV had around 6.5 million subscribers in 2024, and a 2024 estimate projected about 12.6 million by now, which it has fallen short of.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/10/youtube-tv-now-has-over-10-million-subscribers-despite-price-hikes",
+      "source_date": "2026-12-10T15:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: in 2024 around 6.5M; 2024 estimate projected 12.6M by now.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The latest price hike pushes the base package to 89.99 dollars a month.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/10/youtube-tv-now-has-over-10-million-subscribers-despite-price-hikes",
+      "source_date": "2026-12-10T15:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: latest with base package to $89.99/month.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Parks Associates' Streaming Video Tracker estimates YouTube TV has 10.4 million US subscribers, nearly twice its closest competitor DIRECTV.",
+      "source_id": "s3",
+      "source_url": "https://finance.yahoo.com/media-advertising/articles/parks-associates-traditional-pay-tv-135600490.html",
+      "source_date": "2026-12-10T13:56:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Press release text.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "YouTube TV, DIRECTV and Hulu + Live TV together account for nearly 80% of subscribers across the seven leading vMVPD services Parks tracks.",
+      "source_id": "s3",
+      "source_url": "https://finance.yahoo.com/media-advertising/articles/parks-associates-traditional-pay-tv-135600490.html",
+      "source_date": "2026-12-10T13:56:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Press release.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Sling TV, Philo, Fubo and Frndly TV together have more than five million subscribers, per Parks' estimates.",
+      "source_id": "s3",
+      "source_url": "https://finance.yahoo.com/media-advertising/articles/parks-associates-traditional-pay-tv-135600490.html",
+      "source_date": "2026-12-10T13:56:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Press release.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Average monthly spend on traditional pay TV among subscribing households fell nearly 17%, from 99.55 dollars in Q3 2022 to 82.86 dollars in Q3 2026; spend on vMVPD services averages 69.08 dollars.",
+      "source_id": "s3",
+      "source_url": "https://finance.yahoo.com/media-advertising/articles/parks-associates-traditional-pay-tv-135600490.html",
+      "source_date": "2026-12-10T13:56:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Press release first paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Android Police says the base plan rises 7 dollars in January 2027, putting the yearly cost above 1,000 dollars for the first time, and notes cheaper genre plans from 54.99 to 71.99 dollars a month.",
+      "source_id": "s4",
+      "source_url": "https://www.androidpolice.com/youtube-tv-has-over-10-million-subscribers/",
+      "source_date": "2026-12-10T21:03:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Android Police text.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Android Police lists competitor prices: Hulu + Live TV 99.99 dollars, Fubo from 88.99 dollars, DIRECTV from 94.99 dollars a month.",
+      "source_id": "s4",
+      "source_url": "https://www.androidpolice.com/youtube-tv-has-over-10-million-subscribers/",
+      "source_date": "2026-12-10T21:03:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Android Police text.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

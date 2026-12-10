@@ -1,0 +1,172 @@
+{
+  "packet_id": "story-560",
+  "story_id": 560,
+  "parent_event_id": null,
+  "story_ids": [
+    560
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:55:13+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 560,
+      "publisher": "Polygon",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydGI1ak43TzNPVU5OQUpBTzlhYmV6cUFvU204VjhzLXhpaUo3WDJmZHhOM1draGpiM0Z6LV9hLUVyalJyOTlnNXExZ2hWdmRDSmNMeU4yRnJGcnU5aVBYNUhLMUhKdGc2c1VTSTFzMWJfRS1KQmxEVTk5NFdYSlU?oc=5",
+      "title": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
+      "published_at": "2026-12-10T16:26:21+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 560,
+      "publisher": "overclock3d.net",
+      "url": "https://overclock3d.net/news/software/ubisofts-skull-and-bones-is-now-available-for-free-on-pc/",
+      "title": "Ubisoft's Skull and Bones is now available for free on PC",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:57:54+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 560,
+      "publisher": "Game Rant",
+      "url": "https://gamerant.com/free-pc-games-skull-bones-december-17-2026/",
+      "title": "The Epic Games Store Officially Reveals Its First Free Mystery Game for December 2026",
+      "published_at": "2026-12-10T16:22:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:57:54+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydGI1ak43TzNPVU5OQUpBTzlhYmV6cUFvU204VjhzLXhpaUo3WDJmZHhOM1draGpiM0Z6LV9hLUVyalJyOTlnNXExZ2hWdmRDSmNMeU4yRnJGcnU5aVBYNUhLMUhKdGc2c1VTSTFzMWJfRS1KQmxEVTk5NFdYSlU?oc=5",
+      "source_date": "2026-12-10T16:26:21+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time Polygon.com",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Skull and Bones is free to claim on the Epic Games Store on PC until December 17.",
+      "source_id": "s2",
+      "source_url": "https://overclock3d.net/news/software/ubisofts-skull-and-bones-is-now-available-for-free-on-pc/",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OC3D: Until December 17th, PC gamers can grab a free copy on the Epic Games Store.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "It is this week's Epic 'mystery game', with another mystery game promised for next week.",
+      "source_id": "s2",
+      "source_url": "https://overclock3d.net/news/software/ubisofts-skull-and-bones-is-now-available-for-free-on-pc/",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OC3D: Skull and Bones is this week's mystery game, with next week promising another mystery game freebie.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The free version is the Deluxe Edition: the base game plus three fully kitted-out ships, the Legendary Kingpin Boost and a resource pack.",
+      "source_id": "s2",
+      "source_url": "https://overclock3d.net/news/software/ubisofts-skull-and-bones-is-now-available-for-free-on-pc/",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OC3D: Deluxe Edition free; base game alongside three fully kitted-out ships, Legendary Kingpin Boost, and a resource pack.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "OC3D notes Ubisoft called Skull and Bones its first AAAA game.",
+      "source_id": "s2",
+      "source_url": "https://overclock3d.net/news/software/ubisofts-skull-and-bones-is-now-available-for-free-on-pc/",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OC3D: Skull and Bones, which Ubisoft called its first AAAA game.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Epic moves away from pre-announcing its free game around Christmas and at other major points in its calendar, which typically means higher-profile freebies.",
+      "source_id": "s2",
+      "source_url": "https://overclock3d.net/news/software/ubisofts-skull-and-bones-is-now-available-for-free-on-pc/",
+      "source_date": "2026-12-10T00:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OC3D background paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "GameRant says claimers keep the Deluxe Edition permanently in their library, and that it is not the standard version or a free trial; the offer runs December 10 through December 17.",
+      "source_id": "s3",
+      "source_url": "https://gamerant.com/free-pc-games-skull-bones-december-17-2026/",
+      "source_date": "2026-12-10T16:22:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GameRant: From December 10 through December 17 users can claim Deluxe Edition free; not standard version nor trial; will be able to keep it.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Skull and Bones released in February 2024 with a mixed reception at launch, and Ubisoft has continued to expand naval combat, ship selection and endgame content.",
+      "source_id": "s3",
+      "source_url": "https://gamerant.com/free-pc-games-skull-bones-december-17-2026/",
+      "source_date": "2026-12-10T16:22:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GameRant: come a long way since February 2024 release; reception at launch was mixed; Ubisoft continuing to expand naval combat, ship selection and endgame.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The game's newest season is called Trials of the Abyss, and Ubisoft is looking to address long-standing issues with that update and the next one.",
+      "source_id": "s3",
+      "source_url": "https://gamerant.com/free-pc-games-skull-bones-december-17-2026/",
+      "source_date": "2026-12-10T16:22:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GameRant: newest season Trials of the Abyss; Ubisoft looking to address long-standing issues with this update and the next.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "GameRant says the game's development cycle was infamous, dating back to the naval combat of Assassin's Creed 4: Black Flag.",
+      "source_id": "s3",
+      "source_url": "https://gamerant.com/free-pc-games-skull-bones-december-17-2026/",
+      "source_date": "2026-12-10T16:22:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GameRant: infamous development cycle dating back to the success of AC4 Black Flag naval combat.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
