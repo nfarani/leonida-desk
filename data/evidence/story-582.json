@@ -1,0 +1,47 @@
+{
+  "packet_id": "story-582",
+  "story_id": 582,
+  "parent_event_id": null,
+  "story_ids": [
+    582
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:31:25+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 582,
+      "publisher": "Polygon",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydGI1ak43TzNPVU5OQUpBTzlhYmV6cUFvU204VjhzLXhpaUo3WDJmZHhOM1draGpiM0Z6LV9hLUVyalJyOTlnNXExZ2hWdmRDSmNMeU4yRnJGcnU5aVBYNUhLMUhKdGc2c1VTSTFzMWJfRS1KQmxEVTk5NFdYSlU?oc=5",
+      "title": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
+      "published_at": "2026-12-10T16:26:21+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydGI1ak43TzNPVU5OQUpBTzlhYmV6cUFvU204VjhzLXhpaUo3WDJmZHhOM1draGpiM0Z6LV9hLUVyalJyOTlnNXExZ2hWdmRDSmNMeU4yRnJGcnU5aVBYNUhLMUhKdGc2c1VTSTFzMWJfRS1KQmxEVTk5NFdYSlU?oc=5",
+      "source_date": "2026-12-10T16:26:21+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time Polygon.com",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

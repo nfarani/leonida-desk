@@ -1,0 +1,47 @@
+{
+  "packet_id": "story-435",
+  "story_id": 435,
+  "parent_event_id": null,
+  "story_ids": [
+    435
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-10T23:31:55+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 435,
+      "publisher": "NME (music)",
+      "url": "https://nme.com/news/bring-me-the-horizon-team-up-with-sega-bodega-on-intense-new-single-prototype-from-sonic-4-3978427",
+      "title": "Bring Me The Horizon team up with Sega Bodega on intense new single ‘PROTOTYPE’ from ‘Sonic 4’",
+      "published_at": "2026-12-10T10:47:09+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "NME (music) published a piece headlined: Bring Me The Horizon team up with Sega Bodega on intense new single ‘PROTOTYPE’ from ‘Sonic 4’",
+      "source_id": "s1",
+      "source_url": "https://nme.com/news/bring-me-the-horizon-team-up-with-sega-bodega-on-intense-new-single-prototype-from-sonic-4-3978427",
+      "source_date": "2026-12-10T10:47:09+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "“If my eight-year-old self could see this he would literally die” The post Bring Me The Horizon team up with Sega Bodega on intense new single ‘PROTOTYPE’ from ‘Sonic 4’ appeared first on NME .",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

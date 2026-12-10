@@ -1,0 +1,71 @@
+{
+  "packet_id": "story-655",
+  "story_id": 655,
+  "parent_event_id": null,
+  "story_ids": [
+    655
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-10T23:31:55+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 655,
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries",
+      "title": "Claude Duet drops waitlist, expands to more than 150 countries",
+      "published_at": "2026-12-10T18:39:59+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 655,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/claude-duet-waitlist-3745442",
+      "title": "Now’s your chance to put Claude Duet to work for you, with no more waitlist",
+      "published_at": "2026-12-10T22:48:32+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "9to5Mac published a piece headlined: Claude Duet drops waitlist, expands to more than 150 countries",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries",
+      "source_date": "2026-12-10T18:39:59+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Anthropic is expanding access to Claude Duet, its proactive AI agent for work, to more than 150 countries. The company says it is lifting the waitlist for Pro, Max, Ultra, and Team subscribers starting today. more…",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Now’s your chance to put Claude Duet to work for you, with no more waitlist",
+      "source_id": "s2",
+      "source_url": "https://androidauthority.com/claude-duet-waitlist-3745442",
+      "source_date": "2026-12-10T22:48:32+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Duet drops its waitlist for Pro, Max, Ultra, and Team users.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

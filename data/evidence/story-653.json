@@ -1,0 +1,47 @@
+{
+  "packet_id": "story-653",
+  "story_id": 653,
+  "parent_event_id": null,
+  "story_ids": [
+    653
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:31:54+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 653,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "title": "The Mummy Officially Gets a New Release Before Book of the Dead",
+      "published_at": "2026-12-10T18:31:13+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: The Mummy Officially Gets a New Release Before Book of the Dead",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "source_date": "2026-12-10T18:31:13+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Mummy returns to theaters next year with Book of the Dead, but a new comic will unveil an untold story in the series first",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

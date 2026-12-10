@@ -1,0 +1,95 @@
+{
+  "packet_id": "story-347",
+  "story_id": 347,
+  "parent_event_id": null,
+  "story_ids": [
+    347
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:31:25+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 347,
+      "publisher": "GameSpot",
+      "url": "https://gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says",
+      "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+      "published_at": "2026-12-10T17:14:13+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 347,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+      "title": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
+      "published_at": "2026-12-10T00:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 347,
+      "publisher": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSDl6bmJBMXZQVnVwU3NZSnhCZUtCR3A1VS1UZng4UGFWSW03X0tMNXlwRmQzcUU5bWY2XzRBdWJhRUQ1VE5IVTMzYXhCRDJlTkJhR1Z3RHZJbFVPRUxpeHhHWlpOUHNka0NqTnZhSzhUSGZIYWhyemFBb29sT2c5LWhKc25MYTR4Y3cxTlJGWGVhYnFrQ1JjSkZ2NGdfbTU4NU43R2FCVUU1TzdNZlpGNnpxbXdFazdSS1Zfc0NLT2d5SVctb1ByX2h2czlaTGx0V3VyQmhn?oc=5",
+      "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+      "published_at": "2026-12-10T17:27:18+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "GameSpot published a piece headlined: GTA 6 Online Might Not Be Here For A While, Report Says",
+      "source_id": "s1",
+      "source_url": "https://gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says",
+      "source_date": "2026-12-10T17:14:13+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Grand Theft Auto 6 launched in November and has performed exceptionally well, reportedly reaching 60 million copies sold in just 21 days . But a lot of people are interested in and excited about what's to come in terms of multiplayer. Those people may want to get comfortable because the next version of GTA Online isn't coming anytime soon, according to a new report. Multiple sources told Kotaku th",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
+      "source_id": "s2",
+      "source_url": "https://pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+      "source_date": "2026-12-10T00:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Sit it out. GTA 6 is an immense and enormous game, but I suspect some of you may be eager to know what’s next. While Rockstar hasn’t commented on the next iteration of GTA Online in any official capacity, the ongoing success of the existing version suggests it will be an inevitability. Heck, the world of Leonida seems purpose-built for it! Read the full article on pushsquare.com",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Dailyhunt published a piece headlined: GTA 6 Online Might Not Be Here For A While, Report Says",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSDl6bmJBMXZQVnVwU3NZSnhCZUtCR3A1VS1UZng4UGFWSW03X0tMNXlwRmQzcUU5bWY2XzRBdWJhRUQ1VE5IVTMzYXhCRDJlTkJhR1Z3RHZJbFVPRUxpeHhHWlpOUHNka0NqTnZhSzhUSGZIYWhyemFBb29sT2c5LWhKc25MYTR4Y3cxTlJGWGVhYnFrQ1JjSkZ2NGdfbTU4NU43R2FCVUU1TzdNZlpGNnpxbXdFazdSS1Zfc0NLT2d5SVctb1ByX2h2czlaTGx0V3VyQmhn?oc=5",
+      "source_date": "2026-12-10T17:27:18+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Online Might Not Be Here For A While, Report Says Dailyhunt",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
