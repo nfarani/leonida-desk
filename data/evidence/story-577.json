@@ -1,0 +1,207 @@
+{
+  "packet_id": "story-577",
+  "story_id": 577,
+  "parent_event_id": null,
+  "story_ids": [
+    577
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:31:25+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 577,
+      "publisher": "The Verge (entertainment)",
+      "url": "https://theverge.com/streaming/1053585/youtube-books-section-launch",
+      "title": "YouTube’s new hub is all about books",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:32:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 577,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content",
+      "title": "YouTube made a dedicated hub for free audiobooks and book content",
+      "published_at": "2026-12-10T18:28:52+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:32:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 577,
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2026/12/10/youtube-adds-book-section",
+      "title": "YouTube has a new page entirely dedicated to books",
+      "published_at": "2026-12-10T18:11:38+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:32:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 577,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/youtube-books-hub-3745387",
+      "title": "YouTube launches dedicated books hub that includes free audiobooks",
+      "published_at": "2026-12-10T21:28:45+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Verge (entertainment) published a piece headlined: YouTube’s new hub is all about books",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/streaming/1053585/youtube-books-section-launch",
+      "source_date": "2026-12-10T16:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs, reviews, recaps, and more. The new hub presents you with long-form videos about books, along with shorts filled with recommendations from creators. It also […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: YouTube made a dedicated hub for free audiobooks and book content",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content",
+      "source_date": "2026-12-10T18:28:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The company is investing in the BookTube Community.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "9to5Google published a piece headlined: YouTube has a new page entirely dedicated to books",
+      "source_id": "s3",
+      "source_url": "https://9to5google.com/2026/12/10/youtube-adds-book-section",
+      "source_date": "2026-12-10T18:11:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "No, you can’t actually buy or read books in YouTube’s new section, but there are already plenty of audiobooks and reviews live on the page. more…",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: YouTube launches dedicated books hub that includes free audiobooks",
+      "source_id": "s4",
+      "source_url": "https://androidauthority.com/youtube-books-hub-3745387",
+      "source_date": "2026-12-10T21:28:45+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Opens up a new chapter for BookTube.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "YouTube is rolling out a books hub at youtube.com/books that organises audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs, reviews and recaps.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/streaming/1053585/youtube-books-section-launch",
+      "source_date": "2026-12-10T16:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge, opening paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The hub includes a 'continue listening' section, recommendations under 'top books for you', a save option for a to-be-read list, and genre shelves such as 'cozy romance' and 'to solve a murder'.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/streaming/1053585/youtube-books-section-launch",
+      "source_date": "2026-12-10T16:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge describes these sections of the page.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "YouTube says more than two-thirds of 14-44-year-olds in the US watched videos from a community like BookTube in the past year.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content",
+      "source_date": "2026-12-10T18:28:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget, citing YouTube's blog post.",
+      "quote": "More than two-thirds of 14 – 44-year-olds in the United States watched videos"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "YouTube is adding free audiobooks through partnerships with INaudio and Podium, has not said how many titles are live, and plans to add more over time.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content",
+      "source_date": "2026-12-10T18:28:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: partnerships with INaudio and Podium; company hasn't said how many audiobook titles it has; plans to add more.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Creators and authors can now link to their books through YouTube Shopping so fans can buy them directly from videos.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content",
+      "source_date": "2026-12-10T18:28:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: authors can link directly to their work via YouTube Shopping.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "9to5Google notes you cannot buy or read books in the new section, that no active Premium subscription is mentioned as a requirement, and that free audiobooks are uploaded by various channels, not only the Google Play Books channel.",
+      "source_id": "s3",
+      "source_url": "https://9to5google.com/2026/12/10/youtube-adds-book-section",
+      "source_date": "2026-12-10T18:11:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google subheading and body.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "9to5Google says Google Play Books remains the place to buy EPUBs, and suggests the page could set YouTube up to offer paid options later; this is the outlet's inference, not a YouTube announcement.",
+      "source_id": "s3",
+      "source_url": "https://9to5google.com/2026/12/10/youtube-adds-book-section",
+      "source_date": "2026-12-10T18:11:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: 'the YouTube Books page sets the platform up to offer paid options'; Play Books still the go-to for EPUB purchases.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The Verge says YouTube is launching the hub to serve the growing online book community seen on platforms like TikTok, and plans to add more features and titles over time.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/streaming/1053585/youtube-books-section-launch",
+      "source_date": "2026-12-10T16:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge, fourth paragraph.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

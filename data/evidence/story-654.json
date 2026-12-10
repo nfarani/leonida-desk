@@ -1,0 +1,279 @@
+{
+  "packet_id": "story-654",
+  "story_id": 654,
+  "parent_event_id": null,
+  "story_ids": [
+    654
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-10T23:31:25+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 654,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
+      "title": "BioShock: Legacy Collection Update Shadow-Drops, Adds Lore-Expanding Collectibles, New Achievements, and More",
+      "published_at": "2026-12-10T18:33:19+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:32:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 654,
+      "publisher": "GameSpot",
+      "url": "https://gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more",
+      "title": "BioShock Legacy Updates Expand The Trilogy With New Collectibles And More",
+      "published_at": "2026-12-10T19:05:50+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 654,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/bioshock/as-we-await-bioshock-4-the-original-trilogy-gets-a-new-legacy-collection-with-lore-expanding-collectibles-and-quality-of-life-improvements",
+      "title": "As we await BioShock 4, original trilogy gets a Legacy Collection with \"lore-expanding collectibles\"",
+      "published_at": "2026-12-10T22:56:51+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:32:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 654,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks",
+      "title": "The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
+      "published_at": "2026-12-10T23:11:34+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:32:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 654,
+      "publisher": "Gematsu",
+      "url": "https://gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
+      "title": "BioShock: The Collection ‘Legacy Edition’ updates now available",
+      "published_at": "2026-12-10T19:09:48+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-10T23:32:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 654,
+      "publisher": "PlayDayOne",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLURpVVZhc09mQS1yM0xCRGlrTk5tczgtMFpwaVFkS0hXM1U2VHJ2VGZYNThBMFpMcDhiTUZ5TzlTQkFvZ0I0RE9CaVZtODJHaFR4N1k3M0dlay1pM3Nra05VbWtEN1NBaktNS1VONVlVN1NVaThOQWZmemtobFp0REZUOA?oc=5",
+      "title": "BioShock: Legacy Collection Live on All Platforms — Available on Game Pass",
+      "published_at": "2026-12-10T18:32:35+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s7",
+      "story_id": 654,
+      "publisher": "Nintendojo",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcC1WVGNhUkd3SXpnbzlLV3REN043c0tYeW5JSmFEdjREMjNKcGVkYUtwNXB5SFVmNGYwUW9XbnBEUHl4cy1sV2VlcjQ1MXlpTWxCUmszUUFrNUhoXzROTjNJWDNzdDl3WGprTDltSXlGSlZoRzJtYU9vcG80UmxBLUl3dERUUFVYUWxrRHF6cw?oc=5",
+      "title": "Surprise BioShock: Legacy Collection Update is Now Live",
+      "published_at": "2026-12-10T22:34:09+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: BioShock: Legacy Collection Update Shadow-Drops, Adds Lore-Expanding Collectibles, New Achievements, and More",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
+      "source_date": "2026-12-10T18:33:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "A surprise update for the three-game bundle formerly titled BioShock: The Collection, originally released in 2016, has gone live. BioShock: Legacy Collection, released today, means existing owners of the original Collection or any of its individual games get the BioShock: Legacy Edition, BioShock 2: Legacy Edition, and BioShock Infinite: Legacy Edition updates for free.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "GameSpot published a piece headlined: BioShock Legacy Updates Expand The Trilogy With New Collectibles And More",
+      "source_id": "s2",
+      "source_url": "https://gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more",
+      "source_date": "2026-12-10T19:05:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Out of nowhere, publisher 2K dropped a new BioShock bundle that comes with some welcome quality-of-life improvements, such as 4K visuals and a 60fps option for all three games. It also ships with some new collectibles that build upon the game's lore, and it's available now on PC and console. The BioShock: Legacy Collection comes with all the legacy editions of BioShock 1 , BioShock 2 , and BioShoc",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: As we await BioShock 4, original trilogy gets a Legacy Collection with \"lore-expanding collectibles\"",
+      "source_id": "s3",
+      "source_url": "https://gamesradar.com/games/bioshock/as-we-await-bioshock-4-the-original-trilogy-gets-a-new-legacy-collection-with-lore-expanding-collectibles-and-quality-of-life-improvements",
+      "source_date": "2026-12-10T22:56:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Legacy Edition updates are free to existing players",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
+      "source_id": "s4",
+      "source_url": "https://pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks",
+      "source_date": "2026-12-10T23:11:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Same goes for Bioshock Infinite.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Gematsu published a piece headlined: BioShock: The Collection ‘Legacy Edition’ updates now available",
+      "source_id": "s5",
+      "source_url": "https://gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
+      "source_date": "2026-12-10T19:09:48+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Publisher 2K has released a free “Legacy Edition” update for BioShock: The Collection, renaming it …",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "PlayDayOne published a piece headlined: BioShock: Legacy Collection Live on All Platforms — Available on Game Pass",
+      "source_id": "s6",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLURpVVZhc09mQS1yM0xCRGlrTk5tczgtMFpwaVFkS0hXM1U2VHJ2VGZYNThBMFpMcDhiTUZ5TzlTQkFvZ0I0RE9CaVZtODJHaFR4N1k3M0dlay1pM3Nra05VbWtEN1NBaktNS1VONVlVN1NVaThOQWZmemtobFp0REZUOA?oc=5",
+      "source_date": "2026-12-10T18:32:35+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "BioShock: Legacy Collection Live on All Platforms — Available on Game Pass PlayDayOne",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "headline",
+      "claim": "Nintendojo published a piece headlined: Surprise BioShock: Legacy Collection Update is Now Live",
+      "source_id": "s7",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcC1WVGNhUkd3SXpnbzlLV3REN043c0tYeW5JSmFEdjREMjNKcGVkYUtwNXB5SFVmNGYwUW9XbnBEUHl4cy1sV2VlcjQ1MXlpTWxCUmszUUFrNUhoXzROTjNJWDNzdDl3WGprTDltSXlGSlZoRzJtYU9vcG80UmxBLUl3dERUUFVYUWxrRHF6cw?oc=5",
+      "source_date": "2026-12-10T22:34:09+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Surprise BioShock: Legacy Collection Update is Now Live Nintendojo",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "2K has released a free update that renames BioShock: The Collection to BioShock: Legacy Collection; existing owners of the Collection or any of its games get the Legacy Editions of BioShock, BioShock 2 and BioShock Infinite for free.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
+      "source_date": "2026-12-10T18:33:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: surprise update has gone live; owners of the original Collection or individual games get the Legacy Edition updates for free.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The update adds new text-based Newspaper and Journal collectibles that contain new or deepened backstories, three new achievements per game, and quality-of-life improvements including Steam Deck enhancements.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
+      "source_date": "2026-12-10T18:33:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quoting the Steam patch notes: highlights are lore-expanding collectibles, three new achievements, QoL improvements incl. Steam Deck.",
+      "quote": "new text-based Newspaper and Journal collectibles added throughout the game, which contain new or deepened backstories"
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Gematsu lists 60 frames per second at up to 4K resolution among the Legacy Edition updates, and says each Legacy Edition includes all post-launch downloadable content.",
+      "source_id": "s5",
+      "source_url": "https://gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
+      "source_date": "2026-12-10T19:09:48+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu overview of Legacy Edition updates: lore-expanding collectibles, new Trophies/Achievements, 60fps up to 4K, technical optimizations; includes all post-launch DLC.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Players who link a free 2K Account get a 'Striking Gold' Wrench weapon skin in BioShock, and those who opt in to newsletters with a 2K Account get 'Timeless Munitions' weapon skins.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
+      "source_date": "2026-12-10T18:33:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN patch notes list both skins and their conditions; newsletter skins are unavailable to certain Child and Teen accounts and in certain regions.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "PC Gamer reports the first two games now fill the screen when booted in 4K rather than sitting in the top-left corner, and get ultrawide support for cutscenes; Steam Deck players get external-controller support and no keyboard-and-mouse glyphs.",
+      "source_id": "s4",
+      "source_url": "https://pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks",
+      "source_date": "2026-12-10T23:11:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer's summary of the technical fixes, matching the patch notes.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "The bundle is available on Steam, Epic and Xbox storefronts, and joins Game Pass Premium on Xbox.",
+      "source_id": "s4",
+      "source_url": "https://pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks",
+      "source_date": "2026-12-10T23:11:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: you can find it on the Steam, Epic, and Xbox shopfronts, joining Game Pass Premium on the latter.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "GamesRadar+ reports the update arrives as fans look to The Game Awards for signs of BioShock 4, and notes the bundle is currently heavily discounted; the update is available on consoles as well as Steam.",
+      "source_id": "s3",
+      "source_url": "https://gamesradar.com/games/bioshock/as-we-await-bioshock-4-the-original-trilogy-gets-a-new-legacy-collection-with-lore-expanding-collectibles-and-quality-of-life-improvements",
+      "source_date": "2026-12-10T22:56:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: 'As hopeful eyes point toward The Game Awards for signs of BioShock 4...'; 'dirt-cheap right now'; available on consoles too.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "GamesRadar+ says the new collectibles supplement the original audio logs, and that how meaningful the story additions are remains to be seen once players dig in.",
+      "source_id": "s3",
+      "source_url": "https://gamesradar.com/games/bioshock/as-we-await-bioshock-4-the-original-trilogy-gets-a-new-legacy-collection-with-lore-expanding-collectibles-and-quality-of-life-improvements",
+      "source_date": "2026-12-10T22:56:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: 'supplementing the original audio logs'; 'We'll see how meaningful the story drops are as players actually dig into the updates'.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
