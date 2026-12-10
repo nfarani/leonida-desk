@@ -76,6 +76,7 @@ def _out_of_scope(it: Item, tracked, excluded, entertainment, ent_primary, low_v
 _scope_cache: dict[int, tuple] = {}
 
 TECH = "tech"
+ENT = "entertainment"
 
 
 def lane_of(it: Item, cfg: dict) -> str:
@@ -89,6 +90,18 @@ def _tech_low_value(it: Item, cfg: dict) -> bool:
     rel = cfg["settings"]["relevance"]
     pats = [re.compile(p, re.I) for p in rel.get("exclude_patterns", []) + rel.get("low_value_patterns", [])]
     return any(p.search(it.title) for p in pats)
+
+
+def _celebrity(it: Item, cfg: dict) -> bool:
+    """Celebrity gossip is not entertainment news for this site (operator decision, 10 Dec 2026)."""
+    pats = [re.compile(p, re.I) for p in cfg["settings"]["relevance"].get("celebrity_patterns", [])]
+    return any(p.search(it.title) for p in pats)
+
+
+def game_related(title: str, cfg: dict) -> bool:
+    """An entertainment headline about a game franchise: preferred over general film, TV and music."""
+    f = cfg["settings"]["relevance"].get("game_franchises")
+    return bool(f and re.search(f, title, re.I))
 
 
 def scope_check(cfg: dict):
@@ -120,6 +133,8 @@ def story_out_of_scope(story, cfg: dict) -> str | None:
         return None
     if all(lane_of(i, cfg) == TECH for i in press):
         return TECH        # article desk only; a tech item attached to a gaming story is just a source
+    if all(lane_of(i, cfg) == ENT for i in press):
+        return ENT         # listed separately in the briefing, like tech
     _, check = scope_check(cfg)
     reasons = [check(i) for i in press]
     return reasons[0] if all(reasons) else None
@@ -153,6 +168,13 @@ def normalise(items: list[Item], cfg: dict, known: set[str]) -> tuple[list[Item]
         if lane_of(it, cfg) == TECH:
             if _tech_low_value(it, cfg):
                 stats["low_value"] += 1
+                continue
+        elif lane_of(it, cfg) == ENT:
+            if _tech_low_value(it, cfg):
+                stats["low_value"] += 1
+                continue
+            if _celebrity(it, cfg):
+                stats["not_gaming"] += 1
                 continue
         elif it.source_type != "community":
             reason = check(it)

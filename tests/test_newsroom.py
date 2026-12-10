@@ -446,3 +446,34 @@ def test_focus_holds_back_stored_stories_about_other_games(cfg, make):
     s.desk["game"] = "gears-of-war-e-day"
     s.freshness = 1.0
     assert held_back(s, focused(cfg), datetime.now(timezone.utc)) == FOCUS_REASON
+
+
+# ------------------------------------------------------------------ entertainment lane (operator decision, 10 Dec 2026)
+def _ent(make, cfg, title, path):
+    cfg["sources"].setdefault("feeds", []).append({"id": "ent_test", "lane": "entertainment"})
+    cfg.pop("_lanes", None)
+    it = make(title, "tierone-a.test", path=path)
+    it.always_relevant, it.discovered_via = True, "ent_test"
+    return it
+
+
+@pytest.mark.parametrize("title", ["Dune: Part Three wins the weekend box office",
+                                   "Billboard 200: a new album debuts at number one"])
+def test_entertainment_lane_takes_general_film_tv_and_music(cfg, make, title):
+    from research.normalise import story_out_of_scope
+    it = _ent(make, cfg, title, "e1")
+    new, _, _ = normalise([it], cfg, set())
+    assert len(new) == 1
+    it.source_type, it.tier = "journalism", 1
+    assert story_out_of_scope(Story(items=[it]), cfg) == "entertainment"     # listed apart from gaming
+
+
+def test_entertainment_lane_drops_celebrity_gossip(cfg, make):
+    new, _, stats = normalise([_ent(make, cfg, "Pop star splits from boyfriend after red carpet feud", "c1")], cfg, set())
+    assert new == [] and stats["not_gaming"] == 1
+
+
+def test_game_related_entertainment_is_flagged_first(cfg):
+    from research.normalise import game_related
+    assert game_related("The Last of Us season 3 starts filming", cfg)
+    assert not game_related("Dune: Part Three wins the weekend box office", cfg)

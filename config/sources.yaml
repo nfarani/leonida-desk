@@ -41,6 +41,13 @@ domains:
     insider-gaming.com: {name: "Insider Gaming", tier: 2}
     dexerto.com:       {name: "Dexerto", tier: 2}
     forbes.com:        {name: "Forbes (contributor)", tier: 2}
+    # entertainment news (lane: entertainment), added 10 Dec 2026
+    variety.com:       {name: "Variety", tier: 1}
+    deadline.com:      {name: "Deadline", tier: 1}
+    hollywoodreporter.com: {name: "The Hollywood Reporter", tier: 1}
+    billboard.com:     {name: "Billboard", tier: 1}
+    rollingstone.com:  {name: "Rolling Stone", tier: 1}
+    nme.com:           {name: "NME", tier: 2}
     # product and tech news (lane: tech)
     arstechnica.com:   {name: "Ars Technica", tier: 1}
     engadget.com:      {name: "Engadget", tier: 1}
@@ -209,3 +216,14 @@ feeds:
   - {id: tech_9to5mac, name: "9to5Mac", kind: rss, source_type: journalism, lane: tech, url: "https://9to5mac.com/feed/", enabled: true, verified: true, always_relevant: true}
   - {id: tech_9to5google, name: "9to5Google", kind: rss, source_type: journalism, lane: tech, url: "https://9to5google.com/feed/", enabled: true, verified: true, always_relevant: true}
   - {id: tech_android_authority, name: "Android Authority", kind: rss, source_type: journalism, lane: tech, url: "https://www.androidauthority.com/feed/", enabled: true, verified: true, always_relevant: true}
+
+  # --- ENTERTAINMENT NEWS (lane: entertainment). Film, TV and music, operator decision 10 Dec 2026: game-related
+  #     stories first, general film/TV/music when there is not enough. Celebrity gossip is filtered out
+  #     (settings.yaml -> relevance.celebrity_patterns). Listed separately in the briefing. Checked live 10 Dec 2026.
+  - {id: ent_variety, name: "Variety", kind: rss, source_type: journalism, lane: entertainment, url: "https://variety.com/feed/", enabled: true, verified: true, always_relevant: true}
+  - {id: ent_deadline, name: "Deadline", kind: rss, source_type: journalism, lane: entertainment, url: "https://deadline.com/feed/", enabled: true, verified: true, always_relevant: true}
+  - {id: ent_thr, name: "The Hollywood Reporter", kind: rss, source_type: journalism, lane: entertainment, url: "https://www.hollywoodreporter.com/feed/", enabled: true, verified: true, always_relevant: true}
+  - {id: ent_billboard, name: "Billboard", kind: rss, source_type: journalism, lane: entertainment, url: "https://www.billboard.com/feed/", enabled: true, verified: true, always_relevant: true}
+  - {id: ent_rollingstone_music, name: "Rolling Stone (music)", kind: rss, source_type: journalism, lane: entertainment, url: "https://www.rollingstone.com/music/music-news/feed/", enabled: true, verified: true, always_relevant: true}
+  - {id: ent_nme_music, name: "NME (music)", kind: rss, source_type: journalism, lane: entertainment, url: "https://www.nme.com/news/music/feed", enabled: true, verified: true, always_relevant: true}
+  - {id: ent_verge, name: "The Verge (entertainment)", kind: rss, source_type: journalism, lane: entertainment, url: "https://www.theverge.com/rss/entertainment/index.xml", enabled: true, verified: true, always_relevant: true}

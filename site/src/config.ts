@@ -14,7 +14,7 @@ export const SECTIONS = {
   leonida: { label: 'The Leonida Desk', path: '/leonida-desk/', blurb: 'Dispatches from inside GTA VI by our (fictional) man in Leonida, Walt Hargrove. The jokes are his; the game details are real.' },
   gaming: { label: 'Gaming', path: '/gaming/', blurb: 'Gaming news, with the sources shown and every claim labelled by how well it is sourced.' },
   tech: { label: 'Tech', path: '/tech/', blurb: 'Gadgets, hardware and software news, held to the same sourcing and labels.' },
-  entertainment: { label: 'Entertainment', path: '/entertainment/', blurb: 'Game adaptations, soundtracks and the culture around games.' },
+  entertainment: { label: 'Entertainment', path: '/entertainment/', blurb: 'Film, TV and music news, starting with the stories that touch games: adaptations, soundtracks and gaming culture.' },
 } as const;
 export type Section = keyof typeof SECTIONS;
 

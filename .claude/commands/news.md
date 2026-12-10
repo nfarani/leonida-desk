@@ -1,5 +1,5 @@
 ---
-description: The daily news run (cloud routine, every morning). Researches gaming, tech, game-related entertainment and GTA VI news and drafts about 5 articles for the editor. Publishes nothing.
+description: The daily news run (cloud routine, every morning). Researches gaming, tech, entertainment and GTA VI news and drafts about 5 articles for the editor. Publishes nothing.
 allowed-tools: Bash, Read, Write, Edit, WebFetch, WebSearch
 ---
 
@@ -23,15 +23,16 @@ If `db_sync.sh pull` fails, stop and report it: a run on an empty database re-di
 ```bash
 python scripts/morning.py --count 20
 ```
-Read `outputs/briefings/latest.md`: the hot list, the tech list and the radar.
+Read `outputs/briefings/latest.md`: the hot list, the tech list, the entertainment list and the radar.
 
 ## 3. Choose about 5 stories
 Five is a ceiling, not a quota; fewer good ones beat five thin ones. Aim for a mix across:
 - **Gaming** (including GTA VI *news*: sales, updates, Rockstar; not Leonida Desk material, which the
   editor researches from reels),
 - **Tech** (the tech list),
-- **Entertainment**: game-related only for now (adaptations, soundtracks, gaming culture). No general
-  film/TV/music news and no celebrity news until the editor widens it.
+- **Entertainment** (the entertainment list): film, TV and music. Prefer game-related stories (🎮:
+  adaptations, soundtracks, gaming culture); when there are none worth writing, take general film, TV or
+  music news. No celebrity gossip.
 Pick stories that are fresh, carried by at least two credible outlets or an official source, and not
 already covered (`python scripts/article.py list`). Update an existing article instead of writing a
 new one when a story we cover develops.

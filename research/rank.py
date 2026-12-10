@@ -9,6 +9,7 @@ from .normalise import scope_check, story_out_of_scope
 
 CHATTER_REASON = "community chatter (demand signal only)"
 TECH_REASON = "product and tech news: article desk only, not judged or ranked for video"
+ENT_REASON = "entertainment news (film, TV, music): listed separately, not ranked with gaming"
 FOCUS_REASON = "outside the desk's focus (settings.yaml -> focus.games)"
 GUIDE_REASON = "guide or reference page: source material for guide articles, not news"
 
@@ -47,7 +48,7 @@ def held_back(s: Story, cfg: dict, now: datetime) -> str | None:
     if scope == "low_value" and (cfg["settings"].get("focus") or {}).get("keep_guides"):
         return GUIDE_REASON
     if scope:
-        return {"tech": TECH_REASON, "not_gaming": "not a gaming story (film, TV, shopping or celebrity coverage)",
+        return {"tech": TECH_REASON, "entertainment": ENT_REASON, "not_gaming": "not a gaming story (film, TV, shopping or celebrity coverage)",
                 "low_value": "low-value page (listicle, roundup, guide or review): nothing new to make a story from"
                 }.get(scope, scope)
     if s.freshness < 0.02:

@@ -10,8 +10,8 @@ before doing anything. When this file conflicts with a request, raise the confli
 **Open World Times** (operator decision, 10 December 2026; it was "Leonida Desk") is an independent
 publication with two sides:
 
-1. **News**: gaming, tech and game-related entertainment (adaptations, soundtracks, gaming culture;
-   wider film/TV/music later, celebrities not for now), written straight and factual in an
+1. **News**: gaming, tech and entertainment (film, TV and music, game-related stories preferred;
+   no celebrity gossip; feeds in `config/sources.yaml`, lane `entertainment`), written straight and factual in an
    IGN/Eurogamer register, byline "Open World Times", evidence-first under sections 2-4 and 13.
    **A cloud routine researches and drafts about 5 news articles every morning** (`commands/news.md`);
    the editor approves with `/publish`. Nothing publishes itself.

@@ -5,7 +5,8 @@ import json
 from datetime import datetime
 
 from .models import Story
-from .rank import CHATTER_REASON, FOCUS_REASON, GUIDE_REASON, TECH_REASON
+from .normalise import game_related
+from .rank import CHATTER_REASON, ENT_REASON, FOCUS_REASON, GUIDE_REASON, TECH_REASON
 
 BADGE = {"CONFIRMED": "🟢 CONFIRMED", "HIGH_CONFIDENCE_REPORT": "🔵 HIGH-CONFIDENCE REPORT",
          "CREDIBLE_RUMOUR": "🟡 CREDIBLE RUMOUR", "COMMUNITY_DISCOVERY": "🟣 COMMUNITY DISCOVERY",
@@ -77,7 +78,7 @@ def hot_table(hot: list[tuple[Story, bool]], now: datetime) -> list[str]:
 
 
 def render(recs: list[tuple[Story, bool]], held: list[Story], stats: dict, now: datetime,
-           view: dict | None = None) -> str:
+           view: dict | None = None, cfg: dict | None = None) -> str:
     view = view or {"hot": [s for s, _ in recs], "radar": [], "skipped": [], "angles": {}}
     count = len(recs)
     target = stats.get("hot_list_count", 10)
@@ -129,6 +130,16 @@ def render(recs: list[tuple[Story, bool]], held: list[Story], stats: dict, now: 
         lines += [f"- #{s.id} · {BADGE[s.verification_status]} · {pubs(s)} outlet(s) · {s.best_item().publisher} · "
                   f"{s.event_time:%d %b %H:%M} · {s.headline[:110]}" for s in tech[:12]]
         lines.append("")
+    ent = [s for s in held if s.held_back_reason == ENT_REASON and s.freshness >= 0.15]
+    if ent:
+        pubs = lambda s: len({i.publisher for i in s.items if i.tier <= 2})
+        ent.sort(key=lambda s: ((cfg is not None and game_related(s.headline, cfg)), pubs(s), s.freshness), reverse=True)
+        lines += ["## 🎬 Entertainment news", "",
+                  "_Film, TV and music. Game-related stories (🎮) first: prefer them; use general film, TV and "
+                  "music when there are not enough. Not scored or ranked with gaming._", ""]
+        lines += [f"- #{s.id} · {'🎮 ' if (cfg is not None and game_related(s.headline, cfg)) else ''}{BADGE[s.verification_status]} · {pubs(s)} outlet(s) · "
+                  f"{s.best_item().publisher} · {s.event_time:%d %b %H:%M} · {s.headline[:110]}" for s in ent[:15]]
+        lines.append("")
     guides = [s for s in held if s.held_back_reason == GUIDE_REASON]
     if guides:
         guides.sort(key=lambda s: s.event_time, reverse=True)
@@ -137,7 +148,7 @@ def render(recs: list[tuple[Story, bool]], held: list[Story], stats: dict, now: 
                   "(`/article topic:<id>`), never news and never copied._", ""]
         lines += [f"- #{s.id} · {s.best_item().publisher} · {s.event_time:%d %b} · {s.headline[:110]}" for s in guides[:12]]
         lines.append("")
-    shown = [s for s in held if s.held_back_reason and s.held_back_reason not in ("stale", CHATTER_REASON, TECH_REASON,
+    shown = [s for s in held if s.held_back_reason and s.held_back_reason not in ("stale", CHATTER_REASON, TECH_REASON, ENT_REASON,
                                                                                  GUIDE_REASON, FOCUS_REASON)
              and not s.held_back_reason.startswith(("not a gaming story", "low-value page"))]
     scope = [s for s in held if (s.held_back_reason or "").startswith(("not a gaming story", "low-value page", "unrelated items"))]

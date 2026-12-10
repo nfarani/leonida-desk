@@ -118,7 +118,7 @@ def run(cfg: dict, use_llm: bool = True, use_web_search: bool = True, items_over
     out.mkdir(parents=True, exist_ok=True)
     stem = now.strftime("%Y-%m-%d_%H%M")
     md_path = out / f"briefing_{stem}.md"
-    md_path.write_text(render(recs, held, stats, now, view))
+    md_path.write_text(render(recs, held, stats, now, view, cfg))
     (out / f"briefing_{stem}.json").write_text(to_json(recs, now, view))
     (out / "latest.md").write_text(md_path.read_text())
     db.finish_run(conn, run_id, stats, str(md_path))

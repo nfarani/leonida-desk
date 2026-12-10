@@ -54,6 +54,9 @@ relevance:
   # Film, TV and celebrity coverage. Rejected unless the headline is clearly about a game.
   entertainment_patterns:
     - "\\b(movie|film|tv series|tv show|netflix|hbo|disney\\+|prime video|paramount|box office|showrunner|casting|actor|actress|anime|manga|comic book|novel|season \\d+|episode \\d+|sitcom|soundtrack album|dcu|mcu|marvel studios|dc studios|live-action|animated series|sequel series|the last airbender|wonder woman|superman|batman movie)\\b"
+  # Celebrity gossip: dropped from the entertainment lane (operator: "not keen on celebrities for now").
+  celebrity_patterns:
+    - "\\b(dating|divorce[sd]?|engaged|engagement ring|breakup|break up|splits? from|wedding|pregnan\\w*|baby bump|net worth|red carpet|outfit|wardrobe|paparazzi|feud|slams?|claps back|instagram post|kardashians?|spotted with|romance|girlfriend|boyfriend)\\b"
   # Game-related entertainment IS in scope (operator decision, 10 Dec 2026: the Entertainment section covers
   # game adaptations, soundtracks and gaming culture; not general film/TV/music, not celebrities, for now).
   # A headline that names one of these franchises and is about a screen, music or stage production gets in,
