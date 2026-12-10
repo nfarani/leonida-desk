@@ -1,0 +1,83 @@
+---
+// Reader comments under an article. Comments are loaded and sent by the browser; each one waits for
+// the editor's approval before it appears.
+interface Props { slug: string }
+const { slug } = Astro.props;
+---
+<section class="comments section" aria-labelledby="comments-h" data-slug={slug}>
+  <div class="section-head"><h2 id="comments-h">Letters to the Desk</h2></div>
+  <ol class="comment-list" aria-live="polite"><li class="comment-empty">Loading comments…</li></ol>
+  <form class="comment-form" novalidate>
+    <label>Name <input name="name" maxlength="40" autocomplete="nickname" required /></label>
+    <label>Comment <textarea name="body" rows="4" maxlength="2000" required></textarea></label>
+    <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off" /></label>
+    <div class="comment-foot">
+      <button type="submit">Send to the Desk</button>
+      <p class="comment-note">Comments are read before they appear. Be kind; keep it about the game. See our <a href="/privacy/">privacy page</a>.</p>
+    </div>
+    <p class="comment-status" role="status"></p>
+  </form>
+</section>
+<script>
+  const root = document.querySelector<HTMLElement>('.comments');
+  if (root) {
+    const slug = root.dataset.slug!;
+    const list = root.querySelector('.comment-list')!;
+    const form = root.querySelector<HTMLFormElement>('.comment-form')!;
+    const status = root.querySelector('.comment-status')!;
+    const started = Date.now();
+    const when = (iso: string) => new Date(iso).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+
+    fetch(`/api/comments/?slug=${encodeURIComponent(slug)}`)
+      .then((r) => (r.ok ? r.json() : { comments: [] }))
+      .then(({ comments }) => {
+        list.replaceChildren();
+        if (!comments.length) {
+          const li = document.createElement('li');
+          li.className = 'comment-empty';
+          li.textContent = 'No letters yet. Be the first.';
+          list.append(li);
+        }
+        for (const c of comments) {
+          const li = document.createElement('li');
+          const head = document.createElement('p');
+          head.className = 'comment-head';
+          const name = document.createElement('strong');
+          name.textContent = c.name;
+          head.append(name, ` · ${when(c.created_at)}`);
+          const body = document.createElement('p');
+          body.className = 'comment-body';
+          body.textContent = c.body;
+          li.append(head, body);
+          list.append(li);
+        }
+      })
+      .catch(() => { list.replaceChildren(); });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      const button = form.querySelector('button')!;
+      button.disabled = true;
+      status.textContent = 'Sending…';
+      try {
+        const r = await fetch('/api/comments/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ slug, name: fd.get('name'), body: fd.get('body'), website: fd.get('website'), started }),
+        });
+        const res = await r.json().catch(() => ({}));
+        if (r.ok) {
+          form.reset();
+          status.textContent = 'Thanks. Your letter will appear once the Desk has read it.';
+        } else {
+          status.textContent = res.error ?? 'Something went wrong. Try again later.';
+        }
+      } catch {
+        status.textContent = 'Something went wrong. Try again later.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+</script>

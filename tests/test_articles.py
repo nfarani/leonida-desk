@@ -236,8 +236,9 @@ def test_site_is_the_simple_version_with_nothing_commercial_on_it():
     pages = {p.name for p in (site / "src" / "pages").iterdir()}
     assert pages == {"index.astro", "latest.astro", "news.astro", "tech.astro", "discoveries.astro", "explainers.astro", "guides.astro",
                      "about.astro", "editorial-standards.astro", "ai-disclosure.astro", "privacy.astro", "404.astro", "articles",
-                     "rss.xml.ts", "sitemap.xml.ts", "robots.txt.ts"}
-    assert {p.name for p in (site / "src" / "components").iterdir()} == {"ArticleCard.astro", "Badge.astro", "Cover.astro", "Listing.astro"}
+                     "rss.xml.ts", "sitemap.xml.ts", "robots.txt.ts",
+                     "api", "moderate.astro"}                    # reader comments, operator decision 10 Dec 2026
+    assert {p.name for p in (site / "src" / "components").iterdir()} == {"ArticleCard.astro", "Badge.astro", "Comments.astro", "Cover.astro", "Listing.astro"}
     assert len(list((site / "src" / "content" / "articles").glob("*.md"))) >= 3
     assert (ROOT / "site-archive" / "expanded-2026-10-05" / "src" / "pages" / "newsletter.astro").exists()
     dist = site / "dist"

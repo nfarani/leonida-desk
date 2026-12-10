@@ -44,8 +44,15 @@ details and the news worth knowing. **GTA VI first; it will grow into a broader 
   editor's finds. It is a ceiling, not a quota: only real finds become posts, a slow day publishes
   fewer, and adding a find to an existing guide page counts. Never pad to reach it (section 13,
   "Search quality": Google's scaled content abuse policy and ad-network review both punish thin pages).
-- **Fresh start:** all articles from the news-desk era were moved back to DRAFT on 10 Dec 2026. Do
-  not republish them unless the editor asks.
+- **Comments ("Letters to the Desk", operator decision 10 Dec 2026).** Readers comment under every
+  published article with a display name only. Comments live in Cloudflare D1 (`leonida-desk-comments`,
+  binding `COMMENTS`, schema in `site/migrations/`) and **every comment is pending until the editor
+  approves it** at `/moderate/` (sign in once with `/moderate/?token=<MODERATION_TOKEN>`; the token
+  is a Cloudflare secret and is in the git-ignored `site/.dev.vars`). Spam controls: hidden honeypot
+  field, minimum time on page, max 2 links, 5 comments per IP hash per 10 minutes. Never publish a
+  comment without the editor, never edit a reader's words, and keep the privacy page accurate.
+- **All 29 articles were published on 10 Dec 2026** (the 27 news-desk ones keep their old style and
+  labels), each with a picture.
 - **Site sections are undecided** ("we'll see as we go"). Do not restructure the navigation until
   the editor asks.
 
@@ -325,7 +332,7 @@ If `python` is not on PATH, use the project virtualenv: `.venv/bin/python`.
 - **Source expansion:** authenticated Reddit access (unauthenticated requests are rate-limited),
   YouTube trend data (`YOUTUBE_API_KEY`), more official developer feeds.
 - **Dormant:** video production (section 14), Higgsfield API validation, long-form YouTube.
-- **Frozen:** deployment adapters, newsletter and analytics providers, accounts, comments, reactions.
+- **Frozen:** deployment adapters, newsletter and analytics providers, accounts, reactions.
 
 ---
 

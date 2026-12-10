@@ -6,7 +6,7 @@ flags:
   affiliate_enabled: false              # true only once config/affiliates.yaml holds real, approved programmes
   newsletter_enabled: true              # the form is shown; it submits only when a provider endpoint is configured
   accounts_enabled: false
-  comments_enabled: false
+  comments_enabled: true                # operator decision 10 Dec 2026: "Letters to the Desk", D1 + pre-moderation on /moderate/
   reactions_enabled: false
   auto_publish_enabled: false           # operator decision 10 Dec 2026: the routine is retired; nothing publishes without the editor
   auto_video_generation_enabled: false  # Higgsfield generation is manual until credentials and workflow are validated

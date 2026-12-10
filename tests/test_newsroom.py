@@ -91,7 +91,8 @@ def test_one_parent_event_cannot_fill_the_briefing(cfg, make):
 
 def test_feature_flags_start_safe(cfg):
     f = cfg["flags"]
-    for off in ("ads_enabled", "accounts_enabled", "comments_enabled", "reactions_enabled",
+    assert f["comments_enabled"] is True                  # operator decision 10 Dec 2026: pre-moderated comments
+    for off in ("ads_enabled", "accounts_enabled", "reactions_enabled",
                 "auto_video_generation_enabled", "auto_social_publish_enabled"):
         assert f[off] is False, off
     assert f["newsletter_enabled"] is True

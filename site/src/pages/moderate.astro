@@ -1,0 +1,67 @@
+---
+// The editor's comment queue. Open it once as /moderate/?token=<MODERATION_TOKEN>; the token is then
+// kept in a cookie on that device. Nothing here is indexed or linked from the site.
+import Base from '../layouts/Base.astro';
+import { cfEnv, sameToken, type Comment } from '../lib/comments';
+
+export const prerender = false;
+
+const COOKIE = 'ld_mod';
+const secret = cfEnv.MODERATION_TOKEN ?? '';
+const fromQuery = Astro.url.searchParams.get('token') ?? '';
+if (fromQuery && sameToken(fromQuery, secret)) {
+  Astro.cookies.set(COOKIE, fromQuery, { path: '/moderate/', httpOnly: true, secure: true, sameSite: 'strict', maxAge: 60 * 60 * 24 * 90 });
+  return Astro.redirect('/moderate/', 303);
+}
+const authed = sameToken(Astro.cookies.get(COOKIE)?.value ?? '', secret);
+Astro.response.headers.set('Cache-Control', 'no-store');
+Astro.response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+
+let note = '';
+if (authed && Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const id = Number(form.get('id'));
+  const action = String(form.get('action'));
+  const status = { approve: 'approved', reject: 'rejected' }[action];
+  if (id && status) {
+    await cfEnv.COMMENTS.prepare("UPDATE comments SET status = ?, moderated_at = strftime('%Y-%m-%dT%H:%M:%SZ', 'now') WHERE id = ?").bind(status, id).run();
+    note = `Comment #${id} ${status}.`;
+  }
+}
+const pending = authed ? (await cfEnv.COMMENTS.prepare("SELECT * FROM comments WHERE status = 'pending' ORDER BY created_at ASC LIMIT 200").all<Comment>()).results : [];
+const approved = authed ? (await cfEnv.COMMENTS.prepare("SELECT * FROM comments WHERE status = 'approved' ORDER BY created_at DESC LIMIT 30").all<Comment>()).results : [];
+---
+<Base title="Comment queue" noindex>
+  <div class="plain moderate">
+    <div class="page-head"><h1>Comment queue</h1></div>
+    {!authed && <p>Open this page with your moderation link to sign in on this device.</p>}
+    {authed && <>
+      {note && <p class="mod-note">{note}</p>}
+      <h2>Waiting for approval ({pending.length})</h2>
+      {pending.length === 0 && <p>Nothing waiting.</p>}
+      {pending.map((c) => (
+        <article class="mod-item">
+          <p class="mod-meta"><strong>{c.name}</strong> on <a href={`/articles/${c.slug}/`}>{c.slug}</a> · {c.created_at.replace('T', ' ').slice(0, 16)} UTC</p>
+          <p class="mod-body">{c.body}</p>
+          <form method="post" class="mod-actions">
+            <input type="hidden" name="id" value={c.id} />
+            <button name="action" value="approve">Approve</button>
+            <button name="action" value="reject" class="secondary">Reject</button>
+          </form>
+        </article>
+      ))}
+      <h2>Recently approved</h2>
+      {approved.length === 0 && <p>None yet.</p>}
+      {approved.map((c) => (
+        <article class="mod-item">
+          <p class="mod-meta"><strong>{c.name}</strong> on <a href={`/articles/${c.slug}/`}>{c.slug}</a> · {c.created_at.replace('T', ' ').slice(0, 16)} UTC</p>
+          <p class="mod-body">{c.body}</p>
+          <form method="post" class="mod-actions">
+            <input type="hidden" name="id" value={c.id} />
+            <button name="action" value="reject" class="secondary">Remove</button>
+          </form>
+        </article>
+      ))}
+    </>}
+  </div>
+</Base>

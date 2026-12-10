@@ -172,3 +172,27 @@ html, body { overflow-x: clip; }
 .clip-lead .clip-img { display: block; width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; }
 .clip-lead .clip-body { position: relative; padding: 1.1rem 1.5rem 1.3rem; }
 .clip-lead .clip-body h2 { margin-top: 0; }
+
+/* ---------- reader comments ("Letters to the Desk") and the moderation queue */
+.comments { max-width: 46rem; }
+.comment-list { list-style: none; margin: 1rem 0 1.5rem; padding: 0; }
+.comment-list li { padding: .9rem 0; border-top: 1px solid var(--line); }
+.comment-list .comment-empty { color: var(--muted, #6b7280); border-top: 0; }
+.comment-head { margin: 0 0 .3rem; font-size: .85rem; color: var(--muted, #6b7280); }
+.comment-head strong { color: var(--ink); }
+.comment-body { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.comment-form { display: grid; gap: .8rem; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.comment-form label { display: grid; gap: .3rem; font-weight: 600; font-size: .9rem; }
+.comment-form input, .comment-form textarea { font: inherit; font-weight: 400; padding: .55rem .65rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg, #fff); color: inherit; width: 100%; box-sizing: border-box; }
+.comment-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.comment-foot { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; }
+.comment-form button, .mod-actions button { font: 700 .95rem/1 var(--head); letter-spacing: .04em; text-transform: uppercase; padding: .7rem 1rem; border: 0; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer; }
+.comment-form button:disabled { opacity: .6; cursor: wait; }
+.comment-note { margin: 0; font-size: .8rem; color: var(--muted, #6b7280); flex: 1 1 16rem; }
+.comment-status { margin: 0; font-size: .9rem; min-height: 1.2em; }
+.mod-item { padding: .9rem 0; border-top: 1px solid var(--line); }
+.mod-meta { margin: 0 0 .3rem; font-size: .85rem; }
+.mod-body { margin: 0 0 .6rem; white-space: pre-line; overflow-wrap: anywhere; }
+.mod-actions { display: flex; gap: .5rem; }
+.mod-actions .secondary { background: transparent; color: inherit; border: 1px solid var(--line); }
+.mod-note { padding: .6rem .8rem; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); }

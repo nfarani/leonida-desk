@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Badge from '../../components/Badge.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
+import Comments from '../../components/Comments.astro';
 import { SITE, BUCKETS, LABELS } from '../../config';
 import { visibleArticles, related, fmtDate, type Article } from '../../lib/articles';
 
@@ -65,6 +66,7 @@ const jsonLd = published ? {
         </section>}
       </aside>
     </div>
+    {published && <Comments slug={d.slug} />}
     {more.length > 0 && <section class="related section" aria-labelledby="related-h"><div class="section-head"><h2 id="related-h">Related</h2></div><div class="grid">{more.map((a) => <ArticleCard article={a} />)}</div></section>}
   </article>
 </Base>

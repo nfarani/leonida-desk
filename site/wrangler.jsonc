@@ -8,6 +8,14 @@
 		"directory": "./dist",
 		"binding": "ASSETS"
 	},
+	"d1_databases": [
+		{
+			"binding": "COMMENTS",
+			"database_name": "leonida-desk-comments",
+			"database_id": "183bb3f2-5012-4b3e-9dce-377621227c56",
+			"migrations_dir": "migrations"
+		}
+	],
 	"observability": {
 		"enabled": true
 	}
