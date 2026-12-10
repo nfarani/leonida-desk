@@ -1,19 +1,31 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITE } from '../config';
+import { SITE, DESK } from '../config';
 ---
-<Base title="About" description={`What ${SITE.name} is and who makes it.`}>
+<Base title="About" description={`What ${SITE.name} is, what it covers and who makes it.`}>
   <div class="plain">
-    <div class="page-head"><h1>About {SITE.name}</h1><p>Local news from the worlds of video games. First stop: Leonida.</p></div>
-    <p>Every big open world is a place, with its own towns, wildlife, secrets and strange happenings. {SITE.name} covers them the way a local paper covers its town: a weary reporter files the stories, and every story tells you something real about the game, like where to find a secret, what happens if you try something, or what's hiding out in the swamp.</p>
-    <p>We start with Grand Theft Auto VI and the state of Leonida, because that's where the news is right now. More game worlds will follow.</p>
-    <h2>What's real and what isn't</h2>
-    <p>The game details in our stories are real: locations, steps, what happens and what you get, drawn from guides and reports we link at the end of each post. The reporter, the residents and their quotes are made up. If something is unconfirmed, the story says so.</p>
+    <div class="page-head"><h1>About {SITE.name}</h1><p>Gaming, tech and entertainment news, plus dispatches from inside the games themselves.</p></div>
+    <p>{SITE.name} is an independent publication with two sides. One reports the news straight. The other files from inside the worlds of video games, starting with Grand Theft Auto VI.</p>
+
+    <h2>The news</h2>
+    <ul>
+      <li><a href="/gaming/">Gaming</a>: releases, updates, studios and the business of games.</li>
+      <li><a href="/tech/">Tech</a>: gadgets, hardware and software worth knowing about.</li>
+      <li><a href="/entertainment/">Entertainment</a>: game adaptations on screen, soundtracks and the culture around games. Film, TV and music beyond games may follow.</li>
+    </ul>
+    <p>News articles are written straight. Every claim is tied to a source listed on the page, and each story carries a label saying how well it is sourced, from confirmed to rumor. See <a href="/editorial-standards/">how we write</a>.</p>
+
+    <h2 id="leonida-desk">The Leonida Desk</h2>
+    <p><a href="/leonida-desk/">{DESK.name}</a> is our in-universe GTA VI section. It covers the state of Leonida the way a local paper covers its town: easter eggs, secrets, wildlife and strange happenings, filed by our weary local reporter, {DESK.reporter}.</p>
+    <p>{DESK.reporter} is fictional, and so are the residents he quotes. The game details are real: locations, steps, what happens and what you get, drawn from guides and reports we link at the end of each story. If something is unconfirmed, the story says so. Other game worlds may get their own desks later.</p>
+
     <h2>Who writes it</h2>
-    <p>Posts carry the byline "{SITE.byline}". That is a team byline, not a person. A human editor finds the topics, decides what goes up and approves every post; AI helps write them. See the <a href="/ai-disclosure/">AI disclosure</a>.</p>
+    <p>News carries the byline "{SITE.byline}", a team byline rather than a person. A human editor decides what is covered and approves every article before it goes up; AI helps research and write. See the <a href="/ai-disclosure/">AI disclosure</a>.</p>
+
     <h2>Independence</h2>
-    <p>{SITE.name} is a fan publication. It is not affiliated with, endorsed by or sponsored by Rockstar Games, Take-Two Interactive or any other game company we write about. Game names, official screenshots and related marks belong to their owners.</p>
+    <p>{SITE.name} is not affiliated with, endorsed by or sponsored by Rockstar Games, Take-Two Interactive or any other company we write about. Game names, official screenshots and related marks belong to their owners.</p>
+
     <h2>Corrections</h2>
-    <p>Spotted something wrong, or found it somewhere else on the map? We fix posts when we learn more, and the "Updated" date changes when the text does.</p>
+    <p>If we get something wrong, we fix it, and the "Updated" date changes when the text does. Found an error, or a secret somewhere else on the map? Leave a comment on the article.</p>
   </div>
 </Base>

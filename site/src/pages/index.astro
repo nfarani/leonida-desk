@@ -3,12 +3,12 @@ import Base from '../layouts/Base.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import Badge from '../components/Badge.astro';
 import Cover from '../components/Cover.astro';
-import { SITE, BUCKETS, type Bucket } from '../config';
-import { visibleArticles, fmtDate } from '../lib/articles';
+import { SITE, SECTIONS, type Section } from '../config';
+import { visibleArticles, fmtDate, kicker } from '../lib/articles';
 const all = await visibleArticles();
 const [lead, ...rest] = all;
 const latest = rest.slice(0, 3);
-const order: Bucket[] = ['BREAKING', 'DISCOVERY', 'EXPLAINER', 'EVERGREEN'];
+const order: Section[] = ['leonida', 'gaming', 'tech', 'entertainment'];
 const shown = new Set([lead, ...latest].filter(Boolean).map((a) => a.data.slug));
 const more = all.filter((a) => !shown.has(a.data.slug));
 const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: Astro.site?.href, description: SITE.description };
@@ -16,7 +16,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
 <Base jsonLd={jsonLd}>
   <div class="intro">
     <h1>{SITE.tagline}</h1>
-    <span>A fan blog about exploring Leonida. <a href="/about/">About us</a></span>
+    <span>News with the sources shown, and <a href="/leonida-desk/">The Leonida Desk</a> reporting from inside GTA VI. <a href="/about/">About us</a></span>
   </div>
   {lead
     ? <section class="top" aria-label="Top stories">
@@ -29,7 +29,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
           <h2 class="rail-head" id="latest-h">Latest</h2>
           <ol>{latest.map((a) => <li>
             <a href={`/articles/${a.data.slug}/`}>{a.data.title}</a>
-            <span class="when"><span class={`kicker b-${a.data.editorial_bucket}`}>{BUCKETS[a.data.editorial_bucket].label}</span><time datetime={a.data.published_at?.toISOString()}>{fmtDate(a.data.published_at)}</time></span>
+            <span class="when"><span class={`kicker s-${a.data.section}`}>{kicker(a).label}</span><time datetime={a.data.published_at?.toISOString()}>{fmtDate(a.data.published_at)}</time></span>
           </li>)}</ol>
         </aside>}
       </section>
@@ -40,10 +40,10 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
   </section>}
   {/* Section rows appear once there is enough to fill them without repeating the stories above */}
   {all.length > 12 && order.map((b) => {
-    const items = all.filter((a) => a.data.editorial_bucket === b && !shown.has(a.data.slug)).slice(0, 3);
+    const items = all.filter((a) => a.data.section === b && !shown.has(a.data.slug)).slice(0, 3);
     return items.length === 3 && (
       <section class="section">
-        <div class="section-head"><h2>{BUCKETS[b].label}</h2><a href={BUCKETS[b].path}>All {BUCKETS[b].label.toLowerCase()}</a></div>
+        <div class="section-head"><h2>{SECTIONS[b].label}</h2><a href={SECTIONS[b].path}>See all</a></div>
         <div class="grid">{items.map((a) => <ArticleCard article={a} />)}</div>
       </section>
     );

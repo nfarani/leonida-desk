@@ -21,7 +21,7 @@ tags:
 - console prices
 - hardware
 article_id: gamestop-used-ps5-pro-price-what-we-know
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-07T10:44:09+00:00'
 published_at: '2026-10-10T13:12:21+00:00'
 updated_at: '2026-10-10T13:12:21+00:00'
@@ -42,6 +42,7 @@ gate: REVIEW_REQUIRED
 gate_reasons:
 - sources disagree and the conflict is unresolved
 approved_at: '2026-10-10T13:12:06+00:00'
+section: gaming
 ---
 
 GameStop is now asking more for a used PlayStation 5 Pro than a new one costs. VGC reports a 55% markup on pre-owned units, and the retailer's own listings bear it out.[^c7][^c9]

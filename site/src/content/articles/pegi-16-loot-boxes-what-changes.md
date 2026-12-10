@@ -9,7 +9,7 @@ hero_media:
   src: /images/pegi-16-loot-boxes-what-changes.jpg
   alt: A mockup of a video game loot box screen
   credit: 'Photo: Sameboat, CC BY-SA 4.0, via Wikimedia Commons'
-author: Leonida Desk
+author: Open World Times
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT
 game: null
@@ -46,6 +46,7 @@ gate: AUTO_PUBLISH_ELIGIBLE
 gate_reasons:
 - meets every auto-publish threshold
 approved_at: '2026-10-26T10:54:39+00:00'
+section: gaming
 ---
 
 A football game that was rated suitable for all ages in Europe is now rated 16. PEGI has started raising the age rating of digital games with loot boxes to 16, a rollout expected to run through October.[^c18] EA Sports FC 25 is rated PEGI 3; EA Sports FC 27 is rated PEGI 16.[^c23]

@@ -1,4 +1,7 @@
-# Leonida Desk style guide
+# The Leonida Desk style guide
+
+This guide is for The Leonida Desk (front matter `section: leonida`). News articles follow
+`commands/article.md` and CLAUDE.md sections 2-4 and 13 instead: straight, factual, sourced.
 
 Operator decisions, 10 December 2026. Every post follows this. `/write` reads it.
 
@@ -21,8 +24,9 @@ who has covered this beat too long and has seen everything twice. They still do 
   never the butt of a cruel joke.
 - **First person, sparingly.** The reporter can say "I" for asides ("I no longer bring a notepad"),
   but the story is about the event, not them.
-- **The reporter is unnamed and fictional.** Never a name, a biography or credentials, never
-  presented as a real person. The byline stays "Leonida Desk".
+- **The reporter is Walt Hargrove**, an old-school newsman who has filed from Leonida since the
+  '70s. He is fictional and always presented as such; no biography beyond the jokes, no credentials,
+  never presented as a real person. Byline: `author: Walt Hargrove`, `section: leonida`.
 - **Fictional officials only.** Invented sources are generic Leonida figures (a dock worker, the
   Department of Tourism). Never claim a real company or person was contacted.
 
@@ -54,8 +58,8 @@ just topics) they spotted; the article is researched from what is published onli
 
 1. **Title:** the searchable topic first, then the joke.
    "What happens at the edge of GTA 6's map? A local boater found out the hard way"
-2. **Opening line, italic:** *Leonida Desk reports from inside the game. The game details are real;
-   the people in it, including your reporter, are not.*
+2. **Opening line, italic:** *The Leonida Desk reports from inside GTA VI. The game details are
+   real; the people in it, including your reporter, are not.*
 3. **The story: short.** About 250-350 words: the in-universe story, the key facts as a short
    numbered list, a punchline, out. Lists of many items may run longer. Leave out puzzle-by-puzzle
    detail the reader doesn't need. Lists (every ocean animal, every

@@ -9,7 +9,7 @@ hero_media:
   src: /images/gta-vi-withdrawn-pegi-listing-explained.jpg
   alt: Vice City at sunset with a helicopter in GTA VI
   credit: 'Image: Rockstar Games (official screenshot)'
-author: Leonida Desk
+author: Open World Times
 game: gta-vi
 content_type: explainer
 editorial_bucket: EXPLAINER
@@ -46,6 +46,7 @@ gate_reasons:
 - credible rumour always needs an editor
 - sensitive or controversial factual claims
 approved_at: '2026-10-10T13:12:02+00:00'
+section: gaming
 ---
 
 On a Friday in early October, Europe's games ratings board PEGI published an 18 rating for Grand Theft Auto VI together with an unusually specific description of its content, then removed the page.[^c32] The rating itself surprised nobody. The level of detail did, and so did the fact that it vanished.

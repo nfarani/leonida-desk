@@ -9,7 +9,7 @@ hero_media:
   src: /images/gta-vi-album-billboard-200-number-one.jpg
   alt: A crowded nightclub dance floor in Vice City in GTA VI
   credit: 'Image: Rockstar Games (official screenshot)'
-author: Leonida Desk
+author: Open World Times
 game: gta-vi
 content_type: news
 editorial_bucket: BREAKING
@@ -44,6 +44,7 @@ gate_reasons:
 - meets every auto-publish threshold
 approved_by: gate
 approved_at: '2026-11-30T16:07:34+00:00'
+section: entertainment
 ---
 
 GTA VI's soundtrack album has gone to No. 1 on the Billboard 200, the main US album chart. No game soundtrack has done that before.[^c9] According to Billboard, it earned the equivalent of 165,000 album sales in the week ending 26 November.[^c10]

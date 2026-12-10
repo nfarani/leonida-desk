@@ -4,8 +4,8 @@ import Base from '../../layouts/Base.astro';
 import Badge from '../../components/Badge.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Comments from '../../components/Comments.astro';
-import { SITE, BUCKETS, LABELS } from '../../config';
-import { visibleArticles, related, fmtDate, type Article } from '../../lib/articles';
+import { SITE, LABELS, DESK } from '../../config';
+import { visibleArticles, related, fmtDate, kicker, type Article } from '../../lib/articles';
 
 export async function getStaticPaths() {
   const all = await visibleArticles();
@@ -33,11 +33,13 @@ const jsonLd = published ? {
 <Base title={d.title} description={d.description} type="article" image={d.hero_media?.src} noindex={!published} jsonLd={jsonLd}>
   <article>
     <header class={`article-top b-${d.editorial_bucket}`}>
-      <a class={`kicker b-${d.editorial_bucket}`} href={BUCKETS[d.editorial_bucket].path}>{BUCKETS[d.editorial_bucket].label}</a>
+      <a class={`kicker s-${d.section}`} href={kicker(article).path}>{kicker(article).label}</a>
       <h1>{d.title}</h1>
       <p class="standfirst">{d.description}</p>
       <div class="byline">
-        <span>By <strong>{d.author}</strong></span>
+        {d.section === 'leonida'
+          ? <span>By <strong>{DESK.reporter}</strong>, {DESK.name} <a class="fiction-note" href="/about/#leonida-desk">(a fictional reporter)</a></span>
+          : <span>By <strong>{d.author}</strong></span>}
         <time datetime={d.published_at?.toISOString()}>{published ? `Published ${fmtDate(d.published_at)}` : 'Not yet published'}</time>
         {updated && <time datetime={d.updated_at?.toISOString()}>Updated {fmtDate(d.updated_at)}</time>}
         {!published && <span class="status">{d.status.replace('_', ' ')}</span>}
@@ -61,7 +63,7 @@ const jsonLd = published ? {
           <h2 class="rail-head" id="latest-h">Latest</h2>
           <ol>{latest.map((a) => <li>
             <a href={`/articles/${a.data.slug}/`}>{a.data.title}</a>
-            <span class="when"><span class={`kicker b-${a.data.editorial_bucket}`}>{BUCKETS[a.data.editorial_bucket].label}</span></span>
+            <span class="when"><span class={`kicker s-${a.data.section}`}>{kicker(a).label}</span></span>
           </li>)}</ol>
         </section>}
       </aside>

@@ -21,7 +21,7 @@ tags:
 - fighting games
 - DLC
 article_id: marvel-tokon-fighting-souls-year-one-dlc-roster
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-11T19:09:51+00:00'
 published_at: '2026-12-10T21:34:37+00:00'
 updated_at: '2026-12-10T21:34:37+00:00'
@@ -49,6 +49,7 @@ quality_score: 100
 gate: AUTO_PUBLISH_ELIGIBLE
 gate_reasons:
 - meets every auto-publish threshold
+section: gaming
 ---
 
 Arc System Works has laid out the whole first year of downloadable characters for Marvel Tokon: Fighting Souls: Phoenix Cyclops, Thor (Jane Foster), Venom and Jubilee.[^c9] The first arrives on 2 November and the last is due in summer 2027.[^c10]

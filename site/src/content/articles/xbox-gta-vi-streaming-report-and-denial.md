@@ -21,7 +21,7 @@ tags:
 - cloud gaming
 - fact check
 article_id: xbox-gta-vi-streaming-report-and-denial
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-07T10:43:29+00:00'
 published_at: '2026-10-10T13:12:22+00:00'
 updated_at: '2026-10-10T13:12:22+00:00'
@@ -50,6 +50,7 @@ gate: REVIEW_REQUIRED
 gate_reasons:
 - credible rumour always needs an editor
 approved_at: '2026-10-10T13:12:05+00:00'
+section: gaming
 ---
 
 For about an hour on 6 October it looked as if PC players had a way into Grand Theft Auto VI at launch. The Verge reported that Xbox had secured exclusive game-streaming rights to the game; Xbox's chief strategy officer then said that was wrong on two counts.[^c42][^c47]

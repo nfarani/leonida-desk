@@ -1,0 +1,6 @@
+---
+import Listing from '../components/Listing.astro';
+import { SECTIONS } from '../config';
+const s = SECTIONS.entertainment;
+---
+<Listing title={s.label} blurb={s.blurb} section="entertainment" empty="Nothing here yet. We do not publish to fill a quota." />

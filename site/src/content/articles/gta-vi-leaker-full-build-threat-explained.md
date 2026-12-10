@@ -22,7 +22,7 @@ tags:
 - Rockstar Games
 sensitive: true
 article_id: gta-vi-leaker-full-build-threat-explained
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-11T19:09:51+00:00'
 published_at: '2026-12-10T21:34:37+00:00'
 updated_at: '2026-12-10T21:34:37+00:00'
@@ -56,6 +56,7 @@ gate_reasons:
 - credible rumour always needs an editor
 - sources disagree and the conflict is unresolved
 - sensitive or controversial factual claims
+section: gaming
 ---
 
 The group behind the Grand Theft Auto VI gameplay leaks has reportedly posted an ultimatum: if its cryptocurrency reaches a $30 million market cap, "the build goes out", with the full story mode played to the end.[^c49] Nothing has been released, and outlets do not agree on what would be.[^c51][^c64]

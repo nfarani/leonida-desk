@@ -2,8 +2,9 @@
 # Every threshold here is deliberate. Lowering one loosens an editorial safeguard: ask the operator first.
 
 publication:
-  name: "Leonida Desk"            # working title; the operator can rename it here and in site/src/config.ts
-  byline: "Leonida Desk"          # team byline. Never invent named journalists, credentials or biographies.
+  name: "Open World Times"        # operator decision 10 Dec 2026 (was Leonida Desk); also in site/src/config.ts
+  byline: "Open World Times"      # team byline for news. The Leonida Desk's reporter, Walt Hargrove, is a disclosed fictional character; never invent real-seeming journalists.
+  desk_reporter: "Walt Hargrove"  # byline of section: leonida posts (fictional, satire)
   site_url: "https://leonida-desk.farani-niccolas96.workers.dev"   # the live address; change it here when a domain is attached
 
 # ------------------------------------------------------------------ editorial buckets

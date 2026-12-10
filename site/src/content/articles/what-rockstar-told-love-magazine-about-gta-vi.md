@@ -9,7 +9,7 @@ hero_media:
   src: /images/what-rockstar-told-love-magazine-about-gta-vi.jpg
   alt: Jason and Lucia by the water in Vice City in GTA VI
   credit: 'Image: Rockstar Games (official screenshot)'
-author: Leonida Desk
+author: Open World Times
 game: gta-vi
 content_type: news
 editorial_bucket: BREAKING
@@ -54,6 +54,7 @@ gate: REVIEW_REQUIRED
 gate_reasons:
 - sources disagree and the conflict is unresolved
 approved_at: '2026-10-10T13:12:03+00:00'
+section: gaming
 ---
 
 Rockstar Games staff have given a long interview to Love Magazine about Grand Theft Auto VI, and five outlets have now reported different parts of it.[^c14][^c19][^c22][^c25][^c29] None of them has published the interview in full, so what follows is assembled from those reports, with each line traced to the outlet that carried it.

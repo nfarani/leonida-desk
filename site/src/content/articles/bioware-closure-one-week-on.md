@@ -9,7 +9,7 @@ hero_media:
   src: /images/bioware-closure-one-week-on.jpg
   alt: A sunrise over the Citadel in Mass Effect Legendary Edition
   credit: 'Image: Electronic Arts (official Steam screenshot)'
-author: Leonida Desk
+author: Open World Times
 editorial_bucket: EXPLAINER
 verification_status: HIGH_CONFIDENCE_REPORT
 game: null
@@ -59,6 +59,7 @@ gate_reasons:
 - sources disagree and the conflict is unresolved
 - originality 67 is below 70
 approved_at: '2026-10-26T10:54:35+00:00'
+section: gaming
 ---
 
 BioWare is gone. The studio said on social media that it is closing and that early development on the next Mass Effect is ending, and IGN dates the shutdown to 21 October 2026.[^c43][^c49] In the week since, an internal trailer has leaked, a former insider has described the game, Battlefield 6 has quietly dropped its Mass Effect items, and a fan petition has passed 180,000 signatures.[^c50][^c54][^c58][^c61]

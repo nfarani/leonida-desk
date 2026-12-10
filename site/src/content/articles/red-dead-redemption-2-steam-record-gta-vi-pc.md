@@ -9,7 +9,7 @@ hero_media:
   src: /images/red-dead-redemption-2-steam-record-gta-vi-pc.jpg
   alt: Two riders in the snow in Red Dead Redemption 2
   credit: 'Image: Rockstar Games (official Steam screenshot)'
-author: Leonida Desk
+author: Open World Times
 game: gta-vi
 content_type: news
 editorial_bucket: BREAKING
@@ -51,6 +51,7 @@ gate_reasons:
 - meets every auto-publish threshold
 approved_by: gate
 approved_at: '2026-11-30T16:08:43+00:00'
+section: gaming
 ---
 
 GTA VI launched without a PC version, so PC players have gone back to Rockstar's previous game. Red Dead Redemption 2 reached 105,033 concurrent players on Steam on Sunday, according to SteamDB figures: the first time it has passed 100,000, and its highest peak on Steam.[^c68] GamesRadar dates the peak to Sunday 29 November.[^c69]

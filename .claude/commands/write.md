@@ -4,9 +4,9 @@ allowed-tools: Bash, Read, Write, Edit, WebFetch
 argument-hint: <topic, notes or links>
 ---
 
-Write one blog post from: $ARGUMENTS
+Write one Leonida Desk story from: $ARGUMENTS
 
-Leonida Desk is a fun GTA VI fan blog (CLAUDE.md section 1): where to find things, easter eggs,
+The Leonida Desk is Open World Times' in-universe GTA VI section (CLAUDE.md section 1): where to find things, easter eggs,
 secrets, wildlife, news worth knowing. The editor brings the material; you turn it into a good post.
 Use `.venv/bin/python` if `python` is not on PATH.
 

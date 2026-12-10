@@ -1,17 +1,38 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITE } from '../config';
+import Badge from '../components/Badge.astro';
+import { SITE, LABELS, DESK } from '../config';
 ---
-<Base title="How we write" description={`How ${SITE.name} puts its posts together.`}>
+<Base title="How we write" description={`How ${SITE.name} sources, labels and writes what it publishes.`}>
   <div class="plain">
-    <div class="page-head"><h1>How we write</h1><p>A fan blog, with a few rules we keep.</p></div>
+    <div class="page-head"><h1>How we write</h1><p>The rules every article follows, news or Leonida Desk.</p></div>
+    <h2>News</h2>
     <ul>
-      <li>We write about things we have seen in the game, or found and checked online. If we are not sure about something, we say so.</li>
-      <li>Rumours, leaks and fan theories are called what they are, never passed off as fact.</li>
-      <li>When a post is built on someone else's find, we credit and link them.</li>
-      <li>No misleading headlines, and no clickbait the post cannot deliver.</li>
-      <li>We do not copy other sites' articles or re-voice other creators' videos.</li>
-      <li>When we learn more, we update the post. The published date stays the same; the updated date shows the change.</li>
+      <li>Every factual claim is tied to a source listed on the page. We do not state release dates, prices, quotes or statistics from memory.</li>
+      <li>Quotes are word for word from a source, or not used.</li>
+      <li>Analysis goes under its own heading, so it cannot be mistaken for reported fact.</li>
+      <li>We don't rewrite other outlets' articles. A piece has to add something: several sources brought together, context, a timeline or a clear explanation.</li>
+    </ul>
+    <h2>Labels</h2>
+    <p>Every news story carries one label, limited by its evidence. A story can be labelled lower than its evidence allows, never higher.</p>
+    <table>
+      <thead><tr><th>Label</th><th>What it means</th></tr></thead>
+      <tbody>{Object.entries(LABELS).map(([key, l]) => <tr><td><Badge label={key} /></td><td>{l.meaning}</td></tr>)}</tbody>
+    </table>
+    <p>A rumor, leak, theory or community find is never described as confirmed, in a headline or anywhere else.</p>
+    <h2>{DESK.name}</h2>
+    <ul>
+      <li>{DESK.reporter} and the residents he quotes are fictional. The game details in his stories are real and come from guides and reports linked at the end.</li>
+      <li>Real people never get invented quotes.</li>
+      <li>Rumors and fan theories are called what they are, even as a joke.</li>
+      <li>When a story builds on someone else's find, we credit and link them.</li>
+    </ul>
+    <h2>Everything we publish</h2>
+    <ul>
+      <li>An editor approves every article before it goes up.</li>
+      <li>No misleading headlines, and no clickbait the article cannot deliver.</li>
+      <li>No pages written only to target search terms, and no padding.</li>
+      <li>The published date is set once. The updated date changes only when the text does.</li>
     </ul>
   </div>
 </Base>

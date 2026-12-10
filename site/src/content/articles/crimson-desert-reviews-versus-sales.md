@@ -20,7 +20,7 @@ tags:
 - Pearl Abyss
 - reviews
 article_id: crimson-desert-reviews-versus-sales
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-11T19:20:48+00:00'
 published_at: '2026-12-10T21:34:37+00:00'
 updated_at: '2026-12-10T21:34:37+00:00'
@@ -40,6 +40,7 @@ quality_score: 100
 gate: REVIEW_REQUIRED
 gate_reasons:
 - credible rumour always needs an editor
+section: gaming
 ---
 
 Crimson Desert sits at 77 on Metacritic and has sold 6 million copies.[^c5] A Pearl Abyss executive has now offered an explanation for the distance between those two numbers, and at least one critic has answered back.

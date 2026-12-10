@@ -325,13 +325,23 @@ def test_render_api_lifecycle_persists_jobs_and_never_double_submits(cfg, make):
     ("Lanterns season 2 reportedly in early development after season one finale", "lanterns"),
     ("What is Avatar: Seven Havens? The Last Airbender sequel explained", "avatar"),
     ("James Gunn downplays actor's Wonder Woman casting 'confirmation'", "gunn"),
-    ("The Fallout TV series casts a new actor as its lead", "fallout-tv"),
-    ("Sonic the Hedgehog 4 tops the box office", "sonic"),
     ("New drama about a studio", "entertainment/tv-shows/a-new-drama"),          # filed under a non-gaming section
 ])
 def test_entertainment_coverage_does_not_enter_gaming_recommendations(cfg, make, title, path):
     new, _, stats = normalise([general(make, title, path=path)], cfg, set())
     assert new == [] and stats["not_gaming"] == 1
+
+
+@pytest.mark.parametrize("title, path", [
+    ("The Fallout TV series casts a new actor as its lead", "fallout-tv"),
+    ("Sonic the Hedgehog 4 tops the box office", "sonic"),
+    ("The Last of Us season 3 starts filming", "entertainment/tv/last-of-us-s3"),    # even from a TV section
+    ("GTA VI soundtrack album hits number one", "music/gta-album"),
+])
+def test_game_adaptations_and_soundtracks_are_entertainment_news(cfg, make, title, path):
+    """Operator decision, 10 Dec 2026: game-related entertainment is in scope for the Entertainment section."""
+    new, _, _ = normalise([general(make, title, path=path)], cfg, set())
+    assert len(new) == 1
 
 
 @pytest.mark.parametrize("title, path", [

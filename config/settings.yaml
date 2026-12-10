@@ -54,6 +54,13 @@ relevance:
   # Film, TV and celebrity coverage. Rejected unless the headline is clearly about a game.
   entertainment_patterns:
     - "\\b(movie|film|tv series|tv show|netflix|hbo|disney\\+|prime video|paramount|box office|showrunner|casting|actor|actress|anime|manga|comic book|novel|season \\d+|episode \\d+|sitcom|soundtrack album|dcu|mcu|marvel studios|dc studios|live-action|animated series|sequel series|the last airbender|wonder woman|superman|batman movie)\\b"
+  # Game-related entertainment IS in scope (operator decision, 10 Dec 2026: the Entertainment section covers
+  # game adaptations, soundtracks and gaming culture; not general film/TV/music, not celebrities, for now).
+  # A headline that names one of these franchises and is about a screen, music or stage production gets in,
+  # even from a film/TV section of an outlet. Everything else under the entertainment rules stays out.
+  game_franchises: "\\b(gta|grand theft auto|red dead|fallout|sonic|the last of us|super mario|mario|zelda|minecraft|resident evil|mortal kombat|street fighter|tomb raider|uncharted|halo|god of war|borderlands|five nights at freddy'?s|castlevania|arcane|league of legends|cyberpunk|edgerunners|devil may cry|twisted metal|pok[eé]mon|assassin'?s creed|death stranding|it takes two|the witcher|mass effect|bioshock|metal gear|silent hill|tekken|sonic the hedgehog|angry birds|splinter cell|ghost of tsushima|god of war|horizon zero dawn|portal|half-life|stardew valley|elden ring|dark souls|persona|final fantasy|kingdom hearts|zelda|animal crossing|doom|wolfenstein|warcraft|starcraft|diablo|overwatch|destiny|hitman|watch dogs|far cry|splatoon|kirby|donkey kong|metroid|bloodborne|dead space|until dawn|the sims|sims|need for speed|street fighter|yakuza|like a dragon)\\b"
+  game_adaptation_patterns:
+    - "\\b(adaptation|video ?game (movie|film|series|show|adaptation)|based on the (video ?)?game|soundtrack|score|composer|album|concert|live-action|animated series|tv series|tv show|movie|film|box office|season \\d+|netflix|hbo|prime video|amazon|peacock|paramount|broadway|musical|cast|casting|trailer)\\b"
   # Headlines that are about a screen production even when they name a game or franchise.
   entertainment_primary:
     - "\\b(new|upcoming|next) (movie|film|tv series|series|show)\\b"

@@ -21,7 +21,7 @@ tags:
 - patches
 - remaster
 article_id: witcher-3-remastered-patches-so-far
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-07T10:45:04+00:00'
 published_at: '2026-10-10T13:12:19+00:00'
 updated_at: '2026-10-10T13:12:19+00:00'
@@ -50,6 +50,7 @@ gate: AUTO_PUBLISH_ELIGIBLE
 gate_reasons:
 - meets every auto-publish threshold
 approved_at: '2026-10-10T13:12:08+00:00'
+section: gaming
 ---
 
 The Witcher 3's free Remastered edition has had a strange first week: a record number of players on Steam, and an argument about its lighting that two patches have not yet ended.[^c16][^c12]

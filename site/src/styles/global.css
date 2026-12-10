@@ -1,4 +1,4 @@
-/* Leonida Desk: news-site design. Dark masthead, condensed headlines, coloured covers in place of
+/* Open World Times: news-site design. Dark masthead, condensed headlines, coloured covers in place of
    photographs (we publish no images we do not have the rights to), light reading surface. */
 @font-face { font-family: "Barlow Condensed"; font-weight: 600; font-display: swap; src: url("/fonts/barlow-condensed-600.woff2") format("woff2"); }
 @font-face { font-family: "Barlow Condensed"; font-weight: 700; font-display: swap; src: url("/fonts/barlow-condensed-700.woff2") format("woff2"); }
@@ -51,6 +51,8 @@ main { padding: 1.5rem 0 3.5rem; }
 
 /* ---------- labels */
 .kicker { font: 700 .82rem/1 var(--head); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.kicker.s-leonida { color: #b8860b; } .kicker.s-gaming { color: var(--news); } .kicker.s-tech { color: var(--explainer); } .kicker.s-entertainment { color: var(--discovery); }
+.fiction-note { font-size: .8em; color: var(--muted); }
 .kicker.b-BREAKING { color: var(--news); } .kicker.b-DISCOVERY { color: var(--discovery); } .kicker.b-EXPLAINER { color: var(--explainer); } .kicker.b-EVERGREEN { color: var(--guide); }
 .badge { display: inline-flex; align-items: center; gap: .35rem; font-size: .7rem; font-weight: 700; letter-spacing: .02em; padding: .18rem .5rem; border-radius: 3px; background: color-mix(in srgb, currentColor 12%, transparent); white-space: nowrap; }
 .badge::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: currentColor; }

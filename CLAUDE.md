@@ -7,10 +7,22 @@ before doing anything. When this file conflicts with a request, raise the confli
 
 ## 1. Mission
 
-**Leonida Desk is a fun GTA VI fan blog** (operator decision, 10 December 2026; it was an automated
-news research desk). It covers where to find things in Leonida, easter eggs, secrets, wildlife, odd
-details and the news worth knowing. **GTA VI first; it will grow into a broader gaming blog later.**
+**Open World Times** (operator decision, 10 December 2026; it was "Leonida Desk") is an independent
+publication with two sides:
 
+1. **News**: gaming, tech and game-related entertainment (adaptations, soundtracks, gaming culture;
+   wider film/TV/music later, celebrities not for now), written straight and factual in an
+   IGN/Eurogamer register, byline "Open World Times", evidence-first under sections 2-4 and 13.
+   **A cloud routine researches and drafts about 5 news articles every morning** (`commands/news.md`);
+   the editor approves with `/publish`. Nothing publishes itself.
+2. **The Leonida Desk**: in-universe GTA VI reporting (sections below), researched by the editor from
+   reels and written by Claude in the voice of **Walt Hargrove**, a fictional old-school newsman. He
+   is always presented as fictional (About page, byline note, the opening line of each story).
+
+Front matter `section` decides where an article lives: `leonida`, `gaming`, `tech`, `entertainment`.
+The site URL is still the workers.dev address until the operator buys openworldtimes.com.
+
+### The Leonida Desk
 **How it works now:**
 - **The editor brings the topics.** They find things online or in the game and either write a draft
   or send notes and links. Claude turns that material into a post: `/write <notes or links>`

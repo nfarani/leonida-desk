@@ -30,6 +30,8 @@ def problems(meta: dict, body: str) -> list[str]:
     for s in meta.get("sources") or []:
         if not str(s.get("url", "")).startswith("http") or not s.get("name"):
             out.append(f"source needs a name and a full url: {s}")
+    if meta.get("gate") == "DO_NOT_PUBLISH":
+        out.append("the publication gate blocked this article (DO_NOT_PUBLISH): fix it and run article.py check")
     if len(A.prose(body).split()) < 80:
         out.append("the body is very short")
     return out
@@ -37,14 +39,16 @@ def problems(meta: dict, body: str) -> list[str]:
 
 def cmd_new(args, cfg):
     slug = args.slug or A.slugify(args.title)
+    pub = cfg["publishing"]["publication"]
     path = A.articles_dir(cfg) / f"{slug}.md"
     if path.exists():
         sys.exit(f"{path} already exists")
     meta = {
         "article_id": f"post-{slug}", "title": args.title, "slug": slug, "description": "",
-        "hero_media": None, "author": cfg["publishing"]["publication"]["byline"],
+        "hero_media": None,
+        "author": pub["desk_reporter"] if args.section == "leonida" else pub["byline"],
         "published_at": None, "updated_at": None, "editorial_bucket": args.bucket,
-        "verification_status": None, "game": args.game, "section": "gaming", "tags": [],
+        "verification_status": None, "game": args.game, "section": args.section, "tags": [],
         "sources": [], "related_content": [], "status": "DRAFT",
     }
     path.write_text(A.dump(meta, "Write the post here."))
@@ -98,6 +102,7 @@ def main():
     n.add_argument("--slug")
     n.add_argument("--bucket", choices=BUCKETS, default="EVERGREEN")
     n.add_argument("--game", default="gta-vi")
+    n.add_argument("--section", choices=("leonida", "gaming", "tech", "entertainment"), default="leonida")
     sub.add_parser("check").add_argument("slug")
     sub.add_parser("publish").add_argument("slugs", nargs="+")
     sub.add_parser("list")

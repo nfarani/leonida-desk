@@ -1,5 +1,5 @@
 ---
-description: Publish one or more blog posts the editor has approved, and put them online.
+description: Publish one or more articles the editor has approved (Leonida Desk or news), and put them online.
 allowed-tools: Bash, Read
 argument-hint: <slug> [<slug> ...] | all-drafts-from-today
 ---

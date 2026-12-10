@@ -21,7 +21,7 @@ tags:
 - DLC
 - Mintrocket
 article_id: dave-the-diver-subnautica-2-final-dlc
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-11T19:20:48+00:00'
 published_at: '2026-12-10T21:34:37+00:00'
 updated_at: '2026-12-10T21:34:37+00:00'
@@ -41,6 +41,7 @@ quality_score: 100
 gate: AUTO_PUBLISH_ELIGIBLE
 gate_reasons:
 - meets every auto-publish threshold
+section: gaming
 ---
 
 Dave the Diver is ending its run of expansions with a crossover: a Subnautica 2 Content Pack, made with Subnautica studio Unknown Worlds, arriving free of charge in early 2027.[^c5]

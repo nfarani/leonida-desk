@@ -9,7 +9,7 @@ hero_media:
   src: /images/who-is-speaking-for-gta-vi-rockstar-voices.jpg
   alt: A tree on a hill at sunset in Leonida in GTA VI
   credit: 'Image: Rockstar Games (official screenshot)'
-author: Leonida Desk
+author: Open World Times
 game: gta-vi
 content_type: guide
 editorial_bucket: EVERGREEN
@@ -60,6 +60,7 @@ gate: REVIEW_REQUIRED
 gate_reasons:
 - sources disagree and the conflict is unresolved
 approved_at: '2026-10-10T13:12:04+00:00'
+section: gaming
 ---
 
 Several named Rockstar people have now spoken on the record about Grand Theft Auto VI, and a former one has explained why he is staying away from it. This page keeps track of who they are, how each has been described, and what each has been reported as saying.[^c23][^c25][^c27][^c31]

@@ -237,7 +237,8 @@ def test_site_is_the_simple_version_with_nothing_commercial_on_it():
     assert pages == {"index.astro", "latest.astro", "news.astro", "tech.astro", "discoveries.astro", "explainers.astro", "guides.astro",
                      "about.astro", "editorial-standards.astro", "ai-disclosure.astro", "privacy.astro", "404.astro", "articles",
                      "rss.xml.ts", "sitemap.xml.ts", "robots.txt.ts",
-                     "api", "moderate.astro"}                    # reader comments, operator decision 10 Dec 2026
+                     "api", "moderate.astro",                    # reader comments, operator decision 10 Dec 2026
+                     "leonida-desk.astro", "gaming.astro", "entertainment.astro"}   # Open World Times sections, 10 Dec 2026
     assert {p.name for p in (site / "src" / "components").iterdir()} == {"ArticleCard.astro", "Badge.astro", "Comments.astro", "Cover.astro", "Listing.astro"}
     assert len(list((site / "src" / "content" / "articles").glob("*.md"))) >= 3
     assert (ROOT / "site-archive" / "expanded-2026-10-05" / "src" / "pages" / "newsletter.astro").exists()
@@ -245,7 +246,7 @@ def test_site_is_the_simple_version_with_nothing_commercial_on_it():
     dist = dist / "client" if (dist / "client").exists() else dist     # the Cloudflare adapter builds pages into dist/client
     if (dist / "index.html").exists():
         home = (dist / "index.html").read_text()
-        for label in ("Latest", "News", "Discoveries", "Explainers", "Guides", "About"):
+        for label in ("Latest", "The Leonida Desk", "Gaming", "Tech", "Entertainment", "About"):
             assert f">{label}</a>" in home, label
         assert "ad-slot" not in home and "data-newsletter" not in home and 'rel="sponsored' not in home and "ld.js" not in home
 

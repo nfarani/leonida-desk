@@ -21,7 +21,7 @@ tags:
 - Discord
 - community
 article_id: sega-sonic-discord-day-one-timeline
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-07T10:45:04+00:00'
 published_at: '2026-10-10T13:12:20+00:00'
 updated_at: '2026-10-10T13:12:20+00:00'
@@ -54,6 +54,7 @@ gate: REVIEW_REQUIRED
 gate_reasons:
 - sources disagree and the conflict is unresolved
 approved_at: '2026-10-10T13:12:07+00:00'
+section: gaming
 ---
 
 Sega opened an official Sonic the Hedgehog Discord server on 5 October and within hours had locked most of it down.[^c15][^c13] By the next day there were two accounts of what happened: a launch that fell apart, and a busy first evening that moderators handled. Both are partly right.

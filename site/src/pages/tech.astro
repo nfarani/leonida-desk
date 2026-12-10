@@ -1,4 +1,6 @@
 ---
 import Listing from '../components/Listing.astro';
+import { SECTIONS } from '../config';
+const s = SECTIONS.tech;
 ---
-<Listing title="Tech" blurb="Product news: gadgets, hardware and software, with the same sourcing and labels as everything else." section="tech" empty="No tech articles have been published yet. We do not publish to fill a quota." />
+<Listing title={s.label} blurb={s.blurb} section="tech" empty="Nothing here yet. We do not publish to fill a quota." />

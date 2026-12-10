@@ -9,7 +9,7 @@ hero_media:
   src: /images/cyberpunk-2077-update-2-5-edgerunners-2-guide.jpg
   alt: Two characters in a car in Cyberpunk 2077
   credit: 'Image: CD PROJEKT RED (official Steam screenshot)'
-author: Leonida Desk
+author: Open World Times
 editorial_bucket: BREAKING
 verification_status: CONFIRMED
 game: null
@@ -46,6 +46,7 @@ gate: REVIEW_REQUIRED
 gate_reasons:
 - originality 57 is below 70
 approved_at: '2026-10-26T10:54:41+00:00'
+section: gaming
 ---
 
 Cyberpunk 2077 has a new free update. Update 2.5, the Edgerunners 2 Update, adds dual wielding, cross-platform mod support and a quest tied to the anime's second season, which premiered on Netflix on 20 October.[^c11][^c12] It launched on 22 October on PC, Mac, PS5 and Xbox Series X|S, with Switch 2 and the Mac App Store following in the days after.[^c22]

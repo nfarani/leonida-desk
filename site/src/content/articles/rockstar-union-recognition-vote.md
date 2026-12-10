@@ -9,7 +9,7 @@ hero_media:
   src: /images/rockstar-union-recognition-vote.jpg
   alt: Vice City towers along the waterfront in GTA VI
   credit: 'Image: Rockstar Games (official screenshot)'
-author: Leonida Desk
+author: Open World Times
 game: gta-vi
 content_type: news
 editorial_bucket: BREAKING
@@ -43,6 +43,7 @@ gate_reasons:
 - meets every auto-publish threshold
 approved_by: gate
 approved_at: '2026-11-30T16:09:23+00:00'
+section: gaming
 ---
 
 Rockstar Games employees have voted against formal recognition of the Rockstar Game Workers Union: 75% against, 25% in favour.[^c3] 1,544 employees took part, a turnout of just over 93%, in a vote that ran for two weeks either side of GTA VI's launch.[^c4]

@@ -2,8 +2,8 @@
 import Base from '../layouts/Base.astro';
 import ArticleCard from './ArticleCard.astro';
 import { visibleArticles } from '../lib/articles';
-import type { Bucket } from '../config';
-interface Props { title: string; blurb: string; bucket?: Bucket; section?: 'gaming' | 'tech'; empty: string }
+import type { Bucket, Section } from '../config';
+interface Props { title: string; blurb: string; bucket?: Bucket; section?: Section; empty: string }
 const { title, blurb, bucket, section, empty } = Astro.props;
 const articles = await visibleArticles(bucket, section);
 ---

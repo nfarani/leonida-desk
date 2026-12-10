@@ -9,7 +9,7 @@ hero_media:
   src: /images/xbox-october-2026-layoffs-coo-arkane-helix.jpg
   alt: Xbox Series X and Series S consoles
   credit: 'Photo: Kyu3a, CC BY-SA 4.0, via Wikimedia Commons'
-author: Leonida Desk
+author: Open World Times
 editorial_bucket: EXPLAINER
 verification_status: HIGH_CONFIDENCE_REPORT
 game: null
@@ -63,6 +63,7 @@ gate: AUTO_PUBLISH_ELIGIBLE
 gate_reasons:
 - meets every auto-publish threshold
 approved_at: '2026-10-26T10:54:37+00:00'
+section: gaming
 ---
 
 In one week, Xbox was reported to be planning three more rounds of layoffs, lost its first chief operating officer, was reported to have set a closure deadline for Arkane Lyon, and was reported to be pricing its next console at up to $1,800.[^c60][^c69][^c73][^c65] Some of this is confirmed and some rests on a single magazine report. Here is each story with what it rests on.

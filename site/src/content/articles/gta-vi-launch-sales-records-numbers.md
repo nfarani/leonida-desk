@@ -9,7 +9,7 @@ hero_media:
   src: /images/gta-vi-launch-sales-records-numbers.jpg
   alt: The Vice City sign at sunset with a plane overhead in GTA VI
   credit: 'Image: Rockstar Games (official screenshot)'
-author: Leonida Desk
+author: Open World Times
 game: gta-vi
 content_type: reference
 editorial_bucket: EVERGREEN
@@ -57,6 +57,7 @@ gate_reasons:
 - meets every auto-publish threshold
 approved_by: gate
 approved_at: '2026-11-30T16:10:49+00:00'
+section: gaming
 ---
 
 Take-Two calls GTA VI the biggest entertainment launch in history: 32.5 million copies sold on day one, for $3.79bn (£2.89bn) in revenue.[^c25] This page collects every launch figure reported so far, says who measured it, and separates official numbers from estimates. It is updated as new figures arrive.

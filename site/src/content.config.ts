@@ -23,7 +23,7 @@ const articles = defineCollection({
     // Optional: blog posts written from the editor's own notes carry no label (operator decision, 10 Dec 2026).
     verification_status: z.enum(['CONFIRMED', 'HIGH_CONFIDENCE_REPORT', 'CREDIBLE_RUMOUR', 'COMMUNITY_DISCOVERY', 'THEORY', 'SPECULATION', 'FALSE_OR_DEBUNKED']).nullable().optional(),
     game: z.string().nullable().optional(),
-    section: z.enum(['gaming', 'tech']).default('gaming'),
+    section: z.enum(['leonida', 'gaming', 'tech', 'entertainment']).default('gaming'),
     tags: z.array(z.string()).default([]),
     sources: z.array(z.object({ name: z.string(), url: z.string().url(), title: z.string().optional(), published_at: z.string().nullable().optional() })).default([]),
     related_content: z.array(z.string()).default([]),

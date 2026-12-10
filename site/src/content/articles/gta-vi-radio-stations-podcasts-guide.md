@@ -21,7 +21,7 @@ tags:
 - soundtrack
 - Rockstar Games
 article_id: gta-vi-radio-stations-podcasts-guide
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-11T19:09:51+00:00'
 published_at: '2026-12-10T21:34:37+00:00'
 updated_at: '2026-12-10T21:34:37+00:00'
@@ -45,6 +45,7 @@ quality_score: 100
 gate: AUTO_PUBLISH_ELIGIBLE
 gate_reasons:
 - meets every auto-publish threshold
+section: entertainment
 ---
 
 Rockstar has named the first six radio stations in Grand Theft Auto VI and promised the series' "biggest and widest-ranging selection of in-game radio yet".[^c9][^c10] Two changes matter as much as the playlist: podcasts arrive for the first time, and the radio no longer stops when you leave the car.[^c21][^c22]

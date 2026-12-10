@@ -143,15 +143,17 @@ def render(meta: dict) -> Image.Image:
     d.line([(x0, 40), (x1, 40)], fill=INK, width=3)
     d.line([(x0, 47), (x1, 47)], fill=INK, width=1)
     mf = _font("barlow-condensed-700.woff2", 64)
-    name = "THE LEONIDA DESK"
+    name = "OPEN WORLD TIMES"
     d.text(((W - d.textlength(name, font=mf)) / 2, 50), name, font=mf, fill=INK)
     d.line([(x0, 126), (x1, 126)], fill=INK, width=1)
     d.line([(x0, 132), (x1, 132)], fill=INK, width=3)
     ef = _font("barlow-condensed-600.woff2", 22)
-    left, right = "VICE CITY EDITION", SECTIONS.get(bucket, "News").upper()
+    section = meta.get("section") or "gaming"
+    left = "THE LEONIDA DESK" if section == "leonida" else section.upper()
+    right = "VICE CITY EDITION" if section == "leonida" else "LATE EDITION"
     d.text((x0, 140), left, font=ef, fill=INK)
     d.text((x1 - d.textlength(right, font=ef), 140), right, font=ef, fill=INK)
-    mid = "ALL THE NEWS LEONIDA WILL ALLOW"
+    mid = "ALL THE NEWS LEONIDA WILL ALLOW" if section == "leonida" else "GAMING · TECH · ENTERTAINMENT"
     d.text(((W - d.textlength(mid, font=ef)) / 2, 140), mid, font=ef, fill=INK)
     d.line([(x0, 172), (x1, 172)], fill=INK, width=1)
 
@@ -201,4 +203,4 @@ def ensure_cover(meta: dict, out_dir: Path) -> dict:
     path.parent.mkdir(parents=True, exist_ok=True)
     render(meta).save(path, optimize=True)
     return {**meta, "hero_media": {"src": f"/covers/{meta['slug']}.png", "alt": meta["title"],
-                                   "credit": "Leonida Desk", "generated": True}}
+                                   "credit": "Open World Times", "generated": True}}

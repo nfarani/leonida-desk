@@ -7,13 +7,13 @@ hero_media:
   src: /images/rockstar-grassrivers-04.jpg
   alt: Police vehicles and a helicopter in the Grassrivers marshes in GTA VI
   credit: 'Image: Rockstar Games (official screenshot of Grassrivers, not the bunker)'
-author: Leonida Desk
+author: Walt Hargrove
 published_at: '2026-12-10T21:34:37+00:00'
 updated_at: '2026-12-10T21:34:37+00:00'
 editorial_bucket: DISCOVERY
 verification_status: null
 game: gta-vi
-section: gaming
+section: leonida
 tags:
 - aliens
 - easter eggs
@@ -42,8 +42,8 @@ related_content:
 status: PUBLISHED
 ---
 
-*Leonida Desk reports from inside the game. The game details are real; the people in it, including
-your reporter, are not.*
+*The Leonida Desk reports from inside GTA VI. The game details are real; the people in it,
+including your reporter, are not.*
 
 **SOUTH OF HAMLET:** A resident rode an elevator under an abandoned airstrip this week and came back
 up carrying an alien. Locals call the place the old power plant. It is not a power plant. I checked,

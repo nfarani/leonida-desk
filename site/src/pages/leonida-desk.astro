@@ -1,0 +1,6 @@
+---
+import Listing from '../components/Listing.astro';
+import { SECTIONS } from '../config';
+const s = SECTIONS.leonida;
+---
+<Listing title={s.label} blurb={s.blurb} section="leonida" empty="Nothing here yet. We do not publish to fill a quota." />

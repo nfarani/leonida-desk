@@ -51,14 +51,17 @@ def _apply_classification(it: Item, registry: dict) -> None:
 
 
 def _out_of_scope(it: Item, tracked, excluded, entertainment, ent_primary, low_value, gaming, sections,
-                  low_sections=None) -> str | None:
-    """Why a press item is not a gaming story worth clustering, or None if it is in scope.
-    A franchise name alone does not make a film, TV or shopping piece a gaming story."""
+                  low_sections=None, franchises=None, adaptation=()) -> str | None:
+    """Why a press item is not a story worth clustering, or None if it is in scope.
+    A franchise name alone does not make a shopping piece a story, and film/TV/music coverage is in scope
+    only when it is about a game (an adaptation, a soundtrack: the Entertainment section)."""
     title = it.title
     path = urlsplit(it.publisher_href or it.url).path if it.publisher_href or "news.google.com" not in it.url else ""
-    if sections and path and sections.search(path):
-        return "not_gaming"
     if any(p.search(title) for p in excluded):
+        return "not_gaming"
+    if franchises and franchises.search(title) and any(p.search(title) for p in adaptation):
+        return None                                             # game-related entertainment
+    if sections and path and sections.search(path):
         return "not_gaming"
     if any(p.search(title) for p in ent_primary):
         return "not_gaming"
@@ -97,12 +100,15 @@ def scope_check(cfg: dict):
         excluded, entertainment, ent_primary, low_value = (comp("exclude_patterns"), comp("entertainment_patterns"),
                                                            comp("entertainment_primary"), comp("low_value_patterns"))
         gaming = re.compile(rel["gaming_signals"], re.I) if rel.get("gaming_signals") else None
+        franchises = re.compile(rel["game_franchises"], re.I) if rel.get("game_franchises") else None
+        adaptation = comp("game_adaptation_patterns")
         sections = re.compile(r"/(" + "|".join(map(re.escape, rel.get("exclude_url_sections", []))) + r")(/|$)", re.I) \
             if rel.get("exclude_url_sections") else None
         low_sections = re.compile(r"/(" + "|".join(map(re.escape, rel.get("low_value_url_sections", []))) + r")(/|$)", re.I) \
             if rel.get("low_value_url_sections") else None
         _scope_cache[id(rel)] = (patterns, lambda it: _out_of_scope(it, patterns, excluded, entertainment, ent_primary,
-                                                                    low_value, gaming, sections, low_sections))
+                                                                    low_value, gaming, sections, low_sections,
+                                                                    franchises, adaptation))
     return _scope_cache[id(rel)]
 
 

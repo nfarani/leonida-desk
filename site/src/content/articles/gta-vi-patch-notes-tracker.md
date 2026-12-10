@@ -9,7 +9,7 @@ hero_media:
   src: /images/gta-vi-patch-notes-tracker.jpg
   alt: Vice City streets and skyline by day in GTA VI
   credit: 'Image: Rockstar Games (official screenshot)'
-author: Leonida Desk
+author: Open World Times
 game: gta-vi
 content_type: tracker
 editorial_bucket: EVERGREEN
@@ -49,6 +49,7 @@ quality_score: 95
 gate: REVIEW_REQUIRED
 gate_reasons:
 - sources disagree and the conflict is unresolved
+section: gaming
 ---
 
 GTA VI's biggest update so far arrived on 30 November 2026: version 1.003.000, for PlayStation 5 and Xbox Series X|S.[^c57] It is almost entirely about getting players unstuck. Rockstar's notes lead with fixes for a significant number of issues, across all chapters, that were blocking progress.[^c63] This page tracks every update in one place and is updated as new ones arrive.

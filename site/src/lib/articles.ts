@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import type { Bucket } from '../config';
+import { SECTIONS, type Bucket, type Section } from '../config';
 
 export type Article = CollectionEntry<'articles'>;
 
@@ -16,7 +16,7 @@ export function sortDate(a: Article): Date {
   return a.data.published_at ?? a.data.updated_at ?? new Date(0);
 }
 
-export async function visibleArticles(bucket?: Bucket, section?: 'gaming' | 'tech'): Promise<Article[]> {
+export async function visibleArticles(bucket?: Bucket, section?: Section): Promise<Article[]> {
   const all = await getCollection('articles', isVisible);
   return all
     .filter((a) => !bucket || a.data.editorial_bucket === bucket)
@@ -51,4 +51,9 @@ export function related(article: Article, all: Article[], limit = 3): Article[] 
 export function fmtDate(d: Date | null | undefined): string {
   if (!d) return 'Not yet published';
   return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+}
+
+/** The section label and listing page shown above an article. */
+export function kicker(a: Article): { label: string; path: string } {
+  return SECTIONS[a.data.section as Section] ?? SECTIONS.gaming;
 }

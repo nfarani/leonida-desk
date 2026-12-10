@@ -9,7 +9,7 @@ hero_media:
   src: /images/pokemon-permanent-london-store-2029.jpg
   alt: Inside the Pokémon Center Mega Tokyo store
   credit: 'Photo: Maplestrip, CC BY 3.0, via Wikimedia Commons'
-author: Leonida Desk
+author: Open World Times
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT
 game: null
@@ -42,6 +42,7 @@ gate: AUTO_PUBLISH_ELIGIBLE
 gate_reasons:
 - meets every auto-publish threshold
 approved_at: '2026-10-26T10:54:42+00:00'
+section: gaming
 ---
 
 Pokémon fans outside Asia will soon have a permanent store to visit. The Pokémon Company says it will open several permanent stores outside Asia, starting with London, which is set to open by 2029.[^c5]

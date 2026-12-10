@@ -7,13 +7,13 @@ hero_media:
   src: /images/boater-tries-to-leave-leonida.jpg
   alt: Boats and jet skis off the Leonida Keys in GTA VI
   credit: 'Image: Rockstar Games (official screenshot)'
-author: Leonida Desk
+author: Walt Hargrove
 published_at: '2026-12-10T21:34:37+00:00'
 updated_at: '2026-12-10T21:34:37+00:00'
 editorial_bucket: DISCOVERY
 verification_status: null
 game: gta-vi
-section: gaming
+section: leonida
 tags:
 - map edge
 - boats
@@ -28,8 +28,8 @@ related_content: []
 status: PUBLISHED
 ---
 
-*Leonida Desk reports from inside the game. The game details are real; the people in it, including
-your reporter, are not.*
+*The Leonida Desk reports from inside GTA VI. The game details are real; the people in it,
+including your reporter, are not.*
 
 **OFFSHORE, LEONIDA:** Another resident tried to leave the state by sea this week, and another
 resident is back in Vice City, slightly singed and none the wiser. I've covered enough of these

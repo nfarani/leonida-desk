@@ -22,7 +22,7 @@ tags:
 - GTA VI
 - Circana
 article_id: us-console-sales-lows-gta-vi
-author: Leonida Desk
+author: Open World Times
 created_at: '2026-10-11T19:20:48+00:00'
 published_at: '2026-12-10T21:34:37+00:00'
 updated_at: '2026-12-10T21:34:37+00:00'
@@ -42,6 +42,7 @@ quality_score: 100
 gate: AUTO_PUBLISH_ELIGIBLE
 gate_reasons:
 - meets every auto-publish threshold
+section: gaming
 ---
 
 The analyst who tracks US game sales for Circana has put the state of the console business in one line: "The US hardware market has not been in a more precarious position since the early 80s".[^c8] The numbers behind it are stark, and the biggest game of the year arrives in the middle of them.

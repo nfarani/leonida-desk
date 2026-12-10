@@ -1,12 +1,25 @@
 // Publication identity. Keep in step with config/publishing.yaml -> publication.
 export const SITE = {
-  name: 'Leonida Desk',
-  tagline: 'Local news from the worlds of video games. First stop: Leonida.',
+  name: 'Open World Times',
+  tagline: 'Gaming, tech and entertainment news, plus dispatches from inside the games.',
   description:
-    'Local news from the worlds of video games, starting with GTA VI and the state of Leonida: secrets, easter eggs, wildlife and strange happenings, reported by a weary local reporter, with the game details kept real.',
-  byline: 'Leonida Desk',
+    'Open World Times covers gaming, tech and game-related entertainment news, with sources shown, and runs The Leonida Desk: in-universe reporting from GTA VI with the game details kept real.',
+  byline: 'Open World Times',
   locale: 'en-US',
 };
+
+// The site's sections (operator decision, 10 Dec 2026). `leonida` is The Leonida Desk: in-universe GTA VI
+// reporting by a fictional reporter. The others are straight, sourced news.
+export const SECTIONS = {
+  leonida: { label: 'The Leonida Desk', path: '/leonida-desk/', blurb: 'Dispatches from inside GTA VI by our (fictional) man in Leonida, Walt Hargrove. The jokes are his; the game details are real.' },
+  gaming: { label: 'Gaming', path: '/gaming/', blurb: 'Gaming news, with the sources shown and every claim labelled by how well it is sourced.' },
+  tech: { label: 'Tech', path: '/tech/', blurb: 'Gadgets, hardware and software news, held to the same sourcing and labels.' },
+  entertainment: { label: 'Entertainment', path: '/entertainment/', blurb: 'Game adaptations, soundtracks and the culture around games.' },
+} as const;
+export type Section = keyof typeof SECTIONS;
+
+/** The Leonida Desk's reporter. Fictional, and always presented as such. */
+export const DESK = { name: 'The Leonida Desk', reporter: 'Walt Hargrove' };
 
 export const BUCKETS = {
   BREAKING: { label: 'News', path: '/news/', blurb: 'New developments, labelled by how well they are sourced.' },
