@@ -1,0 +1,185 @@
+{
+  "packet_id": "manni-perez-best-performance",
+  "story_id": null,
+  "parent_event_id": null,
+  "story_ids": [],
+  "angle_id": "manni-perez-best-performance",
+  "angle": "Who Manni L. Perez is, what she said about AI and Rockstar's staff, and who she beat",
+  "editorial_bucket": "BREAKING",
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-11T13:51:53+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": null,
+      "publisher": "complex.com",
+      "url": "https://www.complex.com/pop-culture/a/jose-martinez/manni-perez-gta-vi-lucia-best-performance-win",
+      "title": "'GTA VI' Lucia Actress Manni L. Perez Wins Best Performance at The Game Awards 2026",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:54+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s2",
+      "story_id": null,
+      "publisher": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
+      "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:54+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": null,
+      "publisher": "gamingbible.com",
+      "url": "https://www.gamingbible.com/news/gta-6-first-tga-win-lucia-star-manni-perez-best-performance-win-065211-20261211",
+      "title": "GTA 6 nabs first TGA as Lucia star Manni L. Perez nets 'best performance' win",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:54+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": null,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/here-are-all-of-the-2026-game-award-winners-and-losers-2001007151",
+      "title": "Here Are All Of The 2026 Game Award Winners (And Losers)",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:54+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s5",
+      "story_id": null,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
+      "title": "'Grand Theft Auto VI' Breaks the Game Awards' All-Time Record With Game of the Year Victory",
+      "published_at": "2026-12-11T04:11:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:54+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "fact",
+      "claim": "Manni L. Perez, who plays Lucia Caminos in GTA VI, won Best Performance at The Game Awards 2026 at the Peacock Theater.",
+      "source_id": "s1",
+      "source_url": "https://www.complex.com/pop-culture/a/jose-martinez/manni-perez-gta-vi-lucia-best-performance-win",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Manni L. Perez, who stars as Lucia Caminos in GTA VI, took home Best Performance... onstage at the Peacock Theater",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "In her speech she said GTA's success shows what happens when real artists collaborate, not just systems or AI.",
+      "source_id": "s2",
+      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "it's a testament of what happens when actual artists, real people, real creatives come together and collaborate on something. Not just systems, not just AI, but people.",
+      "quote": "Not just systems, not just AI, but people."
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "She thanked Rockstar's more than 5,000 employees, who she said worked tirelessly so the game could be finished in eight years.",
+      "source_id": "s1",
+      "source_url": "https://www.complex.com/pop-culture/a/jose-martinez/manni-perez-gta-vi-lucia-best-performance-win",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Rockstar has 5,000-plus employees... I've seen these people work tirelessly, day in and day out, to make sure that this game was done in eight years",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "She also thanked voters, fans and her co-star Dylan Rourke, who plays Jason Duval.",
+      "source_id": "s1",
+      "source_url": "https://www.complex.com/pop-culture/a/jose-martinez/manni-perez-gta-vi-lucia-best-performance-win",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "thanking everyone who voted and GTA fans, before expressing gratitude for co-star Dylan Rourke, who played Jason Duval",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The award was presented by Hunter Schafer and Sophia Lillis, stars of Hideo Kojima's upcoming game OD Knock, and was GTA VI's first win of the night.",
+      "source_id": "s3",
+      "source_url": "https://www.gamingbible.com/news/gta-6-first-tga-win-lucia-star-manni-perez-best-performance-win-065211-20261211",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "trophy handed out by Hunter Schafer and Sophia Lillis, stars of Hideo Kojima's upcoming game OD Knock... GTA VI's first win of the night",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "She said she had worked with Rockstar on the project for eight years and kept the role secret for almost a decade.",
+      "source_id": "s3",
+      "source_url": "https://www.gamingbible.com/news/gta-6-first-tga-win-lucia-star-manni-perez-best-performance-win-065211-20261211",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "she'd worked with Rockstar Games for eight years on this project... After almost a decade of keeping this role a secret",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The other nominees were Angela Sant'Albano for Resident Evil Requiem, Liam McIntyre for Marvel's Wolverine and Patrick Gibson for 007 First Light.",
+      "source_id": "s4",
+      "source_url": "https://kotaku.com/here-are-all-of-the-2026-game-award-winners-and-losers-2001007151",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Best Performance: Angela Sant'albano – Resident Evil Requiem; Liam McIntyre – Marvel's Wolverine; Patrick Gibson – 007 First Light; Manni Perez – Grand Theft Auto 6 – Winner!",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Variety reports she received a standing ovation and is the second Rockstar lead to win Best Performance, after Roger Clark for Red Dead Redemption 2.",
+      "source_id": "s5",
+      "source_url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
+      "source_date": "2026-12-11T04:11:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "best performance for Manni L. Perez, who plays Lucia Caminos and received a standing ovation... Perez's win made her the second Rockstar lead to take best performance, after Roger Clark for Red Dead Redemption 2",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "GTA VI went on to win Game of the Year and eight awards in total.",
+      "source_id": "s5",
+      "source_url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
+      "source_date": "2026-12-11T04:11:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "won game of the year... capping a haul of eight trophies",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

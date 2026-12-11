@@ -542,7 +542,10 @@ def save_article(meta: dict, body: str, packet: dict, cfg: dict) -> tuple[Path, 
     meta.setdefault("author", cfg["publishing"]["publication"]["byline"])
     meta.setdefault("created_at", (previous or {}).get("created_at") or iso(now_utc()))
     meta["published_at"] = (previous or {}).get("published_at")
-    changed = previous_body is None or content_hash(body) != content_hash(previous_body)
+    # Compare with the hash stamped at the last save: articles are edited in place before check runs,
+    # so the file on disk already holds the new text and is not a reliable "before".
+    before = (previous or {}).get("content_hash") or (content_hash(previous_body) if previous_body is not None else None)
+    changed = before is None or content_hash(body) != before
     # a new draft has no updated_at yet, even when check re-reads the file it is about to save
     meta["updated_at"] = iso(now_utc()) if changed or not (previous or {}).get("updated_at") else previous["updated_at"]
     meta["content_hash"] = content_hash(body)

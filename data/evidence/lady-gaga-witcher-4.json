@@ -99,6 +99,32 @@
       "opened": true,
       "opened_at": "2026-12-11T13:48:18+00:00",
       "note": "added from a web search"
+    },
+    {
+      "id": "s8",
+      "story_id": null,
+      "publisher": "avclub.com",
+      "url": "https://www.avclub.com/oscars-ditching-dolby-theater-2029-peacock-theater",
+      "title": "The Oscars are ditching their Hollywood home for new digs",
+      "published_at": "2026-03-27T02:58:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:55:14+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s9",
+      "story_id": null,
+      "publisher": "pbs.org",
+      "url": "https://www.pbs.org/newshour/arts/the-oscars-will-move-to-youtube-in-2029-leaving-longtime-broadcasting-home-abc",
+      "title": "The Oscars will move to YouTube in 2029, leaving longtime broadcasting home ABC",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:55:14+00:00",
+      "note": "added from a web search"
     }
   ],
   "claims": [
@@ -309,6 +335,28 @@
       "source_date": "2026-12-11T04:11:00+00:00",
       "verification": "HIGH_CONFIDENCE_REPORT",
       "evidence": "best performance for Manni L. Perez, who plays Lucia Caminos and received a standing ovation from the crowd",
+      "quote": null
+    },
+    {
+      "id": "c20",
+      "kind": "fact",
+      "claim": "The Oscars will move from the Dolby Theatre to the Peacock Theater, where The Game Awards are regularly held, starting in 2029.",
+      "source_id": "s8",
+      "source_url": "https://www.avclub.com/oscars-ditching-dolby-theater-2029-peacock-theater",
+      "source_date": "2026-03-27T02:58:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "the annual ceremony will be moving out of the Dolby Theater starting in 2029, transitioning to the Peacock Theater... more recent events like The Game Awards have also regularly been held there",
+      "quote": null
+    },
+    {
+      "id": "c21",
+      "kind": "fact",
+      "claim": "ABC will broadcast the Oscars through the 100th ceremony in 2028, after which they stream on YouTube from 2029.",
+      "source_id": "s9",
+      "source_url": "https://www.pbs.org/newshour/arts/the-oscars-will-move-to-youtube-in-2029-leaving-longtime-broadcasting-home-abc",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ABC will continue to broadcast the annual ceremony through 2028. That year will mark the 100th Oscars. But starting in 2029, YouTube will retain global rights",
       "quote": null
     }
   ],

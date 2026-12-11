@@ -1,0 +1,172 @@
+{
+  "packet_id": "resident-evil-best-adaptation",
+  "story_id": null,
+  "parent_event_id": null,
+  "story_ids": [],
+  "angle_id": "resident-evil-best-adaptation",
+  "angle": "The first film to win Best Adaptation: what it beat, how it did at the box office, and what Cregger said",
+  "editorial_bucket": "BREAKING",
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-11T13:51:53+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": null,
+      "publisher": "dreadcentral.com",
+      "url": "https://www.dreadcentral.com/gaming/600451/resident-evil-best-adaptation-game-awards-2026/",
+      "title": "Zach Cregger's 'Resident Evil' Wins Best Adaptation at The Game Awards!",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:54+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s2",
+      "story_id": null,
+      "publisher": "en.gamespark.jp",
+      "url": "https://en.gamespark.jp/article/2026/12/11/3276.html",
+      "title": "'Resident Evil' Movie Wins 'Best Adaptation'! Director Zach Cregger Says 'Thanks to the Gamers'",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:55+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": null,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "title": "The Game Awards 2026 Winners: 'GTA 6' Dominates With 10 Wins (Full List)",
+      "published_at": "2026-12-10T23:30:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:55+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": null,
+      "publisher": "VGC",
+      "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+      "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:51:55+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "fact",
+      "claim": "The Resident Evil film won Best Adaptation at The Game Awards 2026, the first feature film to win a category previously won only by TV series.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": "2026-12-10T23:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Resident Evil film won best adaptation, the first feature to take a category previously won only by television series.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "The other nominees were Cyberpunk: Edgerunners 2, Fallout season 2, Mortal Kombat II and The Super Mario Galaxy Movie.",
+      "source_id": "s4",
+      "source_url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Cyberpunk: Edgerunners 2 (Studio Trigger/CD Projekt Red/Netflix); Fallout (Season 2) (Kilter Films/Bethesda/Amazon MGM Studios); Mortal Kombat II (New Line Cinema/Atomic Monster/Warner Bros. Pictures); The Super Mario Galaxy Movie (Illumination/Nintendo/Universal Pictures); Resident Evil (Constantin/PlayStation Productions/Columbia Pictures)",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The film, directed by Zach Cregger (Barbarian, Weapons), has earned 424.4 million dollars worldwide, the highest-grossing Resident Evil movie, passing The Final Chapter.",
+      "source_id": "s1",
+      "source_url": "https://www.dreadcentral.com/gaming/600451/resident-evil-best-adaptation-game-awards-2026/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Barbarian and Weapons filmmaker's take has earned $424.4 million worldwide, making it the highest-grossing Resident Evil movie by passing Resident Evil: The Final Chapter.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "It opened September 18 with a franchise-record 60.2 million dollar domestic debut.",
+      "source_id": "s1",
+      "source_url": "https://www.dreadcentral.com/gaming/600451/resident-evil-best-adaptation-game-awards-2026/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The film opened September 18, delivering a franchise-record $60.2 million domestic debut.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Austin Abrams stars as Bryan, a medical courier caught in Raccoon City over one night, with Paul Walter Hauser, Kali Reis, Zach Cherry and Johnno Wilson; Cregger co-wrote it with Shay Hatten.",
+      "source_id": "s1",
+      "source_url": "https://www.dreadcentral.com/gaming/600451/resident-evil-best-adaptation-game-awards-2026/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Austin Abrams stars as Bryan, a medical courier whose delivery to Raccoon City turns into a struggle to survive one night. Paul Walter Hauser, Kali Reis, Zach Cherry, and Johnno Wilson also star. Cregger directed and co-wrote with Shay Hatten.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "It is a standalone story with an original protagonist, which Sony introduced as an all-new original story.",
+      "source_id": "s1",
+      "source_url": "https://www.dreadcentral.com/gaming/600451/resident-evil-best-adaptation-game-awards-2026/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "a standalone story with an original protagonist... Sony introduced it as an all-new original story",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Cregger has said he would like to stay involved in future Resident Evil films, but no sequel has been announced.",
+      "source_id": "s1",
+      "source_url": "https://www.dreadcentral.com/gaming/600451/resident-evil-best-adaptation-game-awards-2026/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Cregger has expressed interest in remaining involved with future Resident Evil movies, even if someone else directs. That isn't a sequel announcement",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The film is available to rent or buy digitally.",
+      "source_id": "s1",
+      "source_url": "https://www.dreadcentral.com/gaming/600451/resident-evil-best-adaptation-game-awards-2026/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Resident Evil is available to rent or buy on digital.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Accepting the award, Cregger thanked Capcom, Sony PlayStation and the gamers who supported the film.",
+      "source_id": "s2",
+      "source_url": "https://en.gamespark.jp/article/2026/12/11/3276.html",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "expressed his gratitude to Capcom, Sony PlayStation... thanked all the gamers who supported the film and praised the innovation and imagination of the game creators",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
