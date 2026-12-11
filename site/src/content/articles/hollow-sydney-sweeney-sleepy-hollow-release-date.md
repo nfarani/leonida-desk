@@ -6,10 +6,9 @@ title: Sydney Sweeney's 'Hollow', a Sleepy Hollow reimagining, is set for Februa
 slug: hollow-sydney-sweeney-sleepy-hollow-release-date
 description: Sony has dated Hollow, Lindsey Anderson Beer's adaptation of her own novel, for February 11, 2028. Cast, premise and what is known so far.
 hero_media:
-  src: /covers/hollow-sydney-sweeney-sleepy-hollow-release-date.png
-  alt: Sydney Sweeney's 'Hollow', a Sleepy Hollow reimagining, is set for February 2028
-  credit: Open World Times
-  generated: true
+  src: /images/hollow-sydney-sweeney-sleepy-hollow-release-date.jpg
+  alt: The Headless Horseman Bridge in Sleepy Hollow, New York
+  credit: 'Photo: Ɱ, CC BY-SA 3.0, via Wikimedia Commons'
 author: Open World Times
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT
@@ -20,13 +19,13 @@ tags:
 - Sony
 - Sydney Sweeney
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-738
 section: entertainment
 article_id: hollow-sydney-sweeney-sleepy-hollow-release-date
 created_at: '2026-12-10T23:33:10+00:00'
-published_at: null
-updated_at: '2026-12-10T23:33:10+00:00'
+published_at: '2026-12-11T00:04:51+00:00'
+updated_at: '2026-12-11T00:04:51+00:00'
 content_hash: f7d2093a007f32e1
 sources:
 - name: Deadline

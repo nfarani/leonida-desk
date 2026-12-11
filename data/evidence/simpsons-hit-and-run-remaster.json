@@ -1,0 +1,262 @@
+{
+  "packet_id": "simpsons-hit-and-run-remaster",
+  "story_id": null,
+  "parent_event_id": null,
+  "story_ids": [],
+  "angle_id": "simpsons-hit-and-run-remaster",
+  "angle": "From D23 tease and cancellation fears to an Activision/Beenox remaster: timeline and what is known",
+  "editorial_bucket": "BREAKING",
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-11T13:35:17+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": null,
+      "publisher": "Game Informer",
+      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027",
+      "title": "The Simpsons: Hit & Run Remaster Arrives Summer 2027",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:35:27+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s2",
+      "story_id": null,
+      "publisher": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+      "published_at": "2026-12-11T02:32:12+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:35:28+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": null,
+      "publisher": "consequence.net",
+      "url": "https://consequence.net/2026/12/the-simpsons-hit-and-run-video-game-trailer/",
+      "title": "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster",
+      "published_at": "2026-12-11T02:37:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:35:28+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": null,
+      "publisher": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/open-world/fans-fear-for-simpsons-hit-and-run-remake-after-unannounced-game-from-veterans-behind-the-og-is-canceled-months-after-series-creator-matt-groening-teased-a-comeback/",
+      "title": "Fans fear for Simpsons Hit and Run remake after unannounced game from veterans behind the OG is canceled",
+      "published_at": "2026-11-27T12:17:50+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:35:28+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s5",
+      "story_id": null,
+      "publisher": "VGC",
+      "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+      "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T13:35:28+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "fact",
+      "claim": "Activision announced a remaster of The Simpsons: Hit & Run at The Game Awards 2026, arriving in summer 2027.",
+      "source_id": "s1",
+      "source_url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Activision confirmed a remaster of The Simpsons: Hit & Run arriving in summer 2027; trailer shown during The Game Awards.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "The remaster is developed by Beenox, a Canadian Activision studio that has worked on Spider-Man, Guitar Hero, Call of Duty, Tony Hawk's Pro Skater, Crash Bandicoot and Skylanders.",
+      "source_id": "s1",
+      "source_url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "In development by Beenox, a Canadian studio under the Activision umbrella, with that list of franchises.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "It is coming to PlayStation 5, Xbox Series X/S, Switch 2 and PC.",
+      "source_id": "s1",
+      "source_url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "arrives on PlayStation 5, Xbox Series X/S, Switch 2, and PC in summer 2027",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Activision describes it as keeping the original's open-world driving with modernized visuals, and promises more information on World Simpsons Day, April 19.",
+      "source_id": "s1",
+      "source_url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "promises all the open-world driving chaos of the original, but with modernized visuals; more information on World Simpsons Day on April 19",
+      "quote": "all the open-world driving chaos of the original, but with modernized visuals"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The Game Awards trailer featured the show's voice cast in a sketch mostly satirising the show itself, with Geoff Keighley voicing himself, followed by a short look at the remaster's visuals.",
+      "source_id": "s1",
+      "source_url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "trailer features the show's voice cast, mostly satirical toward Keighley's show, Keighley voicing himself, Lisa complaining about few awards and too many trailers; quick glimpse of the visual style through a cinematic",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Activision calls the project a remaster, not a remake.",
+      "source_id": "s2",
+      "source_url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "source_date": "2026-12-11T02:32:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "the new Hit & Run (which Activision is calling a remaster, not a remake)",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Activision released before-and-after screenshots comparing the remaster with the original.",
+      "source_id": "s2",
+      "source_url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "source_date": "2026-12-11T02:32:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "the publisher did share some before/after screenshots",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Hit & Run is Beenox's second remake project after Crash Team Racing Nitro-Fueled in 2019.",
+      "source_id": "s2",
+      "source_url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "source_date": "2026-12-11T02:32:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Hit & Run is Beenox's second remake project after 2019's Crash Team Racing Nitro-Fueled.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The original 2003 game was made by Radical Entertainment, the Canadian studio behind The Incredible Hulk: Ultimate Destruction, Scarface: The World is Yours and Prototype.",
+      "source_id": "s2",
+      "source_url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "source_date": "2026-12-11T02:32:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "original made by Radical Entertainment, a Canadian studio; also made Hulk Ultimate Destruction and Scarface; last standalone projects were the Prototype games",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Radical's founders revived the studio in 2025 as New Radical Entertainment, which fed rumours that they were making the remake.",
+      "source_id": "s2",
+      "source_url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "source_date": "2026-12-11T02:32:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Radical's founders returned in 2025 to revive the studio under New Radical Entertainment, which spurred those earlier remake rumors",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The PC version is coming via Steam.",
+      "source_id": "s2",
+      "source_url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "source_date": "2026-12-11T02:32:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The remake will come to pretty much everything, including PC via Steam, next Summer.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "In March 2026, Simpsons showrunner Matt Selman told People to never say never about a revival.",
+      "source_id": "s3",
+      "source_url": "https://consequence.net/2026/12/the-simpsons-hit-and-run-video-game-trailer/",
+      "source_date": "2026-12-11T02:37:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "rumors began in March 2026, when showrunner Matt Selman told People to never say never when it came to a revival",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "At D23 in 2026, Matt Groening said during a panel that he thought the original game was coming back in some form, before Selman cut him off.",
+      "source_id": "s3",
+      "source_url": "https://consequence.net/2026/12/the-simpsons-hit-and-run-video-game-trailer/",
+      "source_date": "2026-12-11T02:37:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "creator Matt Groening said during a panel that 'I think the original game is coming back in some form…' only to be quickly cut off by Selman",
+      "quote": "I think the original game is coming back in some form"
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "The remaster lines up with a new Simpsons film, The Simpsons vs. The Future: The Movie, due September 3, 2027.",
+      "source_id": "s3",
+      "source_url": "https://consequence.net/2026/12/the-simpsons-hit-and-run-video-game-trailer/",
+      "source_date": "2026-12-11T02:37:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "coincides with the new Simpsons movie, The Simpsons vs. The Future: The Movie, set to arrive on September 3rd, 2027",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "In late November 2026, a senior designer at New Radical Games said on LinkedIn that the studio's unannounced project had been cancelled, and fans speculated it was the Hit & Run remake; the link was never confirmed.",
+      "source_id": "s4",
+      "source_url": "https://www.gamesradar.com/games/open-world/fans-fear-for-simpsons-hit-and-run-remake-after-unannounced-game-from-veterans-behind-the-og-is-canceled-months-after-series-creator-matt-groening-teased-a-comeback/",
+      "source_date": "2026-11-27T12:17:50+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "New Radical Games has had its unannounced project canceled according to a developer (Darren Evenson on LinkedIn: 'part of a whole gaggle of cancellations'); studio speculated to have been working on a Hit & Run remake; Simpsons link still unconfirmed",
+      "quote": null
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "VGC listed the Hit & Run remaster among the show's big announcements, alongside BioShock Memento Mori, a BioShock remake and a new Witcher 4 trailer.",
+      "source_id": "s5",
+      "source_url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Big announcements included BioShock Memento Mori, a remake of the original BioShock, The Witcher 4 trailer; the long-rumoured remaster of The Simpsons: Hit & Run was also announced.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

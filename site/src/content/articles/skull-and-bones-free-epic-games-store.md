@@ -6,10 +6,9 @@ title: Skull and Bones is free on the Epic Games Store until December 17
 slug: skull-and-bones-free-epic-games-store
 description: Ubisoft's pirate game Skull and Bones Deluxe Edition is free to keep on the Epic Games Store until December 17. What is included and how the game has changed.
 hero_media:
-  src: /covers/skull-and-bones-free-epic-games-store.png
-  alt: Skull and Bones is free on the Epic Games Store until December 17
-  credit: Open World Times
-  generated: true
+  src: /images/skull-and-bones-free-epic-games-store.jpg
+  alt: A pirate ship at sea in Skull and Bones
+  credit: 'Image: Ubisoft (official Steam screenshot)'
 author: Open World Times
 editorial_bucket: BREAKING
 verification_status: CREDIBLE_RUMOUR
@@ -21,13 +20,13 @@ tags:
 - Epic Games Store
 - free games
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-560
 section: gaming
 article_id: skull-and-bones-free-epic-games-store
 created_at: '2026-12-10T23:58:02+00:00'
-published_at: null
-updated_at: '2026-12-10T23:58:02+00:00'
+published_at: '2026-12-11T00:04:51+00:00'
+updated_at: '2026-12-11T00:04:51+00:00'
 content_hash: c444ec2674b45864
 sources:
 - name: overclock3d.net

@@ -6,10 +6,9 @@ title: Save Mass Effect campaign sends billboard truck to The Game Awards
 slug: save-mass-effect-billboard-game-awards
 description: A billboard truck from the Save Mass Effect campaign is circling The Game Awards venue in Los Angeles with a message for host Geoff Keighley.
 hero_media:
-  src: /covers/save-mass-effect-billboard-game-awards.png
-  alt: Save Mass Effect campaign sends billboard truck to The Game Awards
-  credit: Open World Times
-  generated: true
+  src: /images/save-mass-effect-billboard-game-awards.jpg
+  alt: Garrus in Mass Effect Legendary Edition
+  credit: 'Image: Electronic Arts (official Steam screenshot)'
 author: Open World Times
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT
@@ -22,13 +21,13 @@ tags:
 - EA
 related_content:
 - bioware-closure-one-week-on
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-745
 section: gaming
 article_id: save-mass-effect-billboard-game-awards
 created_at: '2026-12-10T23:57:25+00:00'
-published_at: null
-updated_at: '2026-12-10T23:57:25+00:00'
+published_at: '2026-12-11T00:04:51+00:00'
+updated_at: '2026-12-11T00:04:51+00:00'
 content_hash: 71b81739e2c8f14a
 sources:
 - name: Kotaku

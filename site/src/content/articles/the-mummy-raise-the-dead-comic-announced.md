@@ -6,10 +6,9 @@ title: The Mummy gets a new comic, Raise the Dead, ahead of Book of the Dead
 slug: the-mummy-raise-the-dead-comic-announced
 description: 'Skybound, Image Comics and Universal announce The Mummy: Raise the Dead, a five-issue series set between the first two films, from March 3, 2027.'
 hero_media:
-  src: /covers/the-mummy-raise-the-dead-comic-announced.png
-  alt: The Mummy gets a new comic, Raise the Dead, ahead of Book of the Dead
-  credit: Open World Times
-  generated: true
+  src: /images/the-mummy-raise-the-dead-comic-announced.jpg
+  alt: The Revenge of the Mummy ride at Universal Studios
+  credit: 'Photo: Quxyz, CC BY 4.0, via Wikimedia Commons'
 author: Open World Times
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT
@@ -21,13 +20,13 @@ tags:
 - Universal
 - Skybound
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-629
 section: entertainment
 article_id: the-mummy-raise-the-dead-comic-announced
 created_at: '2026-12-10T23:59:01+00:00'
-published_at: null
-updated_at: '2026-12-10T23:59:01+00:00'
+published_at: '2026-12-11T00:04:51+00:00'
+updated_at: '2026-12-11T00:04:51+00:00'
 content_hash: fb9350ab5bf485a2
 sources:
 - name: Polygon

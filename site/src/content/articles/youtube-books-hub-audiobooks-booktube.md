@@ -6,10 +6,9 @@ title: YouTube launches a books hub with free audiobooks and BookTube content
 slug: youtube-books-hub-audiobooks-booktube
 description: YouTube's new youtube.com/books page gathers free audiobooks and creator book content in one place. What is in it, what it is not, and what comes next.
 hero_media:
-  src: /covers/youtube-books-hub-audiobooks-booktube.png
-  alt: YouTube launches a books hub with free audiobooks and BookTube content
-  credit: Open World Times
-  generated: true
+  src: /images/youtube-books-hub-audiobooks-booktube.jpg
+  alt: YouTube's headquarters in San Bruno, California
+  credit: 'Photo: BrokenSphere, CC BY 3.0, via Wikimedia Commons'
 author: Open World Times
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT
@@ -20,13 +19,13 @@ tags:
 - audiobooks
 - BookTube
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-577
 section: tech
 article_id: youtube-books-hub-audiobooks-booktube
 created_at: '2026-12-10T23:33:09+00:00'
-published_at: null
-updated_at: '2026-12-10T23:33:09+00:00'
+published_at: '2026-12-11T00:04:51+00:00'
+updated_at: '2026-12-11T00:04:51+00:00'
 content_hash: 78368ec11cf84b63
 sources:
 - name: The Verge (entertainment)

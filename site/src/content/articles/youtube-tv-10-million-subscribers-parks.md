@@ -6,10 +6,9 @@ title: YouTube TV passes 10 million subscribers, Parks Associates estimates, as 
 slug: youtube-tv-10-million-subscribers-parks
 description: Parks Associates estimates YouTube TV has 10.4 million US subscribers, nearly double DirecTV, even as the base price heads to $89.99 a month.
 hero_media:
-  src: /covers/youtube-tv-10-million-subscribers-parks.png
-  alt: YouTube TV passes 10 million subscribers, Parks Associates estimates, as prices climb
-  credit: Open World Times
-  generated: true
+  src: /images/youtube-tv-10-million-subscribers-parks.jpg
+  alt: YouTube's headquarters in San Bruno, California
+  credit: 'Photo: BrokenSphere, CC BY 3.0, via Wikimedia Commons'
 author: Open World Times
 editorial_bucket: BREAKING
 verification_status: CREDIBLE_RUMOUR
@@ -21,13 +20,13 @@ tags:
 - Parks Associates
 - pricing
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-525
 section: tech
 article_id: youtube-tv-10-million-subscribers-parks
 created_at: '2026-12-10T23:58:33+00:00'
-published_at: null
-updated_at: '2026-12-10T23:58:33+00:00'
+published_at: '2026-12-11T00:04:51+00:00'
+updated_at: '2026-12-11T00:04:51+00:00'
 content_hash: b6a87454db3017dd
 sources:
 - name: 9to5Google

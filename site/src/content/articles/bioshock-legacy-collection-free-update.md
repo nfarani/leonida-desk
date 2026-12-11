@@ -19,13 +19,13 @@ tags:
 - 2K
 - updates
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-654
 section: gaming
 article_id: bioshock-legacy-collection-free-update
 created_at: '2026-12-10T23:33:09+00:00'
-published_at: null
-updated_at: '2026-12-10T23:33:09+00:00'
+published_at: '2026-12-11T00:04:51+00:00'
+updated_at: '2026-12-11T00:04:51+00:00'
 content_hash: 9635ae419acddd65
 sources:
 - name: IGN

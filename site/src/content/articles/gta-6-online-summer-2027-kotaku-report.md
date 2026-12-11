@@ -6,10 +6,9 @@ title: GTA 6 Online reportedly not coming until summer 2027 or later, Kotaku say
 slug: gta-6-online-summer-2027-kotaku-report
 description: Kotaku's sources say GTA 6's online mode is unlikely before summer 2027. What was reported, how it compares with past Rockstar games, and what is unknown.
 hero_media:
-  src: /covers/gta-6-online-summer-2027-kotaku-report.png
-  alt: GTA 6 Online reportedly not coming until summer 2027 or later, Kotaku says
-  credit: Open World Times
-  generated: true
+  src: /images/gta-6-online-summer-2027-kotaku-report.jpg
+  alt: A car meet on a Vice City street in GTA VI
+  credit: 'Image: Rockstar Games (official screenshot)'
 author: Open World Times
 editorial_bucket: BREAKING
 verification_status: HIGH_CONFIDENCE_REPORT
@@ -21,13 +20,13 @@ tags:
 - Rockstar Games
 - multiplayer
 related_content: []
-status: REVIEW_REQUIRED
+status: PUBLISHED
 evidence_packet: story-342
 section: gaming
 article_id: gta-6-online-summer-2027-kotaku-report
 created_at: '2026-12-10T23:56:02+00:00'
-published_at: null
-updated_at: '2026-12-10T23:56:02+00:00'
+published_at: '2026-12-11T00:04:51+00:00'
+updated_at: '2026-12-11T00:04:51+00:00'
 content_hash: 48872657cc7a5cc3
 sources:
 - name: Push Square
