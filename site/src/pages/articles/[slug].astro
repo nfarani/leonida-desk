@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Badge from '../../components/Badge.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Comments from '../../components/Comments.astro';
-import { SITE, LABELS, DESK } from '../../config';
+import { SITE, LABELS, DESK, EDITOR } from '../../config';
 import { visibleArticles, related, fmtDate, kicker, type Article } from '../../lib/articles';
 
 export async function getStaticPaths() {
@@ -25,7 +25,8 @@ const jsonLd = published ? {
   '@type': d.editorial_bucket === 'BREAKING' ? 'NewsArticle' : 'Article',
   headline: d.title, description: d.description, mainEntityOfPage: url,
   datePublished: d.published_at?.toISOString(), dateModified: (d.updated_at ?? d.published_at)?.toISOString(),
-  author: { '@type': 'Organization', name: d.author }, publisher: { '@type': 'Organization', name: SITE.name },
+  author: { '@type': 'Organization', name: d.author },
+  editor: { '@type': 'Person', name: EDITOR.name, url: new URL(EDITOR.url, Astro.site).href }, publisher: { '@type': 'Organization', name: SITE.name },
   ...(d.hero_media ? { image: new URL(d.hero_media.src, Astro.site).href } : {}),
   citation: d.sources.map((s) => s.url),
 } : undefined;
@@ -39,7 +40,7 @@ const jsonLd = published ? {
       <div class="byline">
         {d.section === 'leonida'
           ? <span>By <strong>{DESK.reporter}</strong>, {DESK.name} <a class="fiction-note" href="/about/#leonida-desk">(a fictional reporter)</a></span>
-          : <span>By <strong>{d.author}</strong></span>}
+          : <span>By <strong>{d.author}</strong> · Edited by <a href={EDITOR.url}><strong>{EDITOR.name}</strong></a></span>}
         <time datetime={d.published_at?.toISOString()}>{published ? `Published ${fmtDate(d.published_at)}` : 'Not yet published'}</time>
         {updated && <time datetime={d.updated_at?.toISOString()}>Updated {fmtDate(d.updated_at)}</time>}
         {!published && <span class="status">{d.status.replace('_', ' ')}</span>}

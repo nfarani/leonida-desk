@@ -3,7 +3,7 @@
 
 publication:
   name: "Open World Times"        # operator decision 10 Dec 2026 (was Leonida Desk); also in site/src/config.ts
-  byline: "Open World Times"      # team byline for news. The Leonida Desk's reporter, Walt Hargrove, is a disclosed fictional character; never invent real-seeming journalists.
+  byline: "Open World Times"      # team byline for news; the site shows "Edited by M.K. Rowe" (the editor's pen name, site/src/config.ts EDITOR). The Leonida Desk's reporter, Walt Hargrove, is a disclosed fictional character; never invent real-seeming journalists.
   desk_reporter: "Walt Hargrove"  # byline of section: leonida posts (fictional, satire)
   site_url: "https://leonida-desk.farani-niccolas96.workers.dev"   # the live address; change it here when a domain is attached
 

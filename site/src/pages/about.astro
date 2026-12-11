@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITE, DESK } from '../config';
+import { SITE, DESK, EDITOR } from '../config';
 ---
 <Base title="About" description={`What ${SITE.name} is, what it covers and who makes it.`}>
   <div class="plain">
@@ -19,8 +19,9 @@ import { SITE, DESK } from '../config';
     <p><a href="/leonida-desk/">{DESK.name}</a> is our in-universe GTA VI section. It covers the state of Leonida the way a local paper covers its town: easter eggs, secrets, wildlife and strange happenings, filed by our weary local reporter, {DESK.reporter}.</p>
     <p>{DESK.reporter} is fictional, and so are the residents he quotes. The game details are real: locations, steps, what happens and what you get, drawn from guides and reports we link at the end of each story. If something is unconfirmed, the story says so. Other game worlds may get their own desks later.</p>
 
-    <h2>Who writes it</h2>
-    <p>News carries the byline "{SITE.byline}", a team byline rather than a person. A human editor decides what is covered and approves every article before it goes up; AI helps research and write. See the <a href="/ai-disclosure/">AI disclosure</a>.</p>
+    <h2 id="editor">Who makes it</h2>
+    <p>{SITE.name} is edited by <strong>{EDITOR.name}</strong>, who writes under a pen name. {EDITOR.name} decides what we cover, brings in the finds behind The Leonida Desk, and reads and approves every article before it goes up. Nothing on this site publishes itself.</p>
+    <p>News carries the byline "{SITE.byline}" because it is a team effort between the editor and AI tools: AI helps research and draft, and every claim is checked against the sources listed on the page. See the <a href="/ai-disclosure/">AI disclosure</a>.</p>
 
     <h2>Independence</h2>
     <p>{SITE.name} is not affiliated with, endorsed by or sponsored by Rockstar Games, Take-Two Interactive or any other company we write about. Game names, official screenshots and related marks belong to their owners.</p>

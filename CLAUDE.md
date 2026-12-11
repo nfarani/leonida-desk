@@ -411,7 +411,10 @@ separate, manual step.
 
 ### Authorship
 Articles carry the publication byline from `config/publishing.yaml`. Never invent a journalist, a
-credential or a biography. The site's AI and automation disclosure must stay accurate: update it when
+credential or a biography. **Editor (operator decision, 11 Dec 2026):** news pages show "Edited by
+M.K. Rowe", the operator's pen name (`site/src/config.ts → EDITOR`), with a short bio on the About page.
+Everything said about M.K. Rowe must be true of the operator; never add credentials or experience they
+have not stated. The site's AI and automation disclosure must stay accurate: update it when
 the way automation is used changes.
 
 ### Images

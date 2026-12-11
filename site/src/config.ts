@@ -18,6 +18,10 @@ export const SECTIONS = {
 } as const;
 export type Section = keyof typeof SECTIONS;
 
+/** The editor (operator decision, 11 Dec 2026). A pen name for the real human editor, who chooses and
+ *  approves every article. Say only things about the editor that are true; never invent credentials. */
+export const EDITOR = { name: 'M.K. Rowe', url: '/about/#editor' };
+
 /** The Leonida Desk's reporter. Fictional, and always presented as such. */
 export const DESK = { name: 'The Leonida Desk', reporter: 'Walt Hargrove' };
 
