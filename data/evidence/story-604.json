@@ -1,0 +1,194 @@
+{
+  "packet_id": "story-604",
+  "story_id": 604,
+  "parent_event_id": null,
+  "story_ids": [
+    604
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-11T07:05:06+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 604,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411",
+      "title": "Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
+      "published_at": "2026-12-11T03:51:46+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:07:08+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 604,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+      "title": "Secret Level Season 2 Trailer Reveals Episodes Based on Halo, Warcraft, Slay the Spire, and Many More",
+      "published_at": "2026-12-11T03:58:14+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:07:08+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 604,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo",
+      "title": "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
+      "published_at": "2026-12-11T04:07:42+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:07:08+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411",
+      "source_date": "2026-12-11T03:51:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Amazon has unveiled the first details about the second season of its adult animated video game anthology series, “Secret Level,” including a planned Summer 2027 release window. Per the official description for “Secret Level” Season 2, “Original, mind-bending stories set in the worlds of the most beloved and popular games of all time, the groundbreaking […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Secret Level Season 2 Trailer Reveals Episodes Based on Halo, Warcraft, Slay the Spire, and Many More",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+      "source_date": "2026-12-11T03:58:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The first trailer for Secret Level Season 2 is here and has revealed it will feature episodes based on Halo, Warcraft, Slay the Spire, and more.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
+      "source_id": "s3",
+      "source_url": "https://pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo",
+      "source_date": "2026-12-11T04:07:42+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "They bagged Warcraft and Pong too.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Amazon's adult animated anthology Secret Level has a Season 2 planned for Summer 2027, with 10 episodes.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411",
+      "source_date": "2026-12-11T03:51:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: planned Summer 2027 release window; the season will consist of 10 episodes.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Season 2 episodes are based on Brawl Stars, Centipede, Halo, Little Nightmares, Metal Slug, Pong, Replaced, Slay the Spire, Warcraft and Warhammer Age of Sigmar.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411",
+      "source_date": "2026-12-11T03:51:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety lists ten games.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The show is created by Tim Miller, produced by Blur Studio for Amazon MGM Studios; Season 1 debuted December 2024 and set a record as Prime Video's most-watched animated series premiere.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411",
+      "source_date": "2026-12-11T03:51:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety states this.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Season 1 received a Primetime Emmy nomination for Outstanding Sound Editing for an Animated Program.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411",
+      "source_date": "2026-12-11T03:51:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety states this.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The first Season 2 trailer appeared at The Game Awards 2026; the show was confirmed for a second season in 2024.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+      "source_date": "2026-12-11T03:58:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN states this.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Microsoft told Blur 'no' when it pitched a Halo episode for Season 1; IGN says it is unclear what changed its mind.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+      "source_date": "2026-12-11T03:58:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: 'Microsoft famously told Blur no when it pitched a Halo episode... It's unclear what changed its mind for Season 2'.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "IGN gave the first batch of Season 1 episodes 5/10.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+      "source_date": "2026-12-11T03:58:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN states this.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Season 1 featured episodes based on Armored Core, Concord, Dungeons & Dragons, Mega Man and Sifu among others.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+      "source_date": "2026-12-11T03:58:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN lists these.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "PC Gamer calls Season 1 hit-and-miss, praising the Warhammer 40K episode starring Titus from Space Marine and saying a few felt like extended ads for games.",
+      "source_id": "s3",
+      "source_url": "https://pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo",
+      "source_date": "2026-12-11T04:07:42+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer opinion.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

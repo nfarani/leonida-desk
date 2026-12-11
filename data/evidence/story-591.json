@@ -1,0 +1,312 @@
+{
+  "packet_id": "story-591",
+  "story_id": 591,
+  "parent_event_id": null,
+  "story_ids": [
+    591
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "THEORY",
+  "built_at": "2026-12-11T07:05:06+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 591,
+      "publisher": "VGC",
+      "url": "https://videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer",
+      "title": "Judas, the next game from BioShock creator Ken Levine, has returned with a trailer",
+      "published_at": "2026-12-11T03:29:42+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:06:42+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 591,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/four-years-after-it-was-announced-ken-levines-judas-finally-has-a-release-date-2001007371",
+      "title": "Four Years After It Was Announced, Ken Levine’s Judas Finally Has A Release Date",
+      "published_at": "2026-12-11T03:33:31+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:06:42+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 591,
+      "publisher": "GameSpot",
+      "url": "https://gamespot.com/articles/ken-levines-bioshock-follow-up-judas-revealed-with-a-trailer",
+      "title": "Ken Levine’s BioShock Follow-Up, Judas, Revealed With A Trailer",
+      "published_at": "2026-12-11T03:41:58+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 591,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/ken-levines-judas-gets-brand-new-gameplay-trailer-releasing-in-2027",
+      "title": "Ken Levine's Judas Gets Brand New Gameplay Trailer, Releasing in 2027",
+      "published_at": "2026-12-11T03:42:42+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:06:42+00:00",
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 591,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years",
+      "title": "Judas, the next game from BioShock mastermind Ken Levine, is coming in 2027",
+      "published_at": "2026-12-11T04:43:18+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 591,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-finally-releases-in-2027-on-ps5",
+      "title": "Ken Levine's Long-Awaited Judas Finally Releases in 2027 on PS5",
+      "published_at": "2026-12-11T03:25:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:06:42+00:00",
+      "note": ""
+    },
+    {
+      "id": "s7",
+      "story_id": 591,
+      "publisher": "Push Square",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUR0WFBwekNRdWlRM0h3TEpKWU11V0o5WXR1cHdleGpUazlEdHBVN2JVNGlseXV6clI3R3F5UktxenB5VGkyYTl2OU9BdU4zVEJLeGlvV0pmdXkwY3VzZXFyX3RWRW9yV1VXUHNEa282U1FoR3ZwTUdZOG9qUWxfb0cyNGRfdl9DcW9JQ1lrOTV4SDJLNkVYQ2tYd0w5WEdnT0pSMg?oc=5",
+      "title": "Ken Levine's Long-Awaited Judas Finally Releases in 2027 on PS5",
+      "published_at": "2026-12-11T03:25:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "VGC published a piece headlined: Judas, the next game from BioShock creator Ken Levine, has returned with a trailer",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer",
+      "source_date": "2026-12-11T03:29:42+00:00",
+      "verification": "THEORY",
+      "evidence": "The story-driven FPS is described by Levine as \"narrative Lego\" and is coming in 2027",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Four Years After It Was Announced, Ken Levine’s Judas Finally Has A Release Date",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/four-years-after-it-was-announced-ken-levines-judas-finally-has-a-release-date-2001007371",
+      "source_date": "2026-12-11T03:33:31+00:00",
+      "verification": "THEORY",
+      "evidence": "The BioShock -like sci-fi shooter arrives in 2027",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "GameSpot published a piece headlined: Ken Levine’s BioShock Follow-Up, Judas, Revealed With A Trailer",
+      "source_id": "s3",
+      "source_url": "https://gamespot.com/articles/ken-levines-bioshock-follow-up-judas-revealed-with-a-trailer",
+      "source_date": "2026-12-11T03:41:58+00:00",
+      "verification": "THEORY",
+      "evidence": "We finally have a look at Ken Levine's next game, Judas , with some BioShock-looking gameplay filling out its reveal trailer. After teasing whatever \"Soul\" was on social media, host Geoff Keighley finally showed us what this revolutionary technology is at The Game Awards , and it'll predict \"every heartbeat\" and \"every breath.\" Yikes. The technology is called a Secure Optical Uploader, a nanostruc",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Ken Levine's Judas Gets Brand New Gameplay Trailer, Releasing in 2027",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/ken-levines-judas-gets-brand-new-gameplay-trailer-releasing-in-2027",
+      "source_date": "2026-12-11T03:42:42+00:00",
+      "verification": "THEORY",
+      "evidence": "Ken Levine's next game, Judas, has finally committed to a 2027 release window following a new gameplay trailer.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Judas, the next game from BioShock mastermind Ken Levine, is coming in 2027",
+      "source_id": "s5",
+      "source_url": "https://gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years",
+      "source_date": "2026-12-11T04:43:18+00:00",
+      "verification": "THEORY",
+      "evidence": "Judas is, by some miracle, almost here",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Ken Levine's Long-Awaited Judas Finally Releases in 2027 on PS5",
+      "source_id": "s6",
+      "source_url": "https://pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-finally-releases-in-2027-on-ps5",
+      "source_date": "2026-12-11T03:25:00+00:00",
+      "verification": "THEORY",
+      "evidence": "Taking sides. BioShock creator Ken Levine’s Judas will finally release in 2027. The highly anticipated game – which is available to wishlist now – debuted a new trailer focusing on the game’s oddball comic book style and combat. Read the full article on pushsquare.com",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Ken Levine's Long-Awaited Judas Finally Releases in 2027 on PS5",
+      "source_id": "s7",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUR0WFBwekNRdWlRM0h3TEpKWU11V0o5WXR1cHdleGpUazlEdHBVN2JVNGlseXV6clI3R3F5UktxenB5VGkyYTl2OU9BdU4zVEJLeGlvV0pmdXkwY3VzZXFyX3RWRW9yV1VXUHNEa282U1FoR3ZwTUdZOG9qUWxfb0cyNGRfdl9DcW9JQ1lrOTV4SDJLNkVYQ2tYd0w5WEdnT0pSMg?oc=5",
+      "source_date": "2026-12-11T03:25:00+00:00",
+      "verification": "THEORY",
+      "evidence": "Ken Levine's Long-Awaited Judas Finally Releases in 2027 on PS5 Push Square",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Judas, Ken Levine's single-player narrative first-person shooter, returned with a new trailer at The Game Awards; it was first announced at the show in 2022 and updates have been sporadic since.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer",
+      "source_date": "2026-12-11T03:29:42+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC states this.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The trailer shows gameplay, including how players collect pieces for the Soul implant, and decisions that change the course of the game.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer",
+      "source_date": "2026-12-11T03:29:42+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC describes the trailer.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "In March 2024 a limited number of publications played the game for 5-6 hours; Geoff Keighley said it was 'not done by any means'.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer",
+      "source_date": "2026-12-11T03:29:42+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC reports this.",
+      "quote": "not done by any means"
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Kotaku reports a 2027 release window for Judas, shown in a new gameplay trailer at the Game Awards.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/four-years-after-it-was-announced-ken-levines-judas-finally-has-a-release-date-2001007371",
+      "source_date": "2026-12-11T03:33:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: 'Judas is supposedly coming out in 2027, as revealed in a new gameplay trailer presented at tonight's Game Awards'.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The official description says players must make or break alliances with former enemies; the three leaders of the Mayflower drive the experience, and the player's choice of who to help determines who saves or sabotages them.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/four-years-after-it-was-announced-ken-levines-judas-finally-has-a-release-date-2001007371",
+      "source_date": "2026-12-11T03:33:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes the official description.",
+      "quote": "Your only hope for survival is to make or break alliances with your former enemies."
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "In the trailer, a character you cross may reveal your position to enemies as revenge.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/four-years-after-it-was-announced-ken-levines-judas-finally-has-a-release-date-2001007371",
+      "source_date": "2026-12-11T03:33:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: 'if you screw over one character, they might reveal your position to enemies as revenge'.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "IGN says development began around 2014 after Levine shipped BioShock Infinite, and that he closed Irrational Games for a smaller team backed by Take-Two Interactive.",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/ken-levines-judas-gets-brand-new-gameplay-trailer-releasing-in-2027",
+      "source_date": "2026-12-11T03:42:42+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN states this.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "IGN notes a new BioShock and a remake of the original are in the works from a new team; the remake is slated for early 2028 and the new game has no window.",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/ken-levines-judas-gets-brand-new-gameplay-trailer-releasing-in-2027",
+      "source_date": "2026-12-11T03:42:42+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN states this.",
+      "quote": null
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Push Square says Judas is available to wishlist now.",
+      "source_id": "s6",
+      "source_url": "https://pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-finally-releases-in-2027-on-ps5",
+      "source_date": "2026-12-11T03:25:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square: 'available to wishlist now'.",
+      "quote": null
+    },
+    {
+      "id": "c17",
+      "kind": "fact",
+      "claim": "Push Square says the new trailer focuses on the game's comic book style and combat, and notes BioShock is getting a full remake in 2028, followed by a new game, Memento Mori.",
+      "source_id": "s6",
+      "source_url": "https://pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-finally-releases-in-2027-on-ps5",
+      "source_date": "2026-12-11T03:25:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square states this.",
+      "quote": null
+    },
+    {
+      "id": "c18",
+      "kind": "fact",
+      "claim": "IGN speculates that the lack of a window narrower than 2027 may suggest a release in the latter half of the year.",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/ken-levines-judas-gets-brand-new-gameplay-trailer-releasing-in-2027",
+      "source_date": "2026-12-11T03:42:42+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: 'may suggest it won't release until the latter half of next year'.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

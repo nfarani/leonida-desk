@@ -1,0 +1,234 @@
+{
+  "packet_id": "story-446",
+  "story_id": 446,
+  "parent_event_id": null,
+  "story_ids": [
+    446
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-11T07:07:52+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 446,
+      "publisher": "The Verge (tech)",
+      "url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "published_at": "2026-12-10T19:29:32+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:08:05+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 446,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377",
+      "title": "Google’s new and improved transcription models are rolling out to YouTube, Chrome, and Gemini",
+      "published_at": "2026-12-10T21:16:46+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 446,
+      "publisher": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": "Accurate, robust transcription for real-world audio",
+      "published_at": "2026-12-10",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:08:05+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 446,
+      "publisher": "digitaltrends.com",
+      "url": "https://www.digitaltrends.com/home-theater/gooogles-new-transcription-ai-models-will-make-sure-gemini-hears-you-right-and-youtubes-captions-arent-a-mess/",
+      "title": "Google's new transcription AI models will make sure Gemini hears you right, and YouTube's captions aren't a mess",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:08:05+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Verge (tech) published a piece headlined: Google’s new Gemini transcription models are built right into the app",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source_date": "2026-12-10T19:29:32+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Google’s new and improved transcription models are rolling out to YouTube, Chrome, and Gemini",
+      "source_id": "s2",
+      "source_url": "https://androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377",
+      "source_date": "2026-12-10T21:16:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The new models come with better accent recognition and support for nearly 100 languages.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Google launched two audio transcription models, Gemini Transcribe Live 1 and Gemini Transcribe 1, available in the Gemini app.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source_date": "2026-12-10T19:29:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: two new AI models for audio transcription available inside the Gemini app.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Gemini Transcribe 1 is built for batch transcription of audio up to 8 hours long, with word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source_date": "2026-12-10T19:29:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge quotes Google's description.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Gemini Transcribe Live 1 is built for real-time streaming voice agents and live phone calls (8kHz telephony).",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source_date": "2026-12-10T19:29:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge quotes Google's description.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Google claims Gemini Transcribe 1 processes pre-recorded audio around 30 percent faster than Gemini 3.5 Transcribe, released in August.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source_date": "2026-12-10T19:29:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge states this as Google's claim.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The Verge says the models will also be available on YouTube for automatic captions on all videos, and in Chrome and Google Antigravity.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source_date": "2026-12-10T19:29:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge states this.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Google says Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages, and both let users add up to 1,000 custom terms.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_date": "2026-12-10",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google's blog states this.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Developers and businesses can use both models through Google AI Studio and the Gemini API; Google says updates are rolling out in the Gemini app and on YouTube.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_date": "2026-12-10",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google's blog states this.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "On Artificial Analysis, Google says Gemini Transcribe 1 reaches 2.2% non-streaming word error rate, down from 2.6%, and Transcribe Live 1 reaches 2.6% streaming WER (#3 overall).",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_date": "2026-12-10",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google's blog gives these figures; they are Google's own reporting of third-party benchmarks.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Google says Gemini Transcribe Live 1 ranks #1 for streaming on Voice Arena for both word error rate and entity accuracy, and #3 for pre-recorded audio.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_date": "2026-12-10",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google's blog states this.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "These are Google's first Gemini Audio models to use a new naming system.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_date": "2026-12-10",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google's blog states this.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Digital Trends reports Google has yet to start the rollout for Chrome and Antigravity, and has made no comment on bringing the models on-device to Pixel Recorder.",
+      "source_id": "s4",
+      "source_url": "https://www.digitaltrends.com/home-theater/gooogles-new-transcription-ai-models-will-make-sure-gemini-hears-you-right-and-youtubes-captions-arent-a-mess/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Digital Trends states this.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Digital Trends says the models are already available in the Gemini assistant and YouTube apps.",
+      "source_id": "s4",
+      "source_url": "https://www.digitaltrends.com/home-theater/gooogles-new-transcription-ai-models-will-make-sure-gemini-hears-you-right-and-youtubes-captions-arent-a-mess/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Digital Trends states this.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "The Verge says the models will be available in Chrome and Google Antigravity; Digital Trends says the Chrome and Antigravity rollout has not started yet.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

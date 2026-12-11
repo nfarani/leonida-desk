@@ -1,0 +1,243 @@
+{
+  "packet_id": "story-621",
+  "story_id": 621,
+  "parent_event_id": null,
+  "story_ids": [
+    621
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-11T07:05:06+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 621,
+      "publisher": "Wired",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0NVBhMFdiR0h0ZGdaNjlLem1fT3JmM1piS1NzNVc4VkcycnV6U1lWRDNnS0lmS2pOM0tya0FzRVlSTHFsYnlwbWUzYjJsZVgwd0hvcWM3WVl1QUVsWTBrdVBJa1Z3aDA1WFRoRjVpdW5kNTA?oc=5",
+      "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+      "published_at": "2026-12-11T04:42:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 621,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "title": "The Game Awards 2026 Winners: GTA 6 Dominates With 10 Wins (Full List)",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:05:13+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 621,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+      "title": "GTA VI Wins Game of the Year: 2026 Game Awards Winners",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-11T07:05:14+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Wired published a piece headlined: ‘GTA VI’ Wins Game of the Year Because of Course It Does",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0NVBhMFdiR0h0ZGdaNjlLem1fT3JmM1piS1NzNVc4VkcycnV6U1lWRDNnS0lmS2pOM0tya0FzRVlSTHFsYnlwbWUzYjJsZVgwd0hvcWM3WVl1QUVsWTBrdVBJa1Z3aDA1WFRoRjVpdW5kNTA?oc=5",
+      "source_date": "2026-12-11T04:42:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "‘GTA VI’ Wins Game of the Year Because of Course It Does WIRED",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026, held Thursday 10 December at the Peacock Theater in Los Angeles.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety reports Rockstar's game won game of the year at the 2026 Game Awards on Thursday night in Los Angeles.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Variety reports GTA VI won eight of its nine nominations: game of the year, game direction, narrative, score and music, audio design, performance, action/adventure game and the fan-voted players' voice.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety lists the eight wins and says it won eight of nine nominations.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Its one loss was Best Art Direction, which went to Nintendo's The Legend of Zelda: Ocarina of Time.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: lone loss of the night came in art direction, which went to Ocarina of Time; the winners list marks Ocarina as winner.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "With two earlier most-anticipated-game wins (2024 and 2025), GTA VI has 10 career Game Awards, ahead of the nine Clair Obscur: Expedition 33 collected last year.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: back-to-back most anticipated game wins in 2024 and 2025 combined for 10 career awards, surpassing nine collected by Clair Obscur: Expedition 33.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "It is Rockstar's first Game of the Year win at the show; Red Dead Redemption 2 lost the top prize to God of War in 2018.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: first GOTY win for Rockstar, which came up short in 2018 when RDR2 lost to God of War.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Manni L. Perez won Best Performance for playing Lucia.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: Manni L. Perez won best performance for her work as Lucia.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "GTA VI is the second title to win both Game of the Year and Players' Voice, after Baldur's Gate 3 in 2023.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety states this directly.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Variety puts GTA VI's reported sales at $3.79 billion and calls it the biggest entertainment launch of all time.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: 'has generated a reported $3.79 billion in sales and become the biggest entertainment launch of all time.'",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Resident Evil Requiem went 0 for 7 at the ceremony.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: Resident Evil Requiem went 0 for 7, one short of the shutout record set by Marvel's Spider-Man 2 (0 for 8 in 2023).",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Other winners included The Witcher 3 (best ongoing game), The Witcher IV (most anticipated), and the Resident Evil film (best adaptation).",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety lists these wins.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Deadline says the ceremony opened with a duo performance by Michael McDonald and The Weeknd, a mashup of GTA VI songs 'Starting From Zero' and 'My Only Vice'.",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline describes the opening performance.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Deadline says the Grand Theft Auto franchise had never been nominated for an award at the show before, because GTA V came out in 2013, before the Game Awards existed.",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: the franchise has never been nominated before as GTA V was released in 2013, a year before the Game Awards existed.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "In her Best Performance speech Manni L. Perez thanked Rockstar's workforce, saying the studio has more than 5,000 employees and the game was made in eight years.",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline quotes Perez crediting Rockstar's 5,000+ employees and the eight-year effort.",
+      "quote": "Rockstar has 5,000+ employees"
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "Rockstar North's head of development Rob Nelson, accepting Best Direction, thanked the team for persevering through difficult challenges.",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline quotes Nelson.",
+      "quote": "persevering through difficult challenges"
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Deadline writes that GTA VI came into the ceremony with nine total nominations and left with all of them.",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: 'GTA VI came into the ceremony with nine total nominations and left with all of them.'",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Deadline says GTA VI left the ceremony with all nine of its nominations; Variety says it won eight of nine, losing Best Art Direction to Ocarina of Time.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
