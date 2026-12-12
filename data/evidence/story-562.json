@@ -1,0 +1,183 @@
+{
+  "packet_id": "story-562",
+  "story_id": 562,
+  "parent_event_id": null,
+  "story_ids": [
+    562
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-12T07:01:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 562,
+      "publisher": "Polygon",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TYnBwcjlSOFZ1NlIwaHdKUHJaV0lIak1LX1F3TUsyZ2VNMWZJcDhzeW9HQXpKSVVwdTcycklFM0tYWWFNdmhrM2w3RUxEODlJeWN4SURWMURYTVFUVlZNSEl5OV9MNE5KdmFyMDhFMlpQZWxlVnRCaXJB?oc=5",
+      "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
+      "published_at": "2026-12-11T20:00:18+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 562,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto",
+      "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
+      "published_at": "2026-12-11T20:00:18+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:03:30+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 562,
+      "publisher": "giga.de",
+      "url": "https://www.giga.de/games/dieses-geheime-gadget-in-gta-6-habt-ihr-bestimmt-noch-nicht-im-inventar--01M90TZB17N5ZJ25NVR9J0PSVT",
+      "title": "Dieses geheime Gadget in GTA 6 habt ihr bestimmt noch nicht im Inventar",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:03:31+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TYnBwcjlSOFZ1NlIwaHdKUHJaV0lIak1LX1F3TUsyZ2VNMWZJcDhzeW9HQXpKSVVwdTcycklFM0tYWWFNdmhrM2w3RUxEODlJeWN4SURWMURYTVFUVlZNSEl5OV9MNE5KdmFyMDhFMlpQZWxlVnRCaXJB?oc=5",
+      "source_date": "2026-12-11T20:00:18+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How Polygon.com",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto",
+      "source_date": "2026-12-11T20:00:18+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "GTA 6 players start with a camera on their phone: it takes photos, offers filters and selfies, and zooms up to five times.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto",
+      "source_date": "2026-12-11T20:00:18+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: you start the game with a camera on your phone; take photos, filters, selfies, zoom up to five times.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Polygon says a separate DSLR camera can be obtained by knocking a photo-taking tourist into the water; punching them is not enough, and tourists are common at the Grassrivers Visitor Center waterside and the docks in southwest Ocean Beach.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto",
+      "source_date": "2026-12-11T20:00:18+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon describes the method and the locations.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Polygon needed to shove five tourists into the water before one dropped a camera; once picked up it sits in the weapon wheel in the same slot as the fishing rod, binoculars and flashlight.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto",
+      "source_date": "2026-12-11T20:00:18+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon's reporter: recklessly shoved a fifth tourist into the water; lives permanently in weapon wheel in same slot as fishing rod, binoculars, flashlight.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The DSLR cannot take photos; it can zoom (less than the binoculars) and can be used to WAiNK-scan vehicles and landmarks, so Polygon calls it somewhat redundant next to the phone camera and binoculars.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto",
+      "source_date": "2026-12-11T20:00:18+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: you cannot actually take photos with it; WAiNK scans work; not as much zoom as binoculars; somewhat redundant.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The phone camera stores only 32 photos, which Polygon says is a measly number.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto",
+      "source_date": "2026-12-11T20:00:18+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: 'the measly 32 spots on your phone'.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "GIGA reports the camera cannot simply be bought; it has to be taken from an NPC, and its reporters got one by shooting it out of a photographer's hands on a lookout platform in Grass River.",
+      "source_id": "s3",
+      "source_url": "https://www.giga.de/games/dieses-geheime-gadget-in-gta-6-habt-ihr-bestimmt-noch-nicht-im-inventar--01M90TZB17N5ZJ25NVR9J0PSVT",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GIGA (German): camera only obtainable by taking it from an NPC; they shot it from a photographer on a viewing platform in Grass River.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "GIGA says the camera survived being shot, can be picked up from the ground, stays in the inventory through sleeping, RydeMe fast travel and saving and quitting, and is selected from the gadget slot of the weapon wheel.",
+      "source_id": "s3",
+      "source_url": "https://www.giga.de/games/dieses-geheime-gadget-in-gta-6-habt-ihr-bestimmt-noch-nicht-im-inventar--01M90TZB17N5ZJ25NVR9J0PSVT",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GIGA: camera remains in inventory after sleep, fast travel, save and quit; found in gadget slot with flashlight, fishing rod, binoculars.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "According to GIGA, it has a special viewfinder, zooms like the binoculars with a less restricted field of view, cannot take photos and can trigger WAINK scans; GIGA speculates it looks not fully implemented and that Rockstar may patch it.",
+      "source_id": "s3",
+      "source_url": "https://www.giga.de/games/dieses-geheime-gadget-in-gta-6-habt-ihr-bestimmt-noch-nicht-im-inventar--01M90TZB17N5ZJ25NVR9J0PSVT",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GIGA: besondere Sucher-Optik, zoom wie Fernglas, weniger eingeschränktes Sichtfeld, keine Fotos, WAINK-Scans; looks not fully implemented; maybe a patch.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "GIGA says NPCs with cameras can be found at various other sights, and some Reddit users report getting a camera while walking through a zoo-like animal park with Jason and Lucia.",
+      "source_id": "s3",
+      "source_url": "https://www.giga.de/games/dieses-geheime-gadget-in-gta-6-habt-ihr-bestimmt-noch-nicht-im-inventar--01M90TZB17N5ZJ25NVR9J0PSVT",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GIGA: NPCs with cameras at several landmarks; some Reddit users say they suddenly had cameras after strolling through an animal park.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

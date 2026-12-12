@@ -1,0 +1,273 @@
+{
+  "packet_id": "story-392",
+  "story_id": 392,
+  "parent_event_id": null,
+  "story_ids": [
+    392
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-12T07:02:08+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 392,
+      "publisher": "Polygon",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CV0psTWM5OGxXUllyaGFfQURSbUhIYVVKcGpqUzZzUVdPWFk5aXlpSHB5T2k0amVDellLZ1p4NHZGcU5JZTlfdVNMaHlWS0tVODM4YldIYnhqMnZ3ZGFFMWR5THlrYUhzUzZiUDZET2g0UXB3VXdhUQ?oc=5",
+      "title": "Nintendo reveals surprising new Switch 2 hardware that's for the goths",
+      "published_at": "2026-12-11T15:58:15+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 392,
+      "publisher": "Screen Rant",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wSkNNMEdGVFpER1B6NHBmM1FSMWdWUVlTVlZyUFFEa2djYkp4WUlIYU1QN3lwSkNaanIwblRCQ3ZxNUlaOVFkU0lEdkdrYVMydk1hdlE1RVJkNmdkRGJmUGZaZXZxQ09RNHBUMV9jMlo1Tk5xR0haWDhR?oc=5",
+      "title": "Nintendo Officially Unveils New Switch 2 Hardware Releasing In 2027",
+      "published_at": "2026-12-11T11:49:20+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 392,
+      "publisher": "ComicBook.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN19sVFNXcnZRTUxNNl9Nay1TTUhLQ0NtX0NxbG9ZbFVwWnNkbXRSM0Y5OWZkZWwyTno1VURoQzluaWFKQWJIbmhjWGtGQjBSTEV6R2xXMUdGa0V6amNvTE43UUdhN1hCTEY0dVRvT2JMbjhvWHdsemhPNEZHQzdOM3d3?oc=5",
+      "title": "Nintendo Reveals New Special Edition Switch 2 Console Releasing in Early 2027",
+      "published_at": "2026-12-11T19:12:27+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 392,
+      "publisher": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
+      "title": "The Duskbloods And 'Limited Edition' Switch 2 Console Launch March 2027",
+      "published_at": null,
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:02:49+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s5",
+      "story_id": 392,
+      "publisher": "comicbook.com",
+      "url": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
+      "title": "Nintendo Reveals New Special Edition Switch 2 Console Releasing in Early 2027",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:02:49+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s6",
+      "story_id": 392,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493",
+      "title": "The Duskbloods Will Be A Game Key Card, But At Least The Special Edition Switch 2 Looks Cool",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:02:49+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s7",
+      "story_id": 392,
+      "publisher": "Game Rant",
+      "url": "https://gamerant.com/duskbloods-switch-2-console-limited-edition/",
+      "title": "New $520 Switch 2 Limited-Edition Console Officially Revealed",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:02:50+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: Nintendo reveals surprising new Switch 2 hardware that's for the goths",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CV0psTWM5OGxXUllyaGFfQURSbUhIYVVKcGpqUzZzUVdPWFk5aXlpSHB5T2k0amVDellLZ1p4NHZGcU5JZTlfdVNMaHlWS0tVODM4YldIYnhqMnZ3ZGFFMWR5THlrYUhzUzZiUDZET2g0UXB3VXdhUQ?oc=5",
+      "source_date": "2026-12-11T15:58:15+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Nintendo reveals surprising new Switch 2 hardware that's for the goths Polygon.com",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Screen Rant published a piece headlined: Nintendo Officially Unveils New Switch 2 Hardware Releasing In 2027",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wSkNNMEdGVFpER1B6NHBmM1FSMWdWUVlTVlZyUFFEa2djYkp4WUlIYU1QN3lwSkNaanIwblRCQ3ZxNUlaOVFkU0lEdkdrYVMydk1hdlE1RVJkNmdkRGJmUGZaZXZxQ09RNHBUMV9jMlo1Tk5xR0haWDhR?oc=5",
+      "source_date": "2026-12-11T11:49:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Officially Unveils New Switch 2 Hardware Releasing In 2027 ScreenRant",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "ComicBook.com published a piece headlined: Nintendo Reveals New Special Edition Switch 2 Console Releasing in Early 2027",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN19sVFNXcnZRTUxNNl9Nay1TTUhLQ0NtX0NxbG9ZbFVwWnNkbXRSM0Y5OWZkZWwyTno1VURoQzluaWFKQWJIbmhjWGtGQjBSTEV6R2xXMUdGa0V6amNvTE43UUdhN1hCTEY0dVRvT2JMbjhvWHdsemhPNEZHQzdOM3d3?oc=5",
+      "source_date": "2026-12-11T19:12:27+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Reveals New Special Edition Switch 2 Console Releasing in Early 2027 ComicBook.com",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Nintendo and FromSoftware announced a limited-edition Duskbloods Switch 2 that launches on 18 March 2027, alongside the game.",
+      "source_id": "s4",
+      "source_url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life quotes Nintendo: 'Nintendo Switch 2 The Duskbloods Limited Edition featuring special design releases on March 18, 2027 (Thu).'",
+      "quote": "Nintendo Switch 2 The Duskbloods Limited Edition featuring special design releases on March 18, 2027 (Thu)."
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The Duskbloods itself arrives exclusively on Switch 2 on 18 March 2027, as confirmed during The Game Awards.",
+      "source_id": "s4",
+      "source_url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life update says it was confirmed during The Game Awards that The Duskbloods will arrive exclusively for Switch 2 on 18th March 2027.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "An amiibo of Pteromus, Keeper of the House of Night, is due in 2027, and a Collector's Edition of the game will be sold; the Collector's Edition and standard physical version both use a Game-Key Card.",
+      "source_id": "s4",
+      "source_url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: amiibo releases in 2027; Collector's Edition exists; both it and standard physical version distributed as Game-Key Card.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The console design carries the Duskbloods sigil on the dock and a pair of wine-red Joy-Con 2.",
+      "source_id": "s6",
+      "source_url": "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku describes the all-new console design: sigil on the dock, wine-red Joy-Con 2.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Joy-Con are mainly red with black accents on the buttons and thumbsticks, and the back of the console and the dock carry Duskbloods artwork.",
+      "source_id": "s5",
+      "source_url": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ComicBook.com describes Joy-Con primarily red accented by black on buttons and thumbsticks; backside and dock feature artwork tied to the game.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The limited-edition console costs $519.99 and does not come bundled with the game.",
+      "source_id": "s5",
+      "source_url": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ComicBook.com: retail $519.99; won't be bundled with the game; players must buy it separately.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Game Rant lists $69.99 digital and $69.99 Game-Key Card physical editions, a $79.99 Digital Deluxe Edition with art book and music, and a $189.99 Collector's Edition with a 12-inch vinyl record, tarot cards, a pin set, the game, a hardcover art book, a steelbook case and a figurine.",
+      "source_id": "s7",
+      "source_url": "https://gamerant.com/duskbloods-switch-2-console-limited-edition/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Game Rant lists those editions and prices.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The Duskbloods amiibo costs $24.99 and only has a vague 2027 release window; Game Rant says it has sold out.",
+      "source_id": "s7",
+      "source_url": "https://gamerant.com/duskbloods-switch-2-console-limited-edition/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Game Rant: amiibo costs $24.99, sold out, vague 2027 release window.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Kotaku reports the cost to produce Switch 2 games on cartridges has increased by as much as 700 percent, which it ties to rising memory costs, and notes The Duskbloods joins Kirby and Pokemon Pokopia as first-party Game-Key Card releases.",
+      "source_id": "s6",
+      "source_url": "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: reporting has suggested cartridge costs up as much as 700 percent due to the AI-fueled RAMageddon; Kirby and Pokémon Pokopia the only first-party games to use it so far.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "The Duskbloods is an online PvPvE multiplayer game, and Kotaku says that makes the Game-Key Card arguably less egregious than for a single-player game.",
+      "source_id": "s6",
+      "source_url": "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: The Duskbloods is an online affair built around PvPvE multiplayer.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "The Zelda limited-edition Switch 2 also cost $520 and sold out fast, according to Game Rant, which says the console was still in stock at time of writing.",
+      "source_id": "s7",
+      "source_url": "https://gamerant.com/duskbloods-switch-2-console-limited-edition/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Game Rant: Zelda console sold out fast; Duskbloods console still in stock at time of writing and available for pre-order.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "ComicBook.com says the Zelda special edition accompanied 'the release of The Legend of Zelda: Ocarina of Time this past month'; not used. Colour: Nintendo Life/Kotaku/Game Rant describe red/wine-red; Polygon headline frames it 'for the goths' but page unreadable.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,194 @@
+{
+  "packet_id": "story-673",
+  "story_id": 673,
+  "parent_event_id": null,
+  "story_ids": [
+    673
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-12T07:04:48+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 673,
+      "publisher": "Nintendo Life",
+      "url": "https://nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
+      "published_at": "2026-12-12T04:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:04:48+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 673,
+      "publisher": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/action/007-first-light-is-adding-a-bunch-of-new-missions-as-it-tops-5-million-copies-sold-launch-is-just-the-beginning/",
+      "title": "007 First Light is adding a bunch of new missions as it tops 5 million copies sold",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:04:48+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 673,
+      "publisher": "gamesbeat.com",
+      "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+      "title": "007: First Light crosses 5M copies sold",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:04:48+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Nintendo Life published a piece headlined: 007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "source_date": "2026-12-12T04:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Bond's mission gets underway on Switch 2 next March. IO Interactive hasn't slowed down since the launch of the excellent 007 First Light , with regular game updates and free content. With this in mind, it's this week updating the game with new free DLC titled ' You Only Live Once '. Here's a quick rundown, and you can see it in action in the video above: Read the full article on nintendolife.com",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "IO Interactive says 007 First Light has sold more than five million copies worldwide.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "source_date": "2026-12-12T04:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life Update #2 (12 Dec): IO Interactive announced officially sold more than five million copies worldwide.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "GamesBeat reports IO Interactive thanked fans for 'incredible support and for being part of the journey' on announcing five million sales.",
+      "source_id": "s3",
+      "source_url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GamesBeat quote",
+      "quote": "incredible support and for being part of the journey"
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The free DLC 'You Only Live Once' is available now and adds two new game modes, a G2 Glasses gadget, and new weapon and outfit skins in TacSim.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "source_date": "2026-12-12T04:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life quotes IOI: take on the challenge with two new game modes, equip G2 Glasses gadget, unlock new weapon and outfit skins in TacSim.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "GamesRadar+ says the DLC went live on the same day as the announcement, and describes the G2 Glasses as an upgraded gadget.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/action/007-first-light-is-adding-a-bunch-of-new-missions-as-it-tops-5-million-copies-sold-launch-is-just-the-beginning/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: free DLC out today, You Only Live Once, two new game modes, an upgraded G2 Glasses gadget, more weapon and outfit skins.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "At The Game Awards, IO Interactive unveiled a series of 00 missions that will continue through 2027, with the first arriving in February.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/action/007-first-light-is-adding-a-bunch-of-new-missions-as-it-tops-5-million-copies-sold-launch-is-just-the-beginning/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: series of 00 missions continuing throughout 2027, first coming in February.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "GamesRadar+ describes the 00 missions as self-contained one-shots that can be finished in one sitting but offer meaningfully different choices to the base game, and notes similar long-tail support in Hitman: World of Assassination.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/action/007-first-light-is-adding-a-bunch-of-new-missions-as-it-tops-5-million-copies-sold-launch-is-just-the-beginning/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ paraphrase.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The first 00 mission includes Doja Cat on a mission protecting Lenny Kravitz's character Bawma, according to GamesBeat.",
+      "source_id": "s3",
+      "source_url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GamesBeat: first one including Doja Cat on a mission where she is protecting Lenny Kravitz's character Bawma.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Nintendo Life names the first 00 mission 'Crown of the Aleph', featuring Doja Cat and due in February 2027.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "source_date": "2026-12-12T04:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life Update #1: IO Interactive unveiled 'Crown of the Aleph' featuring musician Doja Cat arriving February 2027.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The Switch 2 version of 007 First Light launches on 18 March 2027 and will include existing game updates; a pre-order bonus is a 'GoldenEye 007' suit.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "source_date": "2026-12-12T04:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: launches 18th March 2027, loaded with updates, GoldenEye 007 suit pre-order bonus.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "GamesRadar+ says the game had 1 million active players as recently as November, which it reads as monthly active users, and that IO Interactive has put the game on sale at 50% off until 16 December.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/action/007-first-light-is-adding-a-bunch-of-new-missions-as-it-tops-5-million-copies-sold-launch-is-just-the-beginning/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: 1 million active players as recently as November; 50% off until December 16.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "GamesBeat reports the previous sales figures were in an earlier announcement; and IOI also said Agent 47 will face Giancarlo Esposito in Hitman: World of Assassination in February.",
+      "source_id": "s3",
+      "source_url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GamesBeat: Hitman World of Assassination Esposito, February.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

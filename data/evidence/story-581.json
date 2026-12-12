@@ -1,0 +1,181 @@
+{
+  "packet_id": "story-581",
+  "story_id": 581,
+  "parent_event_id": null,
+  "story_ids": [
+    581
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-12T07:07:40+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 581,
+      "publisher": "Rolling Stone (music)",
+      "url": "https://rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684",
+      "title": "Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample",
+      "published_at": "2026-12-11T20:57:26+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:07:53+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 581,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839",
+      "title": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
+      "published_at": "2026-12-11T21:01:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-12T07:07:53+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Rolling Stone (music) published a piece headlined: Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684",
+      "source_date": "2026-12-11T20:57:26+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The lawsuit claims Doechii and her label haven’t paid for the “extensive” use of “Somebody That I Used to Know” in her 2025 smash hit",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839",
+      "source_date": "2026-12-11T21:01:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar” for sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” In the suit, reviewed by Variety and first reported by Billboard, attorneys for Gotye (real name Wouter De Backer) call the […]",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Gotye (Wouter De Backer) has filed a copyright lawsuit seeking at least $10 million against Doechii (Jaylah Hickmon), claiming he has not received a single dollar for the sample of his 2011 song Somebody That I Used to Know in her song Anxiety.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839",
+      "source_date": "2026-12-11T21:01:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety lead; Rolling Stone says damages of no less than $10 million, single claim of copyright infringement.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The complaint was filed Friday (11 December) in federal court in Los Angeles and is based on a single claim of copyright infringement, seeking damages of no less than $10 million.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684",
+      "source_date": "2026-12-11T20:57:26+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The suit also names Capitol Records, Universal Music Group and Top Dawg Entertainment; Variety says it was first reported by Billboard, and that Doechii's representatives, Capitol and UMG had not immediately responded to its request for comment.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839",
+      "source_date": "2026-12-11T21:01:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "According to the lawsuit, a clearance agency contacted Gotye's label two days before Anxiety's release in 2025 about licensing the sample, and the label proposed 80 percent of the new song's recording royalties; the agency countered with 50 percent, which the label called a definite nonstarter.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684",
+      "source_date": "2026-12-11T20:57:26+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone and Variety agree.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Variety says Anxiety was released on 4 March 2025 without a licensing agreement, and two days later the agency purported to confirm by email financial terms that had previously been rejected.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839",
+      "source_date": "2026-12-11T21:01:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The lawsuit alleges that the sample is extensive and comprises the entire instrumental foundation of Anxiety, and says Doechii's side has stonewalled Gotye's camp for nearly two years.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684",
+      "source_date": "2026-12-11T20:57:26+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Anxiety earned Grammy nominations for Record of the Year, Song of the Year, Best Rap Performance and Best Rap Song at the 68th Grammys, and won Best Music Video; its video featured a Gotye lookalike in geometric body paint.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684",
+      "source_date": "2026-12-11T20:57:26+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Rolling Stone reports that backstage at the Grammys Doechii said she wanted to thank Gotye for clearing the sample and supporting her record.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684",
+      "source_date": "2026-12-11T20:57:26+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": "wanted to say thank you to Gotye for clearing the sample and supporting my record, a record that really changed my life"
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Rolling Stone said attempts to reach Doechii through her representatives were not immediately successful on Friday.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684",
+      "source_date": "2026-12-11T20:57:26+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Variety says Doechii first recorded and released Anxiety on YouTube and re-recorded it in 2025 after it went viral.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839",
+      "source_date": "2026-12-11T21:01:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
