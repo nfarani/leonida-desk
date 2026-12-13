@@ -1,0 +1,137 @@
+{
+  "packet_id": "story-561",
+  "story_id": 561,
+  "parent_event_id": null,
+  "story_ids": [
+    561
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-13T07:02:46+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 561,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
+      "title": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
+      "published_at": "2026-12-12T19:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:24+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 561,
+      "publisher": "vice.com",
+      "url": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
+      "title": "VICE: Fortnite Winterfest 2026 Release Date and New Skins Revealed",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:53+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
+      "source_id": "s1",
+      "source_url": "https://pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
+      "source_date": "2026-12-12T19:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Event gets underway on 17th December. Sony Pictures Animation – the award-winning studio behind KPop Demon Hunters and the Spider-Verse trilogy – has created a new original short to promote Fortnite’s annual Winterfest event. This year’s edition will once again get underway from 17th December, and will come with a variety of in-game gifts fans can unwrap everyday. Read the full article on pushsqua",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Sony Pictures Animation, the studio behind KPop Demon Hunters and the Spider-Verse trilogy, made an original short promoting Fortnite's Winterfest event.",
+      "source_id": "s1",
+      "source_url": "https://pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
+      "source_date": "2026-12-12T19:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square first paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Winterfest begins on December 17 with in-game gifts unlocked just by logging in, with rewards in past years ranging from skins to loading screens and back blings.",
+      "source_id": "s1",
+      "source_url": "https://pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
+      "source_date": "2026-12-12T19:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square: gets underway from 17th December, gifts you can unwrap every day by logging in; rewards include skins, loading screens, back blings.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Winterfest 2026 goes live on Thursday, December 17, with the update expected at 4 AM PT / 7 AM ET.",
+      "source_id": "s2",
+      "source_url": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE release date section.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The trailer is a cinematic made with Sony Pictures Animation and shows four holiday-themed characters, including a giant pink gummy character in a Santa hat, a blue-haired character in an icy jacket, a crowned character in a Christmas sweater and a rainbow-haired creature in a reindeer beanie.",
+      "source_id": "s2",
+      "source_url": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE skins section.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Epic confirmed free in-game presents return, per its promotional artwork reading 'Unwrap Free In-Game Presents', but has not said how many or which trailer skins will be free versus sold in the Item Shop.",
+      "source_id": "s2",
+      "source_url": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE presents section.",
+      "quote": "Unwrap Free In-Game Presents"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "VICE reports that dataminers HYPEX and ShiinaBR say Winterfest will end on January 7, 2027, which Epic has not confirmed.",
+      "source_id": "s2",
+      "source_url": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
+      "source_date": null,
+      "verification": "SPECULATION",
+      "evidence": "VICE end date section: reportedly scheduled to end January 7, 2027; Epic yet to confirm.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "VICE notes Winterfest arrives less than two weeks after the launch of Fortnite Infinite Season 1, and that Winterfest 2025 featured 14 free presents.",
+      "source_id": "s2",
+      "source_url": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE intro and presents section.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

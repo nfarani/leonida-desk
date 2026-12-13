@@ -1,0 +1,181 @@
+{
+  "packet_id": "story-620",
+  "story_id": 620,
+  "parent_event_id": null,
+  "story_ids": [
+    620
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CONFIRMED",
+  "built_at": "2026-12-13T07:02:45+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 620,
+      "publisher": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast",
+      "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved",
+      "published_at": "2026-12-12T22:36:14+00:00",
+      "tier": 0,
+      "source_type": "primary",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:24+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 620,
+      "publisher": "halowaypoint.com",
+      "url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "title": "Halo Waypoint: Firefight Winter Update: Firefight, Theater, and more",
+      "published_at": "2026-12-13",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:52+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Xbox Wire published a piece headlined: Firefight Returns in a Free Update to Halo: Campaign Evolved",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast",
+      "source_date": "2026-12-12T22:36:14+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "On this episode of the Official XBOX Podcast, we’re sitting down with the Halo team to talk all things Firefight. With new maps, new experiences, and new challenges, the team is diving in to how it’s bringing this classic mode to the modern day. Chapter 1: Introduction [XBOX SOUND] JEFF RUBENSTEIN: Hey, everybody, welcome to […] The post Firefight Returns in a Free Update to Halo: Campaign Evolved",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Firefight is the headliner of the free Winter Update for Halo: Campaign Evolved, according to the Official XBOX Podcast.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast",
+      "source_date": "2026-12-12T22:36:14+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Podcast host says today they dive into Firefight, the headliner of the Free Winter Update for Halo: Campaign Evolved.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Developers say the team drew on past Firefight work: a senior engineer on the podcast shouldered most of the ODST Flood Firefight update to MCC, and other staff worked on Halo Infinite's Gauntlet mode and Spartan Ops.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast",
+      "source_date": "2026-12-12T22:36:14+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Chase Patton on the podcast: Dana shouldered most of the ODST Flood Firefight update to MCC; others worked on Infinite's Gauntlet and Spartan Ops.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Quality-of-life changes in the update include destructible Spirit turrets, players dropping power-ups when they die in co-op, revamped audio for the Battle Rifle and Magnum, and the Mark IV Armor from the Operation: Meteorite prequel missions becoming available to everyone.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast",
+      "source_date": "2026-12-12T22:36:14+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Dana Jerpbak lists these changes in the podcast transcript chapter 5.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The update was first shown to players at a FanFest event last month, held on Halo's 25th anniversary, where attendees could play it.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast",
+      "source_date": "2026-12-12T22:36:14+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Podcast host: announced last month on the 25th anniversary, the day of the FanFest, and attendees got to play it there and then.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The free Firefight update for Halo: Campaign Evolved arrives on December 15.",
+      "source_id": "s2",
+      "source_url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "source_date": "2026-12-13",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Halo Waypoint: Firefight is back in December 15's free Halo: Campaign Evolved update.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Firefight is a wave-based PvE mode for teams of up to four, with matchmaking, dedicated servers and two-player split-screen co-op on consoles; it ships on Xbox Series X|S, PlayStation 5 and PC.",
+      "source_id": "s2",
+      "source_url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "source_date": "2026-12-13",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Halo Waypoint describes a team of four Spartans, matchmaking, dedicated servers and two-player split-screen co-op on consoles, with players on Xbox Series X|S, PlayStation 5 and PC.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The update adds nine Firefight mode variants: Classic, Unlimited, Fiestafight, and arcade modes Rocketfight, Sniperfight, Gruntpocalypse, Floodfight, Covenantfight and Sacristanfight.",
+      "source_id": "s2",
+      "source_url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "source_date": "2026-12-13",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Waypoint lists nine variants under '9 Firefight mode variants' and names each one.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Firefight Classic has three rounds of five waves each, with bonus waves between rounds, escalating Skull modifiers and a shared life pool for the fireteam.",
+      "source_id": "s2",
+      "source_url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "source_date": "2026-12-13",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Waypoint: three punishing rounds with five waves apiece, bonus waves between rounds, Skull modifiers, and a common lifepool.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Ten Firefight maps ship with the update, drawn from Alpha Halo and Operation: METEORITE's Triumph of Tolerance, including Touchdown (the Silent Cartographer beachhead), Plague Ship, Ziggurat and Backwater.",
+      "source_id": "s2",
+      "source_url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "source_date": "2026-12-13",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Waypoint lists ten arenas by name with one-line descriptions, inspired by Alpha Halo and Operation: METEORITE's Triumph of Tolerance.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Players can unlock 33 customizations through Firefight challenges, and the update adds Theater mode, which records Firefight and Campaign playthroughs for playback.",
+      "source_id": "s2",
+      "source_url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "source_date": "2026-12-13",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Waypoint: 'Here are just a few of the 33 unlockable Customizations'; Theater records your Firefight and Campaign playthroughs.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Each player can switch between first- and third-person views at any time from the settings menu in Firefight, and a co-op marking feature is added.",
+      "source_id": "s2",
+      "source_url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "source_date": "2026-12-13",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Waypoint: switch between first and third person at any time, each player controls own camera view; 'New Feature: Co-Op Marking' heading.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

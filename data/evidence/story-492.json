@@ -1,0 +1,273 @@
+{
+  "packet_id": "story-492",
+  "story_id": 492,
+  "parent_event_id": null,
+  "story_ids": [
+    492
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-13T07:02:45+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 492,
+      "publisher": "Forbes (contributor)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlZ3RmxUdGxQZUNTbmlERE1WNkcxWXkwZzBHMmRjSENiWHl4WVZGQm9hTWdIZnNhdjl1X2Z1VHdoc1hmT0lkRXdEa2IzSF9FVUZxRjNvLVR1bmtJT25FWUtZWnZpZzM2YWRtNWY0TXFIRTl5VEdsd3htNU40VFRXNDhZSzRUWjJEU2JENWJ2LWFwSXljRnhWaDNKUFo3QjFqZWhVYmRzWDJRdk4wdU9tcDBuTDdWUHpF?oc=5",
+      "title": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review",
+      "published_at": "2026-12-12T13:48:35+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 492,
+      "publisher": "Screen Rant",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YMkdwQXpmUlBlZjBUbWFwVlR6aDdXdUVuNUY3Ykd3NXFPTVZPRVlPQjZ1RjNxQzIxM3kzamlFYVIxblJmM0Q5ZC1tblJxNHFnVE04eFg0RFJrQWt4LVVwUG5GLU9jX3ZzOHR5Mzdn?oc=5",
+      "title": "GTA 6 Metacritic Score Drops Following New Review As Game Loses Top Spot",
+      "published_at": "2026-12-12T16:28:56+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 492,
+      "publisher": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQnBHMzh4UW5ma08zY0dBWjdlZ05TU2l5MlJ1OGp3ODBMQVJ5WVNPbU1SWnBjcHZNczVLMENBS2pEZ3N6QmZRUzVTaVU3NjNJM3JEVzkzZnVWSmttVVdNMzd2MHBlc3lMdlVGMFFrS3hXb3ZuYWJpd19PS3dJRDZIYXlKV242cUdKdFVOX1FTVndfRHNxNHVZN3lPSFE2SzI0dnJRUFpTYXBHRWpoRllOOVlydzB3Q0ZNYzNiLQ?oc=5",
+      "title": "GTA 6 Metacritic Score: Does It Still Rank Second All Time After a 7/10 Review?",
+      "published_at": "2026-12-12T16:56:37+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 492,
+      "publisher": "IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93UXFxMEUxNHJCWVdOU0xod215SkI4YW5vTFd4VVhCcEd2U2w4RFJTb21BNmxITlBtNkNnR3JTUUtTTXAwaUhXWDZRa19jOVpKdnYyWTBfSl9jN1M4U2lnUlVXeFRRbEk?oc=5",
+      "title": "GTA 6 Metacritic Score Drops Following New Review As Game Loses Top Spot",
+      "published_at": "2026-12-13T04:37:37+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 492,
+      "publisher": "tech.yahoo.com",
+      "url": "https://tech.yahoo.com/gaming/articles/gta-6-loses-time-metacritic-134835756.html",
+      "title": "Forbes (via Yahoo): GTA 6 Loses Its All-Time Metacritic Score Record Due To One Review",
+      "published_at": "2026-12-12",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:52+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s6",
+      "story_id": 492,
+      "publisher": "TheGamer",
+      "url": "https://www.thegamer.com/grand-theft-auto-6-metacritic-score-drops-98/",
+      "title": "TheGamer: GTA 6 Is No Longer Tied With Ocarina Of Time As Highest-Rated Game",
+      "published_at": "2026-12-12",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:52+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s7",
+      "story_id": 492,
+      "publisher": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
+      "title": "Insider Gaming: GTA 6 is No Longer The Highest-Rated Game of All Time",
+      "published_at": "2026-12-12",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:53+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Forbes (contributor) published a piece headlined: ‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlZ3RmxUdGxQZUNTbmlERE1WNkcxWXkwZzBHMmRjSENiWHl4WVZGQm9hTWdIZnNhdjl1X2Z1VHdoc1hmT0lkRXdEa2IzSF9FVUZxRjNvLVR1bmtJT25FWUtZWnZpZzM2YWRtNWY0TXFIRTl5VEdsd3htNU40VFRXNDhZSzRUWjJEU2JENWJ2LWFwSXljRnhWaDNKUFo3QjFqZWhVYmRzWDJRdk4wdU9tcDBuTDdWUHpF?oc=5",
+      "source_date": "2026-12-12T13:48:35+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review Forbes",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Screen Rant published a piece headlined: GTA 6 Metacritic Score Drops Following New Review As Game Loses Top Spot",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YMkdwQXpmUlBlZjBUbWFwVlR6aDdXdUVuNUY3Ykd3NXFPTVZPRVlPQjZ1RjNxQzIxM3kzamlFYVIxblJmM0Q5ZC1tblJxNHFnVE04eFg0RFJrQWt4LVVwUG5GLU9jX3ZzOHR5Mzdn?oc=5",
+      "source_date": "2026-12-12T16:28:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Metacritic Score Drops Following New Review As Game Loses Top Spot ScreenRant",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Around Prague published a piece headlined: GTA 6 Metacritic Score: Does It Still Rank Second All Time After a 7/10 Review?",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQnBHMzh4UW5ma08zY0dBWjdlZ05TU2l5MlJ1OGp3ODBMQVJ5WVNPbU1SWnBjcHZNczVLMENBS2pEZ3N6QmZRUzVTaVU3NjNJM3JEVzkzZnVWSmttVVdNMzd2MHBlc3lMdlVGMFFrS3hXb3ZuYWJpd19PS3dJRDZIYXlKV242cUdKdFVOX1FTVndfRHNxNHVZN3lPSFE2SzI0dnJRUFpTYXBHRWpoRllOOVlydzB3Q0ZNYzNiLQ?oc=5",
+      "source_date": "2026-12-12T16:56:37+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Metacritic Score: Does It Still Rank Second All Time After a 7/10 Review? Around Prague",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "IMDb published a piece headlined: GTA 6 Metacritic Score Drops Following New Review As Game Loses Top Spot",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93UXFxMEUxNHJCWVdOU0xod215SkI4YW5vTFd4VVhCcEd2U2w4RFJTb21BNmxITlBtNkNnR3JTUUtTTXAwaUhXWDZRa19jOVpKdnYyWTBfSl9jN1M4U2lnUlVXeFRRbEk?oc=5",
+      "source_date": "2026-12-13T04:37:37+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Metacritic Score Drops Following New Review As Game Loses Top Spot IMDb",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "GTA 6's Metacritic score fell from 99 to 98 after a 7/10 review from The Jimquisition, which Forbes describes as the game's only mixed review.",
+      "source_id": "s5",
+      "source_url": "https://tech.yahoo.com/gaming/articles/gta-6-loses-time-metacritic-134835756.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Forbes: single review knocked it down to a 98; score given by The Jimquisition, which posted the game's only mixed review at a 7/10.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Ocarina of Time remains at 99 on Metacritic's all-time list, ahead of GTA 6.",
+      "source_id": "s5",
+      "source_url": "https://tech.yahoo.com/gaming/articles/gta-6-loses-time-metacritic-134835756.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Forbes top games list puts The Legend of Zelda: Ocarina of Time at 99, with GTA 6 now at 98.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Forbes notes GTA 6 had a 99 with almost eight times the number of reviews of Ocarina of Time, and that only three GTA 6 reviews are an 8 or below, including the 7.",
+      "source_id": "s5",
+      "source_url": "https://tech.yahoo.com/gaming/articles/gta-6-loses-time-metacritic-134835756.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Forbes: GTA 6 has that score with almost eight times the number of reviews; only three reviews are an 8 or below, including this 7.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Jimquisition review concludes the game is 'Creatively stunning, ethically compromised' and criticises the cost of its deluxe edition.",
+      "source_id": "s5",
+      "source_url": "https://tech.yahoo.com/gaming/articles/gta-6-loses-time-metacritic-134835756.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Forbes excerpts the review's conclusion and its complaint about the 'deluxe' status.",
+      "quote": "Creatively stunning, ethically compromised."
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Forbes says a single 5/10 review earlier this year dropped Gears of War: E-Day's score by two points.",
+      "source_id": "s5",
+      "source_url": "https://tech.yahoo.com/gaming/articles/gta-6-loses-time-metacritic-134835756.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Forbes: one 5/10 review for Gears of War: E-Day helped drop the overall score by two points.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "TheGamer reports GTA 6 launched on Metacritic at 99, briefly above Ocarina of Time by decimals, and is now tied at 98 with other games including SoulCalibur, Super Mario Galaxy 2 and GTA 4.",
+      "source_id": "s6",
+      "source_url": "https://www.thegamer.com/grand-theft-auto-6-metacritic-score-drops-98/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TheGamer: tying it with SoulCalibur, Super Mario Galaxy 2, and GTA 4 in second place.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "TheGamer says the 7/10 review came from The Jimquisition and calls the game a 'vulgar display of power'.",
+      "source_id": "s6",
+      "source_url": "https://www.thegamer.com/grand-theft-auto-6-metacritic-score-drops-98/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TheGamer subheading: 7/10 Review Calls GTA 6 A 'Vulgar Display Of Power'; review penned by The Jimquisition scoring 7 out of 10.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Insider Gaming says the game has fallen into second place on Metacritic's all-time list behind Ocarina of Time, and that the 70/100 review was listed on December 10.",
+      "source_id": "s7",
+      "source_url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Insider Gaming: officially fallen into second place; 'On December 10, a single review was listed on the site, handing the game a 70/100'.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Insider Gaming says another outlet earlier this month gave the game 80/100, which did not hamper the overall score.",
+      "source_id": "s7",
+      "source_url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Insider Gaming: Earlier this month, another outlet awarded the game an 80/100, which didn't hamper the overall score.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Insider Gaming notes there is no PC release date and no information on the game's multiplayer portion yet.",
+      "source_id": "s7",
+      "source_url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Insider Gaming: we've not even got a PC release date for the game or any information on the multiplayer portion.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Sources differ on the exact tie: TheGamer lists GTA 6 tied at 98 with SoulCalibur, Super Mario Galaxy 2 and GTA 4, while Forbes' list differs; and Insider Gaming says the review was listed on December 10 and calls it the second sub-9/10 review while Forbes calls it the only mixed review. The article states only what all agree on.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

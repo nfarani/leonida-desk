@@ -1,0 +1,229 @@
+{
+  "packet_id": "story-401",
+  "story_id": 401,
+  "parent_event_id": null,
+  "story_ids": [
+    401
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-13T07:02:45+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 401,
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+      "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+      "published_at": "2026-12-11T19:07:39+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:24+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 401,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/gpt-6-3-astra-3745840",
+      "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
+      "published_at": "2026-12-11T23:15:20+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 401,
+      "publisher": "marktechpost.com",
+      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "title": "MarkTechPost: OpenAI Releases GPT-6.3 Astra",
+      "published_at": "2026-12-12",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:53+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 401,
+      "publisher": "community.openai.com",
+      "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      "title": "OpenAI Developer Community: Introducing GPT-6.3 Astra",
+      "published_at": "2026-12-11",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:53+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "9to5Mac published a piece headlined: OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+      "source_date": "2026-12-11T19:07:39+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below. more…",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
+      "source_id": "s2",
+      "source_url": "https://androidauthority.com/gpt-6-3-astra-3745840",
+      "source_date": "2026-12-11T23:15:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OpenAI calls new GPT-6.3 Astra its fastest frontier model yet.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "OpenAI introduced GPT-6.3 Astra as its new flagship model on December 11, rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+      "source_date": "2026-12-11T19:07:39+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac, dated 11 Dec 2026, and OpenAI community post of 11 Dec: rolling out to those plans.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Plus, Pro and Business subscribers get three times the usage compared with GPT-6.2 Astra, and API serving speeds are 25% faster in standard and fast modes.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+      "source_date": "2026-12-11T19:07:39+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac availability section.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "API pricing is unchanged from GPT-6.2 Astra at $8 input, $0.40 cached input and $40 output per million tokens, under the model name gpt-6.3-astra.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+      "source_date": "2026-12-11T19:07:39+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac availability section.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "For the first time, Astra can perceive motion and sound directly, with audio and video understanding available through the Responses API and Agents API.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+      "source_date": "2026-12-11T19:07:39+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac quoting OpenAI; community post confirms availability.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "OpenAI says reviewers preferred GPT-6.3 Astra's websites over GPT-6.2 Astra's in nearly four of five comparisons across 855 prompts.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+      "source_date": "2026-12-11T19:07:39+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac coding section; MarkTechPost repeats the 855 website prompts figure.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Persistent mode, in Codex and the Responses API, lets the model work on one request for hours, sometimes more than a day.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+      "source_date": "2026-12-11T19:07:39+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac persistent mode section: Astra can work independently for hours, sometimes more than a day.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "On Terminal-Bench 4.1, OpenAI reports 67.3% at $4.40 per task, versus 65.8% for Claude Opus 5.5 and Fable 5.2, with Fable costing $49.98 per task; all figures are OpenAI's own.",
+      "source_id": "s3",
+      "source_url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "MarkTechPost: figures self-reported by OpenAI.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "MarkTechPost notes Astra trails Fable 5.2 on the AA Intelligence Index (64.0 vs 64.8) and FrontierCode-AA 2.0 (48.4% vs 48.8%), and that OpenAI's 'one-tenth' cost claim is closer to one-eleventh by the table's math.",
+      "source_id": "s3",
+      "source_url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "MarkTechPost benchmark section.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "MarkTechPost lists a 1,050,000-token context window, closed weights, and long-context rates above 272,000 input tokens of $16 input and $60 output per million.",
+      "source_id": "s3",
+      "source_url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "MarkTechPost TL;DR and pricing sections.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "OpenAI reports persistent mode scoring 78.5% versus 67.3% at max effort on math research problems.",
+      "source_id": "s3",
+      "source_url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "MarkTechPost: OpenAI reports 2 results for this mode.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "OpenAI's own announcement says GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at approximately one-tenth of Fable's cost per task.",
+      "source_id": "s4",
+      "source_url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      "source_date": "2026-12-11",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OpenAI community post reproducing the announcement.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "OpenAI says Astra improves existing-codebase understanding, frontend development, large-scale code migration, debugging and automated testing, and engineering tasks including 3D modeling and technical drawings.",
+      "source_id": "s4",
+      "source_url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      "source_date": "2026-12-11",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OpenAI community post 'Stronger coding and engineering'.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

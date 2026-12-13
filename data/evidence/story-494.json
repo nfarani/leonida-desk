@@ -1,0 +1,194 @@
+{
+  "packet_id": "story-494",
+  "story_id": 494,
+  "parent_event_id": null,
+  "story_ids": [
+    494
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-13T07:02:45+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 494,
+      "publisher": "TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHJiZ0JRSUlzQ1B2SEF4eUNNYmtSX0dlZlZJMGp1N0NmSnl4TmNDbW5KZW4zNXhGZ1g2aEJhd0tyYWhRRmZ3QV84QTJDQVhsRW1acVpqdk5vdjNjUnlEQlJkMVFrakwxY1VZTDdBR0NuMmlnTFpvbWJUQ3BDOE0weW12c1NzUHhBRGl1QjZsMGtyRXFkbm1Cb19ic0RDaVRheVYxYzlRdFJHSXg2OEE?oc=5",
+      "title": "Fake GTA VI PC installers seen distributing infostealers and backdoors",
+      "published_at": "2026-12-12T14:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 494,
+      "publisher": "tech.yahoo.com",
+      "url": "https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html",
+      "title": "TechRadar (via Yahoo): Fake GTA VI PC installers seen distributing infostealers and backdoors",
+      "published_at": "2026-12-12",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:53+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 494,
+      "publisher": "bleepingcomputer.com",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "title": "BleepingComputer: Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-13T07:03:53+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "TechRadar published a piece headlined: Fake GTA VI PC installers seen distributing infostealers and backdoors",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHJiZ0JRSUlzQ1B2SEF4eUNNYmtSX0dlZlZJMGp1N0NmSnl4TmNDbW5KZW4zNXhGZ1g2aEJhd0tyYWhRRmZ3QV84QTJDQVhsRW1acVpqdk5vdjNjUnlEQlJkMVFrakwxY1VZTDdBR0NuMmlnTFpvbWJUQ3BDOE0weW12c1NzUHhBRGl1QjZsMGtyRXFkbm1Cb19ic0RDaVRheVYxYzlRdFJHSXg2OEE?oc=5",
+      "source_date": "2026-12-12T14:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Fake GTA VI PC installers seen distributing infostealers and backdoors TechRadar",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Security firm Huntress warns that anything claiming to be a working PC version of GTA VI is almost certainly an infostealer or a backdoor.",
+      "source_id": "s2",
+      "source_url": "https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TechRadar: if you stumble upon something claiming to be a working PC version, it is almost certainly either an infostealer or a backdoor; the warning given by Huntress.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Rockstar released GTA VI on November 19 for PlayStation and Xbox, but not PC.",
+      "source_id": "s2",
+      "source_url": "https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TechRadar: On November 19, Rockstar Games released it for Sony's Playstation and Microsoft's Xbox, but not PC.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Huntress's report 'GTA VI Release Sparks a New Wave of Malware' found alleged downloads on piracy sites, clearweb websites and YouTube, with GitHub a particularly attractive host because it is a trusted domain.",
+      "source_id": "s2",
+      "source_url": "https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TechRadar summarising the Huntress report by Grant Wilsey and Matt Poto.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Huntress observed ClickFix lures, DLL sideloading, and a RuntimeBroker.exe executable that installs the REVSTEALER infostealer, which targets browser logins, cookies, crypto wallets and gaming sessions.",
+      "source_id": "s2",
+      "source_url": "https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TechRadar describes three observed scams: a ClickFix GitHub lookalike page, gVim with a malicious vim64.dll, and RuntimeBroker.exe installing REVSTEALER.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "In one ClickFix attack the page told victims to temporarily pause Microsoft Defender real-time protection and paste a PowerShell command.",
+      "source_id": "s2",
+      "source_url": "https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TechRadar: GitHub lookalike page told the victim to temporarily pause Defender, open PowerShell, and paste a command.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "A community project called Leonida to get the game running on Windows drew more than 180,000 Discord members before Take-Two issued a DMCA notice affecting roughly 3,000 GitHub forks, per Huntress.",
+      "source_id": "s2",
+      "source_url": "https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TechRadar: Huntress says one project called Leonida drew more than 180,000 members on Discord and forced a DMCA notice with roughly 3,000 GitHub forks.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "BleepingComputer's analysts say that by December 1 GTA VI was already a widely exploited cybercrime lure, and a 10-minute search surfaced 36 unique malicious or highly suspicious domains.",
+      "source_id": "s3",
+      "source_url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "BleepingComputer: launched November 19 and by December 1 widely exploited; a 10-minute search surfaced 36 unique malicious and highly suspicious domains.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "BleepingComputer found a fake installer branded LEONIDA.SYS at playgtaonpc[.]com that delivers a 192 MB ZIP with zero VirusTotal detections, which contacts an attacker-controlled server and downloads further malware.",
+      "source_id": "s3",
+      "source_url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "BleepingComputer 'Fake Installers Serving Real Downloads' section.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The same research found fake cloud gaming sites, cryptocurrency presale scams and fake storefronts, including a fake cloud platform whose Android app harvests credit card details.",
+      "source_id": "s3",
+      "source_url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "BleepingComputer: fake cloud gaming platforms, crypto presale scams, fake PC installers, credential phishing; goyexa[.]com APK is a credit card harvester.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "BleepingComputer notes one fake installer can hand an attacker an employee's saved work passwords and Microsoft 365 session cookies.",
+      "source_id": "s3",
+      "source_url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "BleepingComputer: One fake GTA VI installer can give an attacker an employee's saved work passwords and active Microsoft 365 session cookies.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Before launch most GTA VI scams revolved around ISO files and fake installers promoted through SEO poisoning; after release Huntress says attacks diversified into ClickFix lures, DLL sideloading and more.",
+      "source_id": "s2",
+      "source_url": "https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html",
+      "source_date": "2026-12-12",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "TechRadar: in the weeks and days up to release, most scams revolved around ISO files; this time attacks diversified and include ClickFix lures, DLL sideloading, and more; websites propped up by SEO poisoning offered ISOs with fake installers.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
