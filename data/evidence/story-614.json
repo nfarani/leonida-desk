@@ -1,0 +1,159 @@
+{
+  "packet_id": "story-614",
+  "story_id": 614,
+  "parent_event_id": null,
+  "story_ids": [
+    614
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-14T07:01:59+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 614,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+      "published_at": "2026-12-14T00:19:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-14T07:03:40+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 614,
+      "publisher": "VGC",
+      "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+      "title": "Power Rangers: Battle for the Grid is being delisted at short notice, will go offline later this month",
+      "published_at": "2026-12-04",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-14T07:03:40+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "source_date": "2026-12-14T00:19:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "nWay, developer of Power Rangers: Battle for the Grid (2019), has announced it is shutting down; CEO Steve Kuroki confirmed it in a LinkedIn post earlier this week.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "source_date": "2026-12-14T00:19:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: studio CEO Steve Kuroki confirmed the news in a post on LinkedIn earlier this week.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The closure follows the December 4 announcement that the game would be delisted and its servers shut down.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "source_date": "2026-12-14T00:19:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: the decision follows news that the fighting game would be delisted and have servers shut down earlier this month; nWay announced December 4 online support ends December 31.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Kuroki said nWay's Legacy Wars ran for nine years and nearly 120 million downloads, and that Battle for the Grid reached every major console.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "source_date": "2026-12-14T00:19:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quotes Kuroki: Legacy Wars alive nine years, nearly 120 million downloads; took Battle for the Grid to every major console.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Despite the announced December 4 delisting, the game and DLC were still on sale on December 13; a Steam post moved the deadline to December 11, and IGN has asked nWay for clarification.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "source_date": "2026-12-14T00:19:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: remained available for purchase days after Dec 4; Steam community post updated the deadline to December 11; as of December 13 all content remains available; IGN reached out to nWay.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Owners will still be able to access single-player content after servers go offline.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "source_date": "2026-12-14T00:19:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: players who own the game will still be able to access any single-player content after servers are taken offline.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "From December 31, 2026 online services end: ranked and casual matchmaking, online lobbies, crossplay and leaderboards; offline modes Arcade, Story, Training and local Versus stay playable.",
+      "source_id": "s2",
+      "source_url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+      "source_date": "2026-12-04",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: online services end December 31, meaning the shutdown of ranked and casual matchmaking, online lobbies, crossplay and leaderboards; offline modes including Arcade, Story, Training and local Versus remain.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Players who bought the game and DLC can re-download them after delisting.",
+      "source_id": "s2",
+      "source_url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+      "source_date": "2026-12-04",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: players who bought the game will be able to re-download it and any DLC they purchased after it's removed from digital stores.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The game launched in March 2019 with 12 characters and four seasons of paid DLC added 14 more, including Street Fighter's Ryu and Chun-Li.",
+      "source_id": "s2",
+      "source_url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+      "source_date": "2026-12-04",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: originally released March 2019, 12 playable characters, four seasons of paid DLC adding a further 14 characters including Ryu and Chun-Li.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "IGN gave the game 6.8/10 at launch.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "source_date": "2026-12-14T00:19:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: IGN gave it a 6.8/10 review at the time of its launch.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

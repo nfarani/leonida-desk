@@ -1,0 +1,159 @@
+{
+  "packet_id": "story-554",
+  "story_id": 554,
+  "parent_event_id": null,
+  "story_ids": [
+    554
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-14T07:02:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 554,
+      "publisher": "Billboard",
+      "url": "https://billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168",
+      "title": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
+      "published_at": "2026-12-13T19:20:56+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-14T07:05:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 554,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192",
+      "title": "‘Bionic Woman’s Lindsay Wagner Pays Tribute To Lee Majors, Recounts “Fondest Memories” With ‘Six Million Dollar Man’ Co-Star",
+      "published_at": "2026-12-13T21:03:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-14T07:05:15+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Billboard published a piece headlined: Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168",
+      "source_date": "2026-12-13T19:20:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The actor also sang “Unknown Stuntman,” the country-pop theme song from The Fall Guy .",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Deadline published a piece headlined: ‘Bionic Woman’s Lindsay Wagner Pays Tribute To Lee Majors, Recounts “Fondest Memories” With ‘Six Million Dollar Man’ Co-Star",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192",
+      "source_date": "2026-12-13T21:03:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "As the world mourns the death of the Six Million Dollar Man, the Bionic Woman has paid tribute. Following news of Lee Majors’ death at age 87, Lindsay Wagner looked back on filming their respective shows together and some of her “fondest memories” with her co-star in the years that followed. “I’m having a hard […]",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, has died at 87; his wife Faith Majors said he died peacefully, surrounded by love, on Saturday, December 12.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168",
+      "source_date": "2026-12-13T19:20:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: died 'peacefully' and 'surrounded by love' on Saturday (Dec. 12), his wife Faith Majors said in a statement released Sunday morning.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The cause of death was not announced.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168",
+      "source_date": "2026-12-13T19:20:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: The cause of death was not announced.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The Six Million Dollar Man began as a 1973 TV movie and ran weekly on ABC until 1978; Majors played Steve Austin, an injured astronaut rebuilt with bionic parts, and the opening line 'We can rebuild him; we have the technology' became a catchphrase.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168",
+      "source_date": "2026-12-13T19:20:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: began as TV movie in 1973, weekly series on ABC until 1978; Steve Austin; catchphrase line.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "He played stuntman and bounty hunter Colt Seavers in The Fall Guy (ABC, 1981-1986), sang its theme 'Unknown Stuntman', and the show became a 2024 film with Ryan Gosling.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168",
+      "source_date": "2026-12-13T19:20:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: Colt Seavers; five seasons ABC 1981 to 1986; sang theme Unknown Stuntman; 2024 film with Ryan Gosling.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "He first gained fame on the TV Western The Big Valley in the 1960s and was born Harvey Lee Yeary in Wyandotte, Michigan; he was married to Farrah Fawcett from 1973 to 1982.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168",
+      "source_date": "2026-12-13T19:20:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: first fame The Big Valley 1960s; born Harvey Lee Yeary Wyandotte Michigan; married Fawcett 1973, together until 1982.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Lindsay Wagner, who starred in the spin-off The Bionic Woman, paid tribute on Instagram, recalling reunion movies and convention appearances with Majors.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192",
+      "source_date": "2026-12-13T21:03:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: Wagner wrote on Instagram about filming the shows, reunion movies, and conventions.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Majors and Wagner reprised their roles in reunion TV movies in 1987, 1989 and 1994; the last, Bionic Ever After?, has Steve and Jaime marry.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192",
+      "source_date": "2026-12-13T21:03:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: The Return of the Six Million Dollar Man and the Bionic Woman (1987), Bionic Showdown (1989), Bionic Ever After? (1994) concludes with Steve and Jaime tying the knot.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The opening line of The Six Million Dollar Man became a catchphrase.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168",
+      "source_date": "2026-12-13T19:20:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard quotes the line.",
+      "quote": "We can rebuild him; we have the technology"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

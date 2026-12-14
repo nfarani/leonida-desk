@@ -1,0 +1,148 @@
+{
+  "packet_id": "story-495",
+  "story_id": 495,
+  "parent_event_id": null,
+  "story_ids": [
+    495
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-14T07:02:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 495,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game",
+      "title": "Path of Exile 2's 1.0 free to play launch reaches almost 630,000 concurrent players on Steam",
+      "published_at": "2026-12-13T14:45:28+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-14T07:04:36+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 495,
+      "publisher": "wccftech.com",
+      "url": "https://wccftech.com/path-of-exile-2-concurrent-steam-players-1-million-1-0/",
+      "title": "Path of Exile 2 Wants to Join Steam's 1 Million Player Club With Version 1.0",
+      "published_at": "2026-11-19",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-14T07:04:36+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Path of Exile 2's 1.0 free to play launch reaches almost 630,000 concurrent players on Steam",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game",
+      "source_date": "2026-12-13T14:45:28+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Just shy of Marvel Rivals' record",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Path of Exile 2 reached nearly 630,000 concurrent Steam players, per SteamDB, after its 1.0 release ended early access and moved the game to free-to-play.",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game",
+      "source_date": "2026-12-13T14:45:28+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: early access ended this past week with free-to-play model and two new acts; yesterday reached nearly 630,000 Steam players at the same time (SteamDB), not counting PS5 and Xbox Series X/S.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The new peak beats the game's previous record of around 580,000 from its early access launch almost two years ago.",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game",
+      "source_date": "2026-12-13T14:45:28+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: old concurrent record tapped out at around 580,000 when it first came out in early access almost two years ago.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The peak is the 18th highest on Steam's all-time list, above Apex Legends, Hollow Knight Silksong, Slay the Spire 2, Fallout 4, Arc Raiders and Terraria, but slightly behind Marvel Rivals; PUBG's record is 3.2 million.",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game",
+      "source_date": "2026-12-13T14:45:28+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: 18th highest for any game in Steam history; more than Apex Legends, Hollow Knight Silksong, Slay the Spire 2, Fallout 4, Arc Raiders, Terraria; lags behind Marvel Rivals; PUBG holds record at 3.2 million.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The 1.0 patch notes ran over 35,000 words and detailed 24 new areas, 18 new bosses, over 20 Champion encounters and more than 120 new items.",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game",
+      "source_date": "2026-12-13T14:45:28+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: patch notes over 35,000 words, 24 new areas, 18 new bosses, over 20 Champion encounters, more than 120 fresh items.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "In November, Grinding Gear Games director Jonathan Rogers said the studio would love to surpass 1 million players on Steam at 1.0; it was unclear whether he meant concurrent or total players.",
+      "source_id": "s2",
+      "source_url": "https://wccftech.com/path-of-exile-2-concurrent-steam-players-1-million-1-0/",
+      "source_date": "2026-11-19",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Wccftech (Nov 19, 2026): Rogers said 'we would love to surpass 1 million players on Steam' in a media interview in Busan as reported by Inven Global; unclear if concurrent or total.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The previous Steam peak was 578,569 concurrent players on December 8, 2024, two days after the paid early access launch; only eight games have passed 1 million concurrent players.",
+      "source_id": "s2",
+      "source_url": "https://wccftech.com/path-of-exile-2-concurrent-steam-players-1-million-1-0/",
+      "source_date": "2026-11-19",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Wccftech: hit 578,569 concurrent players on Steam on December 8, 2024; only 8 games have reached 1 million.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "1.0 was scheduled for December 11 as a free-to-play launch on PC, PS5 and Xbox Series X|S.",
+      "source_id": "s2",
+      "source_url": "https://wccftech.com/path-of-exile-2-concurrent-steam-players-1-million-1-0/",
+      "source_date": "2026-11-19",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Wccftech: official launch of Path of Exile 2 1.0 on December 11 on PC, PlayStation 5, Xbox Series X and S, jumping to free-to-play.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Rogers said the studio would love to surpass 1 million Steam players.",
+      "source_id": "s2",
+      "source_url": "https://wccftech.com/path-of-exile-2-concurrent-steam-players-1-million-1-0/",
+      "source_date": "2026-11-19",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Wccftech quotes Rogers from the Busan interview.",
+      "quote": "we would love to surpass 1 million players on Steam"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
