@@ -1,0 +1,262 @@
+{
+  "packet_id": "story-353",
+  "story_id": 353,
+  "parent_event_id": null,
+  "story_ids": [
+    353
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-15T07:03:22+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 353,
+      "publisher": "The Verge (tech)",
+      "url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "published_at": "2026-12-14T19:00:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-15T07:03:35+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 353,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do",
+      "title": "ChatGPT can now use your computer while you tell it what to do",
+      "published_at": "2026-12-14T19:00:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-15T07:03:35+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 353,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "published_at": "2026-12-14T19:38:11+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 353,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/chatgpt-dots-explained-3746009",
+      "title": "What are ChatGPT Dots, and how do you actually use them?",
+      "published_at": "2026-12-14T11:00:34+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Verge (tech) published a piece headlined: OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: ChatGPT can now use your computer while you tell it what to do",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Skydive allows the chatbot to respond nearly instantaneously to commands.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "source_id": "s3",
+      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "source_date": "2026-12-14T19:38:11+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: What are ChatGPT Dots, and how do you actually use them?",
+      "source_id": "s4",
+      "source_url": "https://androidauthority.com/chatgpt-dots-explained-3746009",
+      "source_date": "2026-12-14T11:00:34+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Your ChatGPT Dot can be much more than just another chat window.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "OpenAI is rolling out Skydive, a faster computer-control interface in the ChatGPT macOS desktop app, which uses OpenAI's new GPT-6.1 Terra model to click through apps, edit files and work in a browser.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Verge.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "OpenAI says Skydive can control a computer 'in a fraction of the time it would take a human' and works at 17 times the speed of its previous capabilities.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Verge.",
+      "quote": "in a fraction of the time it would take a human"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Skydive is 17 times faster by default than ChatGPT's existing computer use tool; OpenAI built a new architecture that streams video and audio to GPT-6.1 Terra, replacing a loop of screenshots, and voice is processed as a continuous audio stream.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "On the OSWorld 2.1 benchmark, Skydive took about two minutes to complete a task, compared with 11 minutes for the old setup.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Verge.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Skydive can show text, drawings and annotations as overlays on the screen; users can adjust the cursor speed, and stop it with an on-screen stop button or by pressing escape twice. It asks permission before actions such as sending a message or permanently deleting files.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Verge.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "OpenAI says images, video and audio captured by Skydive 'are never stored or retained', though it may save a transcript, a text summary of the screen or a record of actions if safeguards flag a potentially unsafe action.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Verge.",
+      "quote": "are never stored or retained"
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Skydive draws from the same allowance as ChatGPT and Codex limits: OpenAI says a Pro 100 account spending its whole allowance on Skydive would hit its weekly limit in five hours, Pro 200 gets up to 10 hours, and the new $500-a-month Pro tier up to 25 hours.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "A 'Fastest' speed option, available only to Pro 500 users, responds 26 times faster and would use up the weekly limit in just over two and a half hours.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Skydive is rolling out in the macOS ChatGPT desktop app to all Pro users except those in the European Economic Area, Switzerland and the UK, and to all business premium users.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Verge.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Engadget says OpenAI promised to bring Skydive to Windows 'soon'; The Verge cites Bloomberg for Windows plans.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget/Verge.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "OpenAI notes Skydive still has to wait for apps and websites to respond, which can slow it down.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Verge.",
+      "quote": null
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Anthropic, Perplexity, Google and Microsoft have each rolled out AI computer-controlling features over the last few years; OpenAI says advances in the GPT-6 model family helped Skydive go beyond what was previously possible.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Verge.",
+      "quote": null
+    },
+    {
+      "id": "c17",
+      "kind": "fact",
+      "claim": "Engadget says OpenAI sees Skydive helping people with accessibility needs, such as those who have trouble typing or using a mouse, and showed a pre-recorded demo of a user with muscular dystrophy editing a video with it.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do",
+      "source_date": "2026-12-14T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,181 @@
+{
+  "packet_id": "story-579",
+  "story_id": 579,
+  "parent_event_id": null,
+  "story_ids": [
+    579
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-15T07:03:22+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 579,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "title": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
+      "published_at": "2026-12-14T22:30:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-15T07:04:03+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 579,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
+      "title": "‘Crystal Lake’ Renewed for Second Season at Peacock",
+      "published_at": "2026-12-14T22:38:51+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-15T07:04:03+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Deadline published a piece headlined: ‘Crystal Lake’ Renewed For Season 2 At Peacock",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "source_date": "2026-12-14T22:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Peacock’s Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: ‘Crystal Lake’ Renewed for Second Season at Peacock",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
+      "source_date": "2026-12-14T22:38:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Which means there will be a sequel to the prequel.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Peacock's Friday the 13th prequel series Crystal Lake, from Brad Caleb Kane and A24, has been renewed for a second season.",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "source_date": "2026-12-14T22:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The series is set seven years before the original film and centres on single mother Pam Voorhees (Linda Cardellini), grieving her son Jason (Callum Vinson), who drowned in the town lake almost a year earlier.",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "source_date": "2026-12-14T22:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Crystal Lake premiered on October 15. Per Nielsen data cited by Deadline, it generated 1.3 billion minutes watched in its first 11 days, which NBCUniversal says makes it the fourth-best scripted original series ever on Peacock; it has been viewed for 2.2 billion minutes to date, according to the streamer.",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "source_date": "2026-12-14T22:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The Hollywood Reporter says the show spent three weeks in Nielsen's top 10 streaming charts in October and ranks as a top five original series premiere on Peacock (over the first 11 days), with generally positive critical reviews.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
+      "source_date": "2026-12-14T22:38:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "A brief teaser for season two shows Cardellini's Pam laughing and saying, menacingly, 'These woods are ours now.'",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
+      "source_date": "2026-12-14T22:38:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR.",
+      "quote": "These woods are ours now."
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Lisa Katz, president of scripted content for NBC and Peacock, said the prequel 'successfully managed to be both a faithful homage to the slasher thrillers of the original Friday the 13th movies as well as an elevated character drama and compelling mystery'.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
+      "source_date": "2026-12-14T22:38:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR.",
+      "quote": "This prequel successfully managed to be both a faithful homage to the slasher thrillers of the original Friday the 13th movies as well as an elevated character drama and compelling mystery"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Showrunner Kane told Deadline in October that a second season could go beyond Pam, with peripheral characters such as Ralph, Dorf and Trudy, and 'more of a Twin Peaks-y kind of vibe', though 'the nexus is always gonna be Pam and Jason and their story'.",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "source_date": "2026-12-14T22:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline quote from Oct.",
+      "quote": "more of a Twin Peaks-y kind of vibe"
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Jonathan Tison played an older version of Jason Voorhees in the Season 1 finale.",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "source_date": "2026-12-14T22:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "THR says Lennox directed the first three episodes, and Kane is showrunner and executive producer alongside Marc Toberoff, Victor Miller and others. Season one's regulars are Cardellini, William Catlett, Devin Kessler, Cameron Scoggins and Gwendolyn Sundstrom.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
+      "source_date": "2026-12-14T22:38:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The Hollywood Reporter published its renewal report on December 14, 2026, and describes the order as expected: 'Of course there’s a sequel — this is the Friday the 13th franchise, after all.'",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
+      "source_date": "2026-12-14T22:38:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR dateline and lede.",
+      "quote": "Of course there’s a sequel — this is the Friday the 13th franchise, after all."
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

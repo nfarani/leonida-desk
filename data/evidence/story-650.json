@@ -1,0 +1,161 @@
+{
+  "packet_id": "story-650",
+  "story_id": 650,
+  "parent_event_id": null,
+  "story_ids": [
+    650
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CONFIRMED",
+  "built_at": "2026-12-15T07:02:06+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 650,
+      "publisher": "Take-Two Interactive",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ka3R5VlA4YlVlbG5OTnM2RElzVkFFX0JMWDYwTWdKcmhRZGQ0YTNuOG5KNHBYY1JXcnhwNVpFVmo4LXpPaUN4ZGRkdzB0ZTA1XzctQzdhT21uVlVjWTF5ZFNwbnJrbm9ZdFV0aWhn?oc=5",
+      "title": "A New Era of BioShock Begins Now",
+      "published_at": "2026-12-15T03:34:17+00:00",
+      "tier": 0,
+      "source_type": "primary",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 650,
+      "publisher": "Take-Two Interactive",
+      "url": "https://www.take2games.com/ir/news/new-era-bioshock-begins-now",
+      "title": "A New Era of BioShock Begins Now",
+      "published_at": null,
+      "tier": 0,
+      "source_type": "primary",
+      "opened": true,
+      "opened_at": "2026-12-15T07:02:18+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 650,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/gaming/news/bioshock-4-teaser-title-original-game-remake-2028-1236971419/",
+      "title": "BioShock 4 Teaser, Title Reveal, Original Game Remake in 2028",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-15T07:02:18+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Take-Two Interactive published a piece headlined: A New Era of BioShock Begins Now",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ka3R5VlA4YlVlbG5OTnM2RElzVkFFX0JMWDYwTWdKcmhRZGQ0YTNuOG5KNHBYY1JXcnhwNVpFVmo4LXpPaUN4ZGRkdzB0ZTA1XzctQzdhT21uVlVjWTF5ZFNwbnJrbm9ZdFV0aWhn?oc=5",
+      "source_date": "2026-12-15T03:34:17+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "A New Era of BioShock Begins Now Take-Two Interactive Software, Inc.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "At The Game Awards on 10 December 2026, 2K announced a ground-up remake of the 2007 BioShock, launching in early 2028 for PS5, Xbox Series X|S and PC via Steam and Xbox PC.",
+      "source_id": "s2",
+      "source_url": "https://www.take2games.com/ir/news/new-era-bioshock-begins-now",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "Take-Two press release dated Dec. 10, 2026.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The remake is developed by Certain Affinity in partnership with Lightkeeper, and is available to wishlist now; more details will come closer to the original game's 20th anniversary in 2027.",
+      "source_id": "s2",
+      "source_url": "https://www.take2games.com/ir/news/new-era-bioshock-begins-now",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "Take-Two release: developed by Certain Affinity in partnership with Lightkeeper; wishlist now; more details near the 20th anniversary in 2027.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "2K also revealed a first teaser for BioShock Memento Mori, the next mainline entry and the first new original BioShock story since BioShock Infinite in 2013. It is in development at Lightkeeper and will be released after the remake; further details will be shared in the future.",
+      "source_id": "s2",
+      "source_url": "https://www.take2games.com/ir/news/new-era-bioshock-begins-now",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "Take-Two release on Memento Mori.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Cloud Chamber has become Lightkeeper, a new identity under studio head Rod Fergusson; the name draws on the lighthouse connection shared across BioShock's worlds.",
+      "source_id": "s2",
+      "source_url": "https://www.take2games.com/ir/news/new-era-bioshock-begins-now",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "Take-Two release: Cloud Chamber Becomes Lightkeeper.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "BioShock: Legacy Collection, the renamed and updated BioShock: The Collection, is available now as a free update for owners of the bundle or its individual games, adding performance improvements including 60 fps on supported hardware, text-based lore collectibles, and new achievements and trophies. It joins Xbox Game Pass.",
+      "source_id": "s2",
+      "source_url": "https://www.take2games.com/ir/news/new-era-bioshock-begins-now",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "Take-Two release on the Legacy Collection.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The Legacy Collection update links to a free 2K Account to unlock the Striking Gold Weapon Skins Pack; opting in to newsletters and marketing adds six more weapon skins.",
+      "source_id": "s2",
+      "source_url": "https://www.take2games.com/ir/news/new-era-bioshock-begins-now",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "Take-Two release on optional rewards.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Legacy Collection is rated M for Mature by the ESRB; the remake and BioShock Memento Mori are not yet rated.",
+      "source_id": "s2",
+      "source_url": "https://www.take2games.com/ir/news/new-era-bioshock-begins-now",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "Take-Two release.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Variety reports the announcements came from BioShock franchise chief Rod Fergusson during The Game Awards, and that they are Take-Two's first big slate announcement since the launch of Grand Theft Auto VI last month.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/gaming/news/bioshock-4-teaser-title-original-game-remake-2028-1236971419/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety, Dec 10 2026.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

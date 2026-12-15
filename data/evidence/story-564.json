@@ -1,0 +1,301 @@
+{
+  "packet_id": "story-564",
+  "story_id": 564,
+  "parent_event_id": null,
+  "story_ids": [
+    564
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-15T07:02:42+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 564,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun",
+      "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
+      "published_at": "2026-12-14T21:49:12+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-15T07:02:53+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 564,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+      "title": "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
+      "published_at": "2026-12-14T22:00:13+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-15T07:02:53+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 564,
+      "publisher": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ21yT29oNGtueFJLQllwWERfWnc5cVlwaEQtU1dRMFktX3Q3QjF2RVVTVXU5dVQ1U0w3dW55WkR6SERrSmhaYUx4ajFDbEtDLXJsTlBFaEtNbkE4dFdYUFNiUnhqeGhwRGdHZnZEclBuZTRaWDBOQmpqcFdHUXM2X1A5UzlMR1VVQm1pa25sZWw5dmR0UHBQTkhsMl9wZ0tzMkE?oc=5",
+      "title": "Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process",
+      "published_at": "2026-12-15T00:17:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 564,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+      "published_at": "2026-12-15T00:17:02+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-15T07:02:53+00:00",
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 564,
+      "publisher": "Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmQxTjVNYVl5QWZ0U0NlWEJCeFpKcWU2RDJEU0hWaTFJSVYycXhEeXZjNUlUSUgtMmh2UC1ZUU9tMzdNSDZQSDRIVGZuYTM1TWcyZ09zZ1hJbjV5aXZYY1hDRldSdzN6Uk9QNTZRSjJDVXVQaDVkeGlnYWhJSWVKV1FZS2NKeU9lMTFudUhGc0s5NjVhMnB4bUtIQ0RvZzlXWEo2alNPYm1UVzdDajI0aGVfMVU?oc=5",
+      "title": "Epic Games COO says generative AI could have made GTA 6 map in months",
+      "published_at": "2026-12-14T22:47:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 564,
+      "publisher": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11S0ZxRnhFRXhHSW9ocS1pd0wtTVMyUFl4d0ZpdmhUV3hnM1VkN3BER0tLalVDSWZLSVpGa3AyaVRpQ2o2TGdkVFpKNXdfWHZRenBmendoU1daVTJqMUVDTWdaVU13dXp2UU94MkFRN3M4YVZTbVE?oc=5",
+      "title": "Epic Games COO Says AI Could Build a GTA 6-Scale Game in Months, Drawing Industry Pushback",
+      "published_at": "2026-12-15T00:35:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s7",
+      "story_id": 564,
+      "publisher": "Beebom",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOGM3MVhPcm5qbFhSaUl0UG9ZVk5IaXBad0xoTmdLZ1VKenk4YmV1RjB1RGFnSmpESWg1WHFwRWVBQ2FUeWJ3N3RpZm0wTFNrV2dQeG9ESGhqXzIwa2M2eEN2bXRqT1pkbUI40gFwQVVfeXFMTU15a3Z4Q0ZtMF9DeTFEVURmbjhRcmhuSE9nYnZsWTBaZnhlSDdhN3NzclNjNkw3UDdST2tKWElRNG0wdm1UUXdxVzkybkx3NjRTYV9DLWNscmZzTjh0WVlXR2hkQkwtbjE2RjloYjVBag?oc=5",
+      "title": "Tim Sweeney Backs Epic COO’s Claims AI Could Make GTA 6-Scale Game in Months: “It’s True”",
+      "published_at": "2026-12-15T05:36:24+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun",
+      "source_date": "2026-12-14T21:49:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GPT 6.3 Astra was a \"turning point,\" exec says",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+      "source_date": "2026-12-14T22:00:13+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Fortnite company leadership’s AI psychosis continues",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ21yT29oNGtueFJLQllwWERfWnc5cVlwaEQtU1dRMFktX3Q3QjF2RVVTVXU5dVQ1U0w3dW55WkR6SERrSmhaYUx4ajFDbEtDLXJsTlBFaEtNbkE4dFdYUFNiUnhqeGhwRGdHZnZEclBuZTRaWDBOQmpqcFdHUXM2X1A5UzlMR1VVQm1pa25sZWw5dmR0UHBQTkhsMl9wZ0tzMkE?oc=5",
+      "source_date": "2026-12-15T00:17:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process IGN",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source_date": "2026-12-15T00:17:02+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Notebookcheck published a piece headlined: Epic Games COO says generative AI could have made GTA 6 map in months",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmQxTjVNYVl5QWZ0U0NlWEJCeFpKcWU2RDJEU0hWaTFJSVYycXhEeXZjNUlUSUgtMmh2UC1ZUU9tMzdNSDZQSDRIVGZuYTM1TWcyZ09zZ1hJbjV5aXZYY1hDRldSdzN6Uk9QNTZRSjJDVXVQaDVkeGlnYWhJSWVKV1FZS2NKeU9lMTFudUhGc0s5NjVhMnB4bUtIQ0RvZzlXWEo2alNPYm1UVzdDajI0aGVfMVU?oc=5",
+      "source_date": "2026-12-14T22:47:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Epic Games COO says generative AI could have made GTA 6 map in months Notebookcheck",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "BigGo Finance published a piece headlined: Epic Games COO Says AI Could Build a GTA 6-Scale Game in Months, Drawing Industry Pushback",
+      "source_id": "s6",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11S0ZxRnhFRXhHSW9ocS1pd0wtTVMyUFl4d0ZpdmhUV3hnM1VkN3BER0tLalVDSWZLSVpGa3AyaVRpQ2o2TGdkVFpKNXdfWHZRenBmendoU1daVTJqMUVDTWdaVU13dXp2UU94MkFRN3M4YVZTbVE?oc=5",
+      "source_date": "2026-12-15T00:35:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Epic Games COO Says AI Could Build a GTA 6-Scale Game in Months, Drawing Industry Pushback BigGo Finance",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "headline",
+      "claim": "Beebom published a piece headlined: Tim Sweeney Backs Epic COO’s Claims AI Could Make GTA 6-Scale Game in Months: “It’s True”",
+      "source_id": "s7",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOGM3MVhPcm5qbFhSaUl0UG9ZVk5IaXBad0xoTmdLZ1VKenk4YmV1RjB1RGFnSmpESWg1WHFwRWVBQ2FUeWJ3N3RpZm0wTFNrV2dQeG9ESGhqXzIwa2M2eEN2bXRqT1pkbUI40gFwQVVfeXFMTU15a3Z4Q0ZtMF9DeTFEVURmbjhRcmhuSE9nYnZsWTBaZnhlSDdhN3NzclNjNkw3UDdST2tKWElRNG0wdm1UUXdxVzkybkx3NjRTYV9DLWNscmZzTjh0WVlXR2hkQkwtbjE2RjloYjVBag?oc=5",
+      "source_date": "2026-12-15T05:36:24+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Tim Sweeney Backs Epic COO’s Claims AI Could Make GTA 6-Scale Game in Months: “It’s True” Beebom",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Epic Games COO Daniel Vogel said in a thread on X that OpenAI's recently released GPT 6.3 Astra model marked a 'turning point in how 3D content is made'.",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun",
+      "source_date": "2026-12-14T21:49:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ reports Vogel's thread.",
+      "quote": "turning point in how 3D content is made"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Replying to a user who speculated that Astra could produce a comparable game to GTA 6 in as little as two years, Vogel wrote that GTA is 'a masterpiece of decomposable features, but none of them are out of reach of AI.'",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun",
+      "source_date": "2026-12-14T21:49:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ and IGN quote the reply.",
+      "quote": "GTA is a masterpiece of decomposable features, but none of them are out of reach of AI."
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Vogel said such a project would probably start in February or March and ship a few months later, and that human validation of fun is probably the only thing requiring a meaningful number of people.",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source_date": "2026-12-15T00:17:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quotes Vogel's timeline.",
+      "quote": "You’d probably want to start in February or March and then ship a few months later"
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Vogel argued that the mechanical aspects of building the game (world scale, content, interactions, systems) would be straightforward and fast in that timeframe.",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source_date": "2026-12-15T00:17:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quote of Vogel's follow-up.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Game developer David Goldfarb replied that the features are not out of AI's reach, but that making them into a coherent masterpiece like GTA 6 is.",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source_date": "2026-12-15T00:17:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "GTA 6 took Rockstar about eight years of full production, per GamesRadar+, and the game credits roughly 5,000 people.",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun",
+      "source_date": "2026-12-14T21:49:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Take-Two CEO Strauss Zelnick said earlier this year that the idea of pushing a button to generate and market a hit is a 'laughable notion'.",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source_date": "2026-12-15T00:17:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN and GamesRadar+ quote Zelnick.",
+      "quote": "It’s a laughable notion"
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "Lucia actor Manni L. Perez used her Game Awards best-performance acceptance speech to credit Rockstar's 5,000-plus employees, saying the game came from 'Not just systems, not just AI, but people.'",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source_date": "2026-12-15T00:17:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quotes the speech.",
+      "quote": "Not just systems, not just AI, but people."
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Asked about the moat for a company in such a future, Vogel said moats would be 'distribution, audience, IP, taste, and velocity'.",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun",
+      "source_date": "2026-12-14T21:49:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+.",
+      "quote": "distribution, audience, IP, taste, and velocity"
+    },
+    {
+      "id": "c17",
+      "kind": "fact",
+      "claim": "IGN reports that Epic CEO Tim Sweeney has been a vocal AI advocate and that the Epic Games Launcher was recently revamped through AI-assisted 'vibecoding'.",
+      "source_id": "s4",
+      "source_url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source_date": "2026-12-15T00:17:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN background.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
