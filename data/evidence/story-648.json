@@ -1,0 +1,186 @@
+{
+  "packet_id": "story-648",
+  "story_id": 648,
+  "parent_event_id": null,
+  "story_ids": [
+    648
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-16T07:01:38+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 648,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score",
+      "title": "Avengers: Doomsday Reviews Are Officially In",
+      "published_at": "2026-12-15T23:29:56+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:04:20+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 648,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
+      "title": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
+      "published_at": "2026-12-16T02:07:37+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:04:20+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: Avengers: Doomsday Reviews Are Officially In",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score",
+      "source_date": "2026-12-15T23:29:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Avengers: Doomsday reviews are live and it's looking like a disastrous revival for Marvel Studios, with a series-low Rotten Tomatoes score.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: ‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
+      "source_date": "2026-12-16T02:07:37+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Critics are divided over the latest Marvel film releasing in theaters Friday, which brings together the Avengers, Fantastic Four, X-Men and more to face Robert Downey Jr.'s Doctor Doom.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "As of Tuesday 15 December, Polygon reports Avengers: Doomsday holds 49% on Rotten Tomatoes from more than 40 reviews, making it the lowest-rated Avengers film.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score",
+      "source_date": "2026-12-15T23:29:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: 49% score on Rotten Tomatoes based on more than 40 reviews; lowest-rated Avengers film to date.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Polygon reports a Metascore of 42 on Metacritic from more than 30 reviews, classed Mixed or Average, below Age of Ultron.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score",
+      "source_date": "2026-12-15T23:29:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: Metacritic Metascore 42 from more than 30 critics, Mixed or Average, well below Age of Ultron.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Polygon says it called the film frustrating and argued it feels like half of a story.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score",
+      "source_date": "2026-12-15T23:29:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon's review called it 'frustrating' and argued it 'feels like half of a story.'",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Slant's Jake Cole and IndieWire's David Ehrlich (who gave it an F+) were among the harshest critics, per Polygon; USA Today's Brian Truitt and the AP's Mark Kennedy were kinder.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score",
+      "source_date": "2026-12-15T23:29:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon lists Slant's Jake Cole and IndieWire's David Ehrlich F+ among the harshest; USA Today's Brian Truitt and AP's Mark Kennedy kinder.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "For comparison Polygon cites The Avengers at 91% and Age of Ultron at 75% on Rotten Tomatoes.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score",
+      "source_date": "2026-12-15T23:29:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: The Avengers 91% on Rotten Tomatoes; Age of Ultron 75%.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Hollywood Reporter says the embargo lifted after Monday's world premiere at the Intuit Dome and that the film sat at 51% on Rotten Tomatoes, with reviews largely negative.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
+      "source_date": "2026-12-16T02:07:37+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: after world premiere at Intuit Dome Monday, embargo lifted; largely negative reviews, currently 51 percent critics score on Rotten Tomatoes.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Doomsday opens in theaters 18 December, the same day as Dune: Part Three, dubbed 'Dunesday', and is directed by Joe and Anthony Russo.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
+      "source_date": "2026-12-16T02:07:37+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: debuts in theaters Dec. 18 alongside Dune: Part Three, dubbed Dunesday; directed by Joe and Anthony Russo.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "THR describes the plot as heroes from three collapsing universes, the Avengers, Fantastic Four and X-Men, forced to stop Doom, arriving seven years after Endgame.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
+      "source_date": "2026-12-16T02:07:37+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: follows heroes from three collapsing universes — Avengers, Fantastic Four, X-Men — forced to stop Doom; seven years after Endgame.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Critics quoted by THR praised Robert Downey Jr.'s performance as Doctor Doom (USA Today, Rolling Stone, IGN, The Direct) while criticising a crowded cast and rushed storytelling (THR, NYT, Empire, IGN).",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
+      "source_date": "2026-12-16T02:07:37+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR roundup: USA Today, Rolling Stone, IGN and The Direct praise Downey's Doom; THR, NYT, Empire, IGN say too many characters/too busy.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Empire says it is not the weakest Avengers film but does not reach the heights of Infinity War, and that Secret Wars is due next year.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
+      "source_date": "2026-12-16T02:07:37+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Empire quoted by THR: not the weakest Avengers film (Age of Ultron), neither reaches Infinity War heights; Secret Wars due next year.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Polygon reports a 49% Rotten Tomatoes score and The Hollywood Reporter 51%; the score moved as reviews came in.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

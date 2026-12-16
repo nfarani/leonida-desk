@@ -1,0 +1,216 @@
+{
+  "packet_id": "story-349",
+  "story_id": 349,
+  "parent_event_id": null,
+  "story_ids": [
+    349
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-16T07:01:37+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 349,
+      "publisher": "Eurogamer",
+      "url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "published_at": "2026-12-15T11:07:40+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:01:52+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 349,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/final-fantasy/final-fantasy-7-remake-trilogy-was-so-risky-that-it-sends-shivers-down-my-spine-lead-says-but-he-wouldnt-change-the-jrpgs-3-part-split-we-would-have-had-to-cut-too-much",
+      "title": "Final Fantasy 7 Remake trilogy was so risky that it \"sends shivers down my spine,\" lead says",
+      "published_at": "2026-12-15T15:12:46+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 349,
+      "publisher": "Rock Paper Shotgun",
+      "url": "https://rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+      "title": "Final Fantasy VII: Revelation wants a whopping 250GB of SSD space, which sucks when these Shinra-esque corps are making memory so expensive",
+      "published_at": "2026-12-15T17:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:01:52+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Eurogamer published a piece headlined: Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - the final specs have been released. And, like a meteor making contact with the earth",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Final Fantasy 7 Remake trilogy was so risky that it \"sends shivers down my spine,\" lead says",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/final-fantasy/final-fantasy-7-remake-trilogy-was-so-risky-that-it-sends-shivers-down-my-spine-lead-says-but-he-wouldnt-change-the-jrpgs-3-part-split-we-would-have-had-to-cut-too-much",
+      "source_date": "2026-12-15T15:12:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "\"If I could go back with everything I know today, I would stick with three instalments,\" said Naoki Hamaguchi",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Rock Paper Shotgun published a piece headlined: Final Fantasy VII: Revelation wants a whopping 250GB of SSD space, which sucks when these Shinra-esque corps are making memory so expensive",
+      "source_id": "s3",
+      "source_url": "https://rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+      "source_date": "2026-12-15T17:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "You don't need me to tell you that the Final Fantasy VII remake series comprises some big games , both in regards to their scope — who knew you could make an entire game just out of Midgar? — and their file size. FF7 Remake came in at 94GB, which was certainly hefty for a game in 2020, but not fully unreasonable. Rebirth , meanwhile, required 155GB of free space, which was starting to push it, and",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Final Fantasy 7 Revelation is due 8 April 2027 on Xbox Series X/S, PS5, PC and Nintendo Switch 2.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer says the game is due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC and Nintendo Switch 2.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The official Final Fantasy 7 account published the PC specs, which say the game needs 250GB or more of SSD space.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer cites a tweet from the official FF7 account with Minimum, Recommended and Ultra specs, and says players must reserve '250GB or more' on an SSD.",
+      "quote": "250GB or more"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Eurogamer notes the specs are for PC only; file sizes often differ by platform, though they are usually close. Rebirth is roughly 170GB on Xbox, 150GB on PS5 and 155GB on PC; the Switch 2 version is 102GB.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer: specs are PC only, sizes vary by platform; gives Rebirth sizes and the Switch 2 size of 102GB.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Eurogamer puts GTA 6 at roughly 212GB on console and says there is no formal PC version to compare.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer says GTA 6 is roughly 212GB on console and that a like-for-like PC comparison is not fair as GTA 6 is not yet on PC.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Installing the whole Remake trilogy would take between 450GB and 500GB, per Eurogamer.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer: downloading the entire trilogy at once costs between 450-500GB.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "60fps/4K at High settings requires an RX 7900 XTX or RTX 5070 Ti, according to Square Enix as quoted by Eurogamer.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer: 60fps/4K performance at High settings requires an RX 7900 XTX or RTX 5070 Ti.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Revelation will get two post-launch DLC packages similar in size to Remake's Intermission, which dig into Vincent and Sephiroth, per director Naoki Hamaguchi; he would not say whether they are set in the past or present.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer quotes Hamaguchi on two bonus DLC packages similar in size to Intermission, about Vincent and Sephiroth.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Rock Paper Shotgun gives earlier install sizes: FF7 Remake 94GB and Rebirth 155GB.",
+      "source_id": "s3",
+      "source_url": "https://rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+      "source_date": "2026-12-15T17:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "RPS: Remake came in at 94GB, Rebirth required 155GB.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "RPS lists recommended hardware of an RX 7600 XT or RTX 3060 for Medium settings at 60fps/1080p.",
+      "source_id": "s3",
+      "source_url": "https://rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+      "source_date": "2026-12-15T17:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "RPS: recommended hardware for Medium at 60fps/1080p is an AMD Radeon RX 7600 XT or an RTX 3060.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "RPS argues 250GB is a lot for a typical 1TB SSD and notes the wider memory-price crisis; it puts the trilogy at around 500GB in total.",
+      "source_id": "s3",
+      "source_url": "https://rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+      "source_date": "2026-12-15T17:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "RPS opinion: most people have about 1TB SSD space; trilogy around 500GB; memory crisis context.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Eurogamer's writer wagers optimisation quirks may play a part in the size, and notes Square Enix has previous form on this.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source_date": "2026-12-15T11:07:40+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer: 'I'd also wager there's some optimisation quirkyness going on here - and it's not like Square Enix hasn't got previous when it comes to this.'",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

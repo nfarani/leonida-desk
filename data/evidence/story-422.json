@@ -1,0 +1,223 @@
+{
+  "packet_id": "story-422",
+  "story_id": 422,
+  "parent_event_id": null,
+  "story_ids": [
+    422
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-16T07:01:38+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 422,
+      "publisher": "The Verge (entertainment)",
+      "url": "https://theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "published_at": "2026-12-15T14:18:38+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:03:47+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 422,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog",
+      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "published_at": "2026-12-15T18:55:14+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:03:47+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 422,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/spotify-30-hour-audiobook-plus-add-on-3746908",
+      "title": "Spotify expands Audiobook Plus monthly limits with new 30-hour add-on",
+      "published_at": "2026-12-15T21:02:45+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 422,
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans",
+      "title": "Spotify expands Audiobooks+ with unlimited listening catalog, new plans",
+      "published_at": "2026-12-15T21:50:11+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:03:47+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Verge (entertainment) published a piece headlined: Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "source_date": "2026-12-15T14:18:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today, Spotify is introducing a new Audiobooks Plus add-on that includes an additional 30 hours each month, giving […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog",
+      "source_date": "2026-12-15T18:55:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Spotify expands Audiobook Plus monthly limits with new 30-hour add-on",
+      "source_id": "s3",
+      "source_url": "https://androidauthority.com/spotify-30-hour-audiobook-plus-add-on-3746908",
+      "source_date": "2026-12-15T21:02:45+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Spotify Premium users can now unlock up to 45 hours of audiobook time.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "9to5Mac published a piece headlined: Spotify expands Audiobooks+ with unlimited listening catalog, new plans",
+      "source_id": "s4",
+      "source_url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans",
+      "source_date": "2026-12-15T21:50:11+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "After expanding access to audiobooks to 180 markets a few weeks ago, Spotify today announced a series of updates to its Audiobooks+ add-on, including new subscription options and a catalog of 10,000 titles available without listening limits. Here are the details. more…",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Spotify announced a new 30-hour Audiobooks+ add-on; with Premium's 15 hours it gives up to 45 hours of audiobook listening a month.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog",
+      "source_date": "2026-12-15T18:55:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: new plan allows an additional 30 hours; combined with Premium means 45 hours in a month.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The 30-hour plan is rolling out in the US, UK, Canada, Germany and France at $19.99, £13.99, CA$23.99 and €14.99 (Germany and France) a month.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog",
+      "source_date": "2026-12-15T18:55:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: rolling out in the U.S., U.K., Canada, Germany, and France; U.S. $19.99/month; £13.99 UK, CA$23.99 Canada, €14.99 Germany and France.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The existing Audiobooks+ plan, introduced last year, costs $11.99 a month in the US and adds 15 hours.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog",
+      "source_date": "2026-12-15T18:55:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: last year the company added an optional $11.99-per-month Audiobooks+ plan adding 15 more hours.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Audiobooks+ subscribers also get a catalog of 10,000 titles that don't count toward listening hours, out of more than 800,000 audiobooks; it includes books such as Fourth Wing and A Court of Thorns and Roses.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog",
+      "source_date": "2026-12-15T18:55:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: catalog of 10,000 titles not counting toward hours, small sliver of 800,000-plus total titles; includes Fourth Wing, A Court of Thorns and Roses.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The Unlimited Listening Catalog is available in the US, UK, Canada, Australia and New Zealand.",
+      "source_id": "s4",
+      "source_url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans",
+      "source_date": "2026-12-15T21:50:11+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac: Unlimited Listening Catalog available in the U.S., U.K., Canada, Australia, and New Zealand.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Audiobooks+ for Family gives each family-plan member their own allowance, brings audiobooks to kids for the first time, and is available in New Zealand, Australia, Ireland and Austria; kids get a curated age-appropriate selection with parental approval to request others.",
+      "source_id": "s4",
+      "source_url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans",
+      "source_date": "2026-12-15T21:50:11+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac: Audiobooks+ for Family, every member own allowance; younger listeners curated age-appropriate titles with option to request parental approval; available in NZ, Australia, Ireland, Austria.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Student discounts on Audiobooks+ are limited to Ireland, Austria, Finland and Belgium, per The Verge.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "source_date": "2026-12-15T14:18:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: students can get the add-on at a student-friendly price, limited to Ireland, Austria, Finland, and Belgium.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The Verge notes Premium subscribers in France and Germany get only 12 hours, so the add-on takes them to 42.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "source_date": "2026-12-15T14:18:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge correction: Premium subscribers in France and Germany only get 12 hours, total with new add-on 42.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Spotify did not include pricing in its announcement and availability varies by market, per 9to5Mac.",
+      "source_id": "s4",
+      "source_url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans",
+      "source_date": "2026-12-15T21:50:11+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac: Spotify didn't include pricing details in its announcement; availability varies by market.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "The Verge says the 30-hour add-on is for Premium subscribers in English-language markets; TechCrunch and 9to5Mac list the US, UK, Canada, Germany and France.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

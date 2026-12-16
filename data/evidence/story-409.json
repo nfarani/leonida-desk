@@ -1,0 +1,242 @@
+{
+  "packet_id": "story-409",
+  "story_id": 409,
+  "parent_event_id": null,
+  "story_ids": [
+    409
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-16T07:01:37+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 409,
+      "publisher": "VGC",
+      "url": "https://videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
+      "title": "A new Nintendo Direct focused on Metroid Ravenous is coming early next month",
+      "published_at": "2026-12-15T13:53:49+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:02:29+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 409,
+      "publisher": "GameSpot",
+      "url": "https://gamespot.com/articles/metroid-ravenous-direct-announced-for-early-january",
+      "title": "Metroid Ravenous Direct Announced For Early January",
+      "published_at": "2026-12-15T13:56:02+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 409,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/metroid/first-nintendo-direct-of-2027-confirmed-metroid-ravenous-gets-a-show-all-to-itself",
+      "title": "First Nintendo Direct of 2027 confirmed: Metroid Ravenous gets a show all to itself",
+      "published_at": "2026-12-15T14:17:19+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:02:29+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 409,
+      "publisher": "Nintendo Life",
+      "url": "https://nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch",
+      "title": "Metroid Ravenous Nintendo Direct January 2027",
+      "published_at": "2026-12-15T13:52:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-16T07:02:29+00:00",
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 409,
+      "publisher": "Gematsu",
+      "url": "https://gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027",
+      "title": "Metroid Ravenous Direct set for January 7, 2027",
+      "published_at": "2026-12-15T14:03:01+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "VGC published a piece headlined: A new Nintendo Direct focused on Metroid Ravenous is coming early next month",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
+      "source_date": "2026-12-15T13:53:49+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Metroid Ravenous Direct will last around 15 minutes",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "GameSpot published a piece headlined: Metroid Ravenous Direct Announced For Early January",
+      "source_id": "s2",
+      "source_url": "https://gamespot.com/articles/metroid-ravenous-direct-announced-for-early-january",
+      "source_date": "2026-12-15T13:56:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "It looks like the first gaming broadcast of 2027 has a date, as Nintendo has confirmed a Metroid Ravenous Direct for January 7. Kicking off at 6 AM PT / 9 AM ET , this new look at the upcoming Metroid will run for around 15 minutes. First revealed during the September Nintendo Direct , Metroid Ravenous is the first new 2D entry in the series in over five years. A Switch 2 exclusive, Ravenous has a",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: First Nintendo Direct of 2027 confirmed: Metroid Ravenous gets a show all to itself",
+      "source_id": "s3",
+      "source_url": "https://gamesradar.com/games/metroid/first-nintendo-direct-of-2027-confirmed-metroid-ravenous-gets-a-show-all-to-itself",
+      "source_date": "2026-12-15T14:17:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Metroid Ravenous Direct airs on January 7",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Nintendo Life published a piece headlined: Metroid Ravenous Nintendo Direct January 2027",
+      "source_id": "s4",
+      "source_url": "https://nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch",
+      "source_date": "2026-12-15T13:52:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Ravenous for info? That's right, the next game-specific Direct is right around the corner. Nintendo is treating Metroid Ravenous to a Direct show all of its own, and below, we have all the info you need to make the most of the showcase. Read the full article on nintendolife.com",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Gematsu published a piece headlined: Metroid Ravenous Direct set for January 7, 2027",
+      "source_id": "s5",
+      "source_url": "https://gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027",
+      "source_date": "2026-12-15T14:03:01+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo will host a Metroid Ravenous Direct on January 7, 2027 at 6:00 a.m. PT / …",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Nintendo has announced a Metroid Ravenous Direct for 7 January at 6am PT / 9am ET / 2pm GMT.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
+      "source_date": "2026-12-15T13:53:49+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: The Metroid Ravenous Direct will take place on January 7, at 6am PT / 9am ET / 2pm GMT.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Nintendo says the presentation will last around 15 minutes and focus solely on Metroid Ravenous.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
+      "source_date": "2026-12-15T13:53:49+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: According to Nintendo, the presentation will last around 15 minutes and focus solely on Metroid Ravenous.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Metroid Ravenous was announced in September as a side-scrolling Metroidvania for Switch 2, releasing 28 January; the first trailer suggested Samus must 'feed on' enemies to survive.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
+      "source_date": "2026-12-15T13:53:49+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: announced back in September, new side-scrolling Metroidvania for Switch 2, released January 28; trailer showed Samus having to ingest enemies, saying she has to 'feed on' them.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Two Metroid amiibo (Samus and a Chozo Statue) launch with the game on 28 January; a third, Samus in a Metroid Suit, comes in a Special Edition with a SteelBook and the game.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
+      "source_date": "2026-12-15T13:53:49+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: two amiibo on Jan 28 featuring Samus and a Chozo Statue; third amiibo as part of a Special Edition with a SteelBook and copy of the game.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Ravenous is developed by MercurySteam, the studio behind 2021's Metroid Dread.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
+      "source_date": "2026-12-15T13:53:49+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: Ravenous is being developed by MercurySteam, the studio behind 2021's Metroid Dread.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "GamesRadar says Ravenous' announcement sent Metroid Dread up the eShop charts, with physical copies selling north of $100 after the news.",
+      "source_id": "s3",
+      "source_url": "https://gamesradar.com/games/metroid/first-nintendo-direct-of-2027-confirmed-metroid-ravenous-gets-a-show-all-to-itself",
+      "source_date": "2026-12-15T14:17:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: Ravenous' announcement saw 2021's Dread surge up the eShop charts, with physical copies of the game selling north of $100 following the news.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "GamesRadar lists Ravenous as Nintendo's first big release of 2027, followed by Kirby and the World Beyond in March, with FromSoftware's The Duskbloods the same month.",
+      "source_id": "s3",
+      "source_url": "https://gamesradar.com/games/metroid/first-nintendo-direct-of-2027-confirmed-metroid-ravenous-gets-a-show-all-to-itself",
+      "source_date": "2026-12-15T14:17:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: Metroid Ravenous is Nintendo's first big release of 2027, followed by Kirby and the World Beyond in March; The Duskbloods arrives the same month.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Nintendo Life says the Direct will be on Nintendo's YouTube channel and the Nintendo Today! app, and that game-specific Directs usually run 15-20 minutes.",
+      "source_id": "s4",
+      "source_url": "https://nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch",
+      "source_date": "2026-12-15T13:52:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: watch via Nintendo's official YouTube channel or the Nintendo Today! app; most game-specific Directs run around 15-20 minutes.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Nintendo has not said what the Direct will show; Nintendo Life expects a gameplay focus.",
+      "source_id": "s4",
+      "source_url": "https://nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch",
+      "source_date": "2026-12-15T13:52:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: 'Your guess is as good as ours!'; assumes it will be very gameplay-focused.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
