@@ -1,0 +1,150 @@
+{
+  "packet_id": "story-488",
+  "story_id": 488,
+  "parent_event_id": null,
+  "story_ids": [
+    488
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-17T07:07:27+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 488,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out",
+      "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+      "published_at": "2026-12-16T16:30:39+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:08:14+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 488,
+      "publisher": "destroy all fanboys!",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUx3WGg4ZzdXZkpVTmhMcjByTFlxVlNxWDlTTU1YXzFsLTBNdTRtaFJjZC1XU3AzNVhOV05FMUdwTzd4SjU2dmJ4V0kxTzNJN0paQS1pWWFaajd0dUg1a3hzOTZybkNJYzFkQXZacVJKMVp6N0hPMHVrN3A5N21vOGV3S00?oc=5",
+      "title": "Anthony Mackie Had GTA 6 Months Before Release",
+      "published_at": "2026-12-16T17:55:33+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 488,
+      "publisher": "Game Rant",
+      "url": "https://gamerant.com/anthony-mackie-played-gta-6-before-release/",
+      "title": "Avengers: Doomsday Star Anthony Mackie Says He Played GTA 6 Months Before Release",
+      "published_at": "2026-12-17",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:08:14+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out",
+      "source_date": "2026-12-16T16:30:39+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "\"It's a great game. I enjoyed it.\"",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "destroy all fanboys! published a piece headlined: Anthony Mackie Had GTA 6 Months Before Release",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUx3WGg4ZzdXZkpVTmhMcjByTFlxVlNxWDlTTU1YXzFsLTBNdTRtaFJjZC1XU3AzNVhOV05FMUdwTzd4SjU2dmJ4V0kxTzNJN0paQS1pWWFaajd0dUg1a3hzOTZybkNJYzFkQXZacVJKMVp6N0hPMHVrN3A5N21vOGV3S00?oc=5",
+      "source_date": "2026-12-16T17:55:33+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Anthony Mackie Had GTA 6 Months Before Release destroy all fanboys!",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "In an interview with IGN during the Avengers: Doomsday press tour, actor Anthony Mackie said he had GTA 6 months before its release.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out",
+      "source_date": "2026-12-16T16:30:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer quotes Mackie: he co-produces a show on Peacock with Sony and 'got it like months before it came out'.",
+      "quote": "It's a great game. I enjoyed it. I got it like months before it came out."
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Mackie said Asad Qizilbash, head of PlayStation Productions and head of product at PlayStation, got him an early copy and also gave him a PlayStation and controllers with graphics on it.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out",
+      "source_date": "2026-12-16T16:30:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer paraphrase of Mackie's explanation, with the quoted phrases 'gave me a PlayStation' and 'controllers with graphics on it'.",
+      "quote": "controllers with graphics on it"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "PC Gamer assumes Mackie means a PS5 Pro and the limited edition GTA 6 DualSense controller; this is the outlet's assumption, not something Mackie specified.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out",
+      "source_date": "2026-12-16T16:30:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: 'I assume Mackie is talking about getting a PS5 Pro and the limited edition GTA 6 DualSense wireless controller here.'",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Game Rant reports Mackie said he got the chance because he co-produces the Twisted Metal show with Sony, and that his co-star Simu Liu, present at the interview, said he had not yet been able to play the game because of the press tour.",
+      "source_id": "s3",
+      "source_url": "https://gamerant.com/anthony-mackie-played-gta-6-before-release/",
+      "source_date": "2026-12-17",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Game Rant article, 17 Dec 2026.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Game Rant speculates Mackie likely received an earlier build of the game; this is the outlet's inference and neither Mackie nor Rockstar has said which version he played.",
+      "source_id": "s3",
+      "source_url": "https://gamerant.com/anthony-mackie-played-gta-6-before-release/",
+      "source_date": "2026-12-17",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Game Rant: 'It's likely that he received an earlier build of the game'.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Game Rant's page lists GTA 6 as released November 19, 2026 with an OpenCritic top critic average of 98.",
+      "source_id": "s3",
+      "source_url": "https://gamerant.com/anthony-mackie-played-gta-6-before-release/",
+      "source_date": "2026-12-17",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Game Rant page data box.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

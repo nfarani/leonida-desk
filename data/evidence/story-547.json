@@ -1,0 +1,266 @@
+{
+  "packet_id": "story-547",
+  "story_id": 547,
+  "parent_event_id": null,
+  "story_ids": [
+    547
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": "BREAKING",
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-17T07:06:54+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 547,
+      "publisher": "Eurogamer",
+      "url": "https://eurogamer.net/marathon-free-starter-edition-reveal",
+      "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+      "published_at": "2026-12-16T18:56:30+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:07:09+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 547,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027",
+      "title": "Marathon is getting a free 'Starter Edition' in early 2027",
+      "published_at": "2026-12-16T20:25:45+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:07:09+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 547,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition",
+      "title": "As Bungie tries to get Marathon back on track, the FPS is getting a Free Starter Edition",
+      "published_at": "2026-12-16T20:51:08+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 547,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
+      "title": "Marathon Is Getting A Free Starter Edition For Its One-Year Anniversary",
+      "published_at": "2026-12-16T21:00:09+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:07:09+00:00",
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 547,
+      "publisher": "Gematsu",
+      "url": "https://gematsu.com/2026/12/marathon-free-starter-edition-announced",
+      "title": "Marathon ‘Free Starter Edition’ announced",
+      "published_at": "2026-12-16T18:35:18+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 547,
+      "publisher": "PlayStation LifeStyle",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWVnMkotQ2Q4eWp1clJTN0YwMWVnVlo1enhYdm1VcnlLUUE0UzNSODl3RHpZaS16V0xOV2w0eWhuX0VfM25zeURXSC1iTGpzWjBFdEVSOXpVaWo5cktCWi16bG12RTZ2VFlVZG5qQ0RqNm1rTnBjUUdOWG5GQmJMYndaUDhzb2xhaUJ5LXYxbWtCd9IBlwFBVV95cUxNWGdycUVCUW1BcmlzN21QMHlGcmRsdExjTUJTTU1hR0lpNzRIbXBJbVlKUVZiVEU3alBUMXQ4dFlzRmJGc2ZJVkI2ZTRNcS0zUGlCVkFhVjhrRkIwMURsVnVlMEJ3TlhPb1JVNTBINGRfVWlERTdJS0cyX0ZtaXBEa3Q0clJXcG8xLXJlcEF0TW5NYzR0eEhz?oc=5",
+      "title": "Acclaimed Sci-Fi PS5 Shooter to Get Free Starter Edition",
+      "published_at": "2026-12-16T22:06:45+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Eurogamer published a piece headlined: Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/marathon-free-starter-edition-reveal",
+      "source_date": "2026-12-16T18:56:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems like the best course of action. Read more",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: Marathon is getting a free 'Starter Edition' in early 2027",
+      "source_id": "s2",
+      "source_url": "https://pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027",
+      "source_date": "2026-12-16T20:25:45+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Marathon Starter Edition is slated to go live in March alongside the big Evolved update.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: As Bungie tries to get Marathon back on track, the FPS is getting a Free Starter Edition",
+      "source_id": "s3",
+      "source_url": "https://gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition",
+      "source_date": "2026-12-16T20:51:08+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Marathon F2P is coming in March alongside its Evolved update",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Marathon Is Getting A Free Starter Edition For Its One-Year Anniversary",
+      "source_id": "s4",
+      "source_url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
+      "source_date": "2026-12-16T21:00:09+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Bungie's extraction shooter will be free to try again soon",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Gematsu published a piece headlined: Marathon ‘Free Starter Edition’ announced",
+      "source_id": "s5",
+      "source_url": "https://gematsu.com/2026/12/marathon-free-starter-edition-announced",
+      "source_date": "2026-12-16T18:35:18+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s …",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "PlayStation LifeStyle published a piece headlined: Acclaimed Sci-Fi PS5 Shooter to Get Free Starter Edition",
+      "source_id": "s6",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWVnMkotQ2Q4eWp1clJTN0YwMWVnVlo1enhYdm1VcnlLUUE0UzNSODl3RHpZaS16V0xOV2w0eWhuX0VfM25zeURXSC1iTGpzWjBFdEVSOXpVaWo5cktCWi16bG12RTZ2VFlVZG5qQ0RqNm1rTnBjUUdOWG5GQmJMYndaUDhzb2xhaUJ5LXYxbWtCd9IBlwFBVV95cUxNWGdycUVCUW1BcmlzN21QMHlGcmRsdExjTUJTTU1hR0lpNzRIbXBJbVlKUVZiVEU3alBUMXQ4dFlzRmJGc2ZJVkI2ZTRNcS0zUGlCVkFhVjhrRkIwMURsVnVlMEJ3TlhPb1JVNTBINGRfVWlERTdJS0cyX0ZtaXBEa3Q0clJXcG8xLXJlcEF0TW5NYzR0eEhz?oc=5",
+      "source_date": "2026-12-16T22:06:45+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Acclaimed Sci-Fi PS5 Shooter to Get Free Starter Edition PlayStation LifeStyle",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Bungie announced on 16 December 2026 that a Free Starter Edition of Marathon will launch alongside the Evolved update in March 2027.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/marathon-free-starter-edition-reveal",
+      "source_date": "2026-12-16T18:56:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer quotes Bungie's blog post of 16 December saying a Free Starter Edition will launch alongside the Evolved update next March.",
+      "quote": "a Free Starter Edition will be launching alongside our Evolved update next March"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Bungie describes the edition as a free and easy entry point to join friends, get loot and try many of Marathon's offerings across Tau Ceti IV, with the option to upgrade to the full experience at any time.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/marathon-free-starter-edition-reveal",
+      "source_date": "2026-12-16T18:56:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Bungie statement quoted by Eurogamer.",
+      "quote": "This edition of the game will provide players with a free and easy entry point to join friends, get some loot"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Eurogamer reports certain features might be restricted in the Free Starter Edition, with more details on that and the Evolved world to come in the coming months.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/marathon-free-starter-edition-reveal",
+      "source_date": "2026-12-16T18:56:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer: it sounds like certain features might be restricted; Bungie will have more to share in the coming months.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "PC Gamer reports that for existing owners nothing changes, except they can invite and play with friends who do not own the game; there are no other details yet.",
+      "source_id": "s2",
+      "source_url": "https://pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027",
+      "source_date": "2026-12-16T20:25:45+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: if you already own Marathon, nothing changes except you can invite and play with friends who don't own it; no further details at this point.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The announcement came a day after an open play week offering free access ended, which PC Gamer says led to a significant uptick in players on Steam.",
+      "source_id": "s2",
+      "source_url": "https://pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027",
+      "source_date": "2026-12-16T20:25:45+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: announcement comes a day after the conclusion of an open play week that provided free access, leading to a significant uptick in Steam players.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Bungie said the March Evolved update will add a new zone for both Expedition and Extraction modes, with new events, enemies, Crew Objectives and a new Challenge Run, and that progression is being revamped.",
+      "source_id": "s2",
+      "source_url": "https://pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027",
+      "source_date": "2026-12-16T20:25:45+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer summarising Bungie's statement from the previous week.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "In September Bungie admitted Marathon did not reach as many players as it had hoped; the December Symbiosis update added a permanent PvE Expedition mode and a PvP Deathmatch test.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/marathon-free-starter-edition-reveal",
+      "source_date": "2026-12-16T18:56:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer background paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Kotaku compares the plan to Destiny 2's free version, where some missions and areas were locked behind the paid version and progress carried over on upgrade, and notes some players worry about cheaters in a free version.",
+      "source_id": "s4",
+      "source_url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
+      "source_date": "2026-12-16T21:00:09+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku draws the comparison to Destiny 2 and notes player concern about cheaters; says Bungie's solution remains to be seen.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "Bungie posted the announcement on X, per Kotaku, which calls it Marathon's second free week of the year.",
+      "source_id": "s4",
+      "source_url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
+      "source_date": "2026-12-16T21:00:09+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Marathon just wrapped up its second free week this year; the team posted on X.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

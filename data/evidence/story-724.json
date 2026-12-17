@@ -1,0 +1,183 @@
+{
+  "packet_id": "story-724",
+  "story_id": 724,
+  "parent_event_id": null,
+  "story_ids": [
+    724
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-17T07:09:37+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 724,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069",
+      "title": "Crunchyroll Reveals Title of Makoto Shinkai’s Next Anime Feature",
+      "published_at": "2026-12-17T05:24:44+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:09:50+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 724,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865",
+      "title": "Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’",
+      "published_at": "2026-12-17T05:30:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:09:50+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 724,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683",
+      "title": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
+      "published_at": "2026-12-17T06:59:20+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:09:50+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: Crunchyroll Reveals Title of Makoto Shinkai’s Next Anime Feature",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069",
+      "source_date": "2026-12-17T05:24:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The next film from the visionary filmmaker behind the blockbuster hits 'Your Name,' 'Weathering with You' and 'Suzume' debuts in 2027.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Deadline published a piece headlined: Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865",
+      "source_date": "2026-12-17T05:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Crunchyroll has revealed details of acclaimed Japanese filmmaker Makoto Shinkai’s next film, which has been titled Window Between Us. On Wednesday, the anime platform released the first teaser visual and announced the Japanese voice cast of the film, which premieres in Japanese theaters in 2027, marking Shinkai’s first movie since 2022’s Suzume. The film’s synopsis […]",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683",
+      "source_date": "2026-12-17T06:59:20+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Shinkai Makoto’s follow-up to “Suzume” is titled “Window Between Us,” and the Japanese animation filmmaker’s new feature will reach cinemas in 2027. Crunchyroll, Toho Co., CoMix Wave Films and Story Inc. revealed the title together with a teaser visual, a synopsis and the Japanese voice cast. Shinkai wrote and directed the film, his first feature […]",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Crunchyroll revealed that Makoto Shinkai's next anime feature film is titled Window Between Us, with a first-look teaser visual, official synopsis and the Japanese voice cast.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069",
+      "source_date": "2026-12-17T05:24:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Hollywood Reporter, Dec 16, 2026.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The film is written and directed by Shinkai, is his first since Suzume (2022), and will open in Japanese theaters in 2027; no exact date or North America and Europe dates have been disclosed.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069",
+      "source_date": "2026-12-17T05:24:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: hits Japanese theaters in 2027, exact release date not disclosed, nor international debut.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Kurumi Inagaki, 15, voices the lead role Inaho, chosen after an audition of approximately 1,400 participants.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069",
+      "source_date": "2026-12-17T05:24:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: selected after an audition process involving approximately 1,400 participants.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Variety says Crunchyroll, Toho, CoMix Wave Films and Story Inc. revealed the title together.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683",
+      "source_date": "2026-12-17T06:59:20+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: Crunchyroll, Toho Co., CoMix Wave Films and Story Inc. revealed the title together with a teaser visual, a synopsis and the Japanese voice cast.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Crunchyroll and Sony Pictures Entertainment will distribute the film worldwide excluding Asia except India; Toho distributes in Japan, Media Castle in South Korea, Aeon Beta in Vietnam and Kadokawa in Thailand and Indonesia.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069",
+      "source_date": "2026-12-17T05:24:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR distribution paragraph; Variety matches.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The official synopsis places the story in a place called Asia, 200 million kilometers from home, where Inaho lives alone with her father after losing her mother as a child, and music from an old radio awakens something in her and her friends.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865",
+      "source_date": "2026-12-17T05:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline synopsis.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "THR lists Shinkai's earlier hits as Your Name ($409 million), Weathering with You ($198 million) and Suzume ($319 million), among the highest-grossing anime and Japanese films of all time.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069",
+      "source_date": "2026-12-17T05:24:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: Your Name ($409 million), Suzume ($319 million) and Weathering With You ($198 million).",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Shinkai said in a statement the film has taken some time to finish.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069",
+      "source_date": "2026-12-17T05:24:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Shinkai statement quoted by THR.",
+      "quote": "The film has taken some time to finish"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

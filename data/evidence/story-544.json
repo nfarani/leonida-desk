@@ -1,0 +1,207 @@
+{
+  "packet_id": "story-544",
+  "story_id": 544,
+  "parent_event_id": null,
+  "story_ids": [
+    544
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-17T07:09:12+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 544,
+      "publisher": "The Verge (tech)",
+      "url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "published_at": "2026-12-16T18:30:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:09:25+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 544,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "published_at": "2026-12-16T20:38:07+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:09:25+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 544,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses",
+      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+      "published_at": "2026-12-16T20:46:19+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-17T07:09:25+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 544,
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade",
+      "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
+      "published_at": "2026-12-16T19:49:56+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Verge (tech) published a piece headlined: You can talk to Muse on Meta’s AI smart glasses now",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source_date": "2026-12-16T18:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: Muse arrives on Meta AI glasses in the US",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "source_date": "2026-12-16T20:38:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+      "source_id": "s3",
+      "source_url": "https://engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses",
+      "source_date": "2026-12-16T20:46:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "You'll have to choose between Meta's two AI assistants on the company's smartglasses.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "9to5Google published a piece headlined: Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
+      "source_id": "s4",
+      "source_url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade",
+      "source_date": "2026-12-16T19:49:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Muse has been a big hit for Meta, and the fuzzy little companion is now available on lots of different Ray-Ban and Oakley Meta glasses. more…",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Meta is rolling out Muse on its AI smart glasses in the US as a beta; users wake the glasses with the name they give their Muse.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source_date": "2026-12-16T18:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The Muse beta is available on Meta Glasses, Ray-Ban Meta (Gen 3), Ray-Ban Meta (Gen 2), Ray-Ban Meta Audio, Oakley Meta HSTN and Oakley Meta Vanguard.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source_date": "2026-12-16T18:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge lists the supported glasses.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Meta says the beta is starting with a focused set of experiences; some music integrations, Live AI, autocapture and navigation are not supported yet, and only one of Muse or Meta AI can be active at a time.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source_date": "2026-12-16T18:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: quotes Meta and says users switch between Muse and Meta AI in settings.",
+      "quote": "starting with a focused set of experiences"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "TechCrunch says Muse can continue conversations from users' other devices and connect to third-party services, and has access to the glasses' camera and microphone; users still need to unlock their phones for Muse to access sensitive information.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "source_date": "2026-12-16T20:38:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch, Dec 16, 2026.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "TechCrunch notes that Meta's smart glasses have been criticised as 'creepy' for making it easy to record strangers without consent.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "source_date": "2026-12-16T20:38:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: Meta's smart glasses have been called creepy by critics who fault them for making it too easy to surreptitiously record strangers.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Engadget says Muse use, in the app or on glasses, counts toward the same weekly allowance of free use before a Meta AI subscription is needed, and Meta lets people buy extra Muse tokens as a one-off purchase.",
+      "source_id": "s3",
+      "source_url": "https://engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses",
+      "source_date": "2026-12-16T20:46:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: all Muse use counts toward the same weekly allowance of free use; usage limits reset weekly; extra tokens can be bought.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Engadget reports Mark Zuckerberg has said the agent is central to Meta's plans to make more money from the glasses, because it could help sell AI subscriptions, and the company plans to monetise purchases made through the agent.",
+      "source_id": "s3",
+      "source_url": "https://engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses",
+      "source_date": "2026-12-16T20:46:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget text.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Engadget's writer said setup was bumpy: the app asked for an update that was not available at first.",
+      "source_id": "s3",
+      "source_url": "https://engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses",
+      "source_date": "2026-12-16T20:46:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: tried to set up Muse on Ray-Ban Meta Audio glasses, but the app said an update was needed that did not seem to be available; after a software update appeared setup worked.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
