@@ -1,0 +1,150 @@
+{
+  "packet_id": "story-635-sideshow-gta-6-figures",
+  "story_id": 635,
+  "parent_event_id": null,
+  "story_ids": [
+    635
+  ],
+  "angle_id": "sideshow-gta-6-figures",
+  "angle": "What is confirmed and unknown about the Sideshow GTA VI figures",
+  "editorial_bucket": "BREAKING",
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-18T07:08:23+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 635,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+      "published_at": "2026-12-17T22:14:34+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:08:50+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 635,
+      "publisher": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHhGLTEzTUNmU2xXR0luSWJuc3hyVzdUc0FDTkxuaUVDMWdvMUQwR1hEcTY2R1QxVklNWk8zTFkwc2VkQ0hINUwzQTZYdUMxamZjY0Z1S3RlVHhOTUR6Q3pWRGlrbTZNdWZpcUR5U2VwekNabG1SMFBrTUwzUTExY1htVHF1MnVsbjF6TmFFS3lSb2NRaWlEMDZQb2N0X3BOZzFBRw?oc=5",
+      "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles — Which Characters Will Make the Cut?",
+      "published_at": "2026-12-17T22:14:35+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 635,
+      "publisher": "Insider Gaming",
+      "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/",
+      "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
+      "published_at": null,
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:08:50+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "source_date": "2026-12-17T22:14:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Rockstar Teams Up With Sideshow for GTA 6 Collectibles — Which Characters Will Make the Cut?",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHhGLTEzTUNmU2xXR0luSWJuc3hyVzdUc0FDTkxuaUVDMWdvMUQwR1hEcTY2R1QxVklNWk8zTFkwc2VkQ0hINUwzQTZYdUMxamZjY0Z1S3RlVHhOTUR6Q3pWRGlrbTZNdWZpcUR5U2VwekNabG1SMFBrTUwzUTExY1htVHF1MnVsbjF6TmFFS3lSb2NRaWlEMDZQb2N0X3BOZzFBRw?oc=5",
+      "source_date": "2026-12-17T22:14:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles — Which Characters Will Make the Cut? IGN",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Rockstar Games is teaming up with Sideshow for a new line of GTA 6 collectibles, and Sideshow has opened an RSVP list.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "source_date": "2026-12-17T22:14:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: Rockstar is officially teaming up with Sideshow for a new line of GTA 6 collectibles; Sideshow has opened an RSVP list for the upcoming release.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The collectibles will seemingly be detailed sixth-scale figures, but there is no word on characters, pricing or a release window.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "source_date": "2026-12-17T22:14:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN says the collectibles will seemingly be sixth-scale figures, with no word on featured characters, pricing or release window.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Most of Sideshow's currently available sixth-scale collectibles are priced between $200 and $300; IGN says not to expect these to be budget-friendly, and stock is often restricted for limited-edition releases.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "source_date": "2026-12-17T22:14:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: the bulk of Sideshow's available sixth-scale collectibles cost $200-$300, stock tends to be restricted for limited editions and restocks are rare.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The only GTA 6 figurine seen so far is Macca the Crocodile, a reference to an in-game TV show, and Rockstar has released its own merchandise batches including a physical soundtrack release.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "source_date": "2026-12-17T22:14:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: the only figurine seen so far is Macca the Crocodile, a deep-cut reference to an in-universe TV show; Rockstar has released multiple batches of GTA 6 merch including a physical soundtrack release.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Other GTA 6 partnerships include Miami Heat's Vice City jersey line and Panini trading cards.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "source_date": "2026-12-17T22:14:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: after a GTA 6-themed NBA game, the Miami Heat released a Vice City jersey line; Panini's GTA 6 trading cards are a collaboration to watch.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Sideshow announced the partnership on social media and invited fans to RSVP on its website; Insider Gaming says no release date has been hinted.",
+      "source_id": "s3",
+      "source_url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Insider Gaming: Sideshow announced the partnership with Rockstar on social media, invited fans to RSVP on its website, and no release date for the figures has been hinted at.",
+      "quote": "Sideshow and Rockstar Games are teaming up on an exciting new Grand Theft Auto VI collaboration."
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

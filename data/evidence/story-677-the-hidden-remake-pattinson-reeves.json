@@ -1,0 +1,161 @@
+{
+  "packet_id": "story-677-the-hidden-remake-pattinson-reeves",
+  "story_id": 677,
+  "parent_event_id": null,
+  "story_ids": [
+    677
+  ],
+  "angle_id": "the-hidden-remake-pattinson-reeves",
+  "angle": "Who is attached to The Hidden remake and what is still unknown",
+  "editorial_bucket": "BREAKING",
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-18T07:08:32+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 677,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853",
+      "title": "Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive)",
+      "published_at": "2026-12-18T00:17:34+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:09:13+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 677,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859",
+      "title": "Robert Pattinson & Matt Reeves Remaking ‘The Hidden’ 1987 Sci-Fi Thriller",
+      "published_at": "2026-12-18T01:41:20+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:09:13+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 677,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610",
+      "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+      "published_at": "2026-12-18T01:59:44+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:09:13+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive)",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853",
+      "source_date": "2026-12-18T00:17:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Pattinson reteams with 'Primetime' writer Ajon Singh, who is penning the script with Tyler Falbo of the cult sci-fi classic.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Deadline published a piece headlined: Robert Pattinson & Matt Reeves Remaking ‘The Hidden’ 1987 Sci-Fi Thriller",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859",
+      "source_date": "2026-12-18T01:41:20+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "With James Bond and Batman on the horizon after a busy year for the actor, Robert Pattinson has set a remake of the 1987 cult sci-fi thriller The Hidden as his next producing project. The newly Golden Globe-nominated star and his Icki Eneo Arlo partner Brighton McCloskey are producing the film from New Line Cinema, […]",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610",
+      "source_date": "2026-12-18T01:59:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Robert Pattinson and Matt Reeves, the star and director behind “The Batman,” are teaming up once again to produce a remake of the 1987 sci-fi horror film “The Hidden” for New Line, Variety has confirmed. A director, writer and stars have yet to be attached. “The Hidden” reunites Pattinson with his “Primetime” scribe Ajon Singh, […]",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Robert Pattinson and Matt Reeves are teaming to produce a remake of the 1987 film The Hidden for New Line; no director or stars are attached, though THR says the project would be a two-hander.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853",
+      "source_date": "2026-12-18T00:17:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: Pattinson and Reeves will produce a remake of the 1987 feature The Hidden for New Line; no director or stars attached, project would be a two-hander.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Ajon Singh, Pattinson's Primetime writer, is writing the script with Tyler Falbo; Jim Kouf, who wrote the original, penned a previous draft.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853",
+      "source_date": "2026-12-18T00:17:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: Singh is writing the script with Tyler Falbo; Jim Kouf, who wrote the original movie, wrote a previous draft.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Pattinson and Brighton McCloskey produce via Icki Eneo Arlo; Reeves and Lynn Harris produce via 6th & Idaho, which recently signed a three-year first-look film deal with Warner Bros. beginning in 2027.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859",
+      "source_date": "2026-12-18T01:41:20+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: Pattinson and McCloskey produce via Icki Eneo Arlo; Reeves and Harris's 6th & Idaho recently signed a new three-year first-look deal with Warner Bros. starting in 2027.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The 1987 original, directed by Jack Sholder, followed LAPD detective Tom Beck (Michael Nouri) investigating violent crimes by seemingly law-abiding people, caused by a parasitic alien; Kyle MacLachlan played an extraterrestrial lawman, Alhague.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610",
+      "source_date": "2026-12-18T01:59:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: the 1987 original followed Michael Nouri as LAPD detective Tom Beck, a parasitic alien is the cause, Kyle MacLachlan plays extraterrestrial lawman Alhague, Jack Sholder directed.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Deadline notes the project is Pattinson and Reeves's next collaboration after The Batman Part II, which premieres February 18, 2028.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859",
+      "source_date": "2026-12-18T01:41:20+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: the project marks Pattinson and Reeves's next collaboration after working on The Batman Part II, which premieres Feb. 18, 2028.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Variety confirmed the news itself, and Deadline credits THR with being first to report it.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610",
+      "source_date": "2026-12-18T01:59:44+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: 'Variety has confirmed'; Deadline: 'THR was first to report the news.'",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

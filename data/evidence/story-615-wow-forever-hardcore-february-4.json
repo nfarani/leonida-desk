@@ -1,0 +1,137 @@
+{
+  "packet_id": "story-615-wow-forever-hardcore-february-4",
+  "story_id": 615,
+  "parent_event_id": null,
+  "story_ids": [
+    615
+  ],
+  "angle_id": "wow-forever-hardcore-february-4",
+  "angle": "Hardcore date, PTR testing, rule changes and player concerns",
+  "editorial_bucket": "BREAKING",
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-18T07:08:32+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 615,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early",
+      "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+      "published_at": "2026-12-17T21:02:52+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:08:51+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 615,
+      "publisher": "warcrafttavern.com",
+      "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-is-now-available-for-testing-on-the-ptr",
+      "title": "WoW Forever Hardcore is Now Available for Testing on the PTR",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:08:51+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: 'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early",
+      "source_date": "2026-12-17T21:02:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The hardcore ruleset is available for testing right now before it launches next year.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Blizzard has put a date on World of Warcraft: Forever's hardcore (permadeath) ruleset: it is available for testing on the PTR now and goes live for everyone on February 4.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early",
+      "source_date": "2026-12-17T21:02:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: Blizzard has put a date on WoW: Forever's permadeath or hardcore ruleset; available on the PTR now, live for everyone on February 4.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Blizzard disabled some systems it considered unfair, such as the paladin 'bubble Hearth' combo; PvP battlegrounds are out and Duels to the Death, requiring both players to accept, are in.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early",
+      "source_date": "2026-12-17T21:02:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: changes disable unfair things like the paladin bubble-Hearth combo; PvP battlegrounds are out and Duels to the Death are in, requiring both players to accept.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "PC Gamer says the setup looks almost identical to hardcore in earlier WoW Classic versions, but many players doubt WoW: Forever is ready for it.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early",
+      "source_date": "2026-12-17T21:02:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: everything looks almost identical to previous WoW Classic hardcore, but that hasn't convinced many players WoW: Forever is ready.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "One Reddit poster quoted by PC Gamer worried about respawning enemies when the server swaps a player to a new layer; Blizzard's post says nothing about changing this for hardcore.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early",
+      "source_date": "2026-12-17T21:02:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer cites a Reddit poster on spawn rates and layer swaps; Blizzard's post says nothing about tweaking this for hardcore.",
+      "quote": "Oh god—with the spawn rates, this is going to be a bloodbath"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Blizzard recently had to repeatedly nerf new raids to a reasonable level for normal players, which feeds player skepticism about dungeon and raid difficulty.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early",
+      "source_date": "2026-12-17T21:02:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: over the last few days Blizzard repeatedly nerfed the new raids; it took a few patches to get it right.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Blizzard enabled the Hardcore ruleset on the WoW Forever PTR for initial testing, and warns it is in an early playtesting state and the PTR may be taken offline at any time, potentially without notice.",
+      "source_id": "s2",
+      "source_url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-is-now-available-for-testing-on-the-ptr",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Warcraft Tavern quoting Blizzard: the ruleset is enabled on the PTR for initial testing, in an early playtesting state, PTR may be offline at any time, potentially without notice.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Blizzard asks testers to report issues with the in-game reporter, and pressing F6 over an NPC, creature, item or spell pre-fills a report.",
+      "source_id": "s2",
+      "source_url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-is-now-available-for-testing-on-the-ptr",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Warcraft Tavern quoting Blizzard: use the in-game issue reporter; hold the cursor over the NPC, creature, item or spell and press F6 to pre-fill a report.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

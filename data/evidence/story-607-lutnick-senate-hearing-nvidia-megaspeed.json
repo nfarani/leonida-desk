@@ -1,0 +1,210 @@
+{
+  "packet_id": "story-607-lutnick-senate-hearing-nvidia-megaspeed",
+  "story_id": 607,
+  "parent_event_id": null,
+  "story_ids": [
+    607
+  ],
+  "angle_id": "lutnick-senate-hearing-nvidia-megaspeed",
+  "angle": "What the Lutnick hearing established on the Megaspeed Entity List timeline",
+  "editorial_bucket": "BREAKING",
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-18T07:08:32+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 607,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
+      "published_at": "2026-12-17T20:49:56+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:09:14+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 607,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "published_at": "2026-12-17T20:52:29+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:09:14+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 607,
+      "publisher": "The Verge (tech)",
+      "url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "published_at": "2026-12-17T21:56:23+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-18T07:09:14+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: What we learned from Howard Lutnick's Senate testimony on NVIDIA",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "source_date": "2026-12-17T20:49:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "source_date": "2026-12-17T20:52:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "The Verge (tech) published a piece headlined: Congress found a guy they’re madder at than Jensen Huang",
+      "source_id": "s3",
+      "source_url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source_date": "2026-12-17T21:56:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Commerce Secretary Howard Lutnick testified for more than three hours before the Senate Banking Committee about Nvidia, Megaspeed and whether he did enough to address suspected chip smuggling.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "source_date": "2026-12-17T20:49:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: Lutnick spent more than three hours testifying before the Senate Banking Committee about NVIDIA, Megaspeed and suspected chip smuggling; it was a combative hearing.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Lutnick said Alice Huang and an associate, Kang Wei, would be indicted 'very, very soon'; The New York Times later reported Attorney General Todd Blanche said he did not authorize cabinet secretaries to discuss criminal cases.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "source_date": "2026-12-17T20:49:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: Lutnick said he thought both would be indicted very, very soon; NYT reported Blanche said he did not authorize cabinet secretaries to discuss criminal cases.",
+      "quote": "very, very soon"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "A first End-User Review Committee vote on adding Megaspeed to the Entity List was scheduled for September 9, 2026, then delayed to September 28, October 13 and into November; the final rule was published November 25.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "source_date": "2026-12-17T20:49:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: first vote scheduled Sept 9, 2026; delayed to Sept 28, Oct 13, then sometime in November; final rule published Nov 25.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Engadget says about 17 months separated Nvidia's internal no-sell listing of Megaspeed, per the Commerce and Justice Departments, and its public Entity List addition.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "source_date": "2026-12-17T20:49:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: a gap of about 17 months between when Commerce and DOJ say NVIDIA put Megaspeed on its internal no-sell list and its public addition to the Entity List.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Verge reports Nvidia placed Megaspeed on its no-sell list in June 2025, according to the Commerce and Justice Departments, but BIS added it to the Entity List in November 2026.",
+      "source_id": "s3",
+      "source_url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source_date": "2026-12-17T21:56:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: Nvidia placed Megaspeed on its no-sell list in June 2025, the departments have said, but it wasn't until November 2026 that BIS added it to the official blacklist.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Lutnick blamed the US trade team, Treasury Secretary Scott Bessent and USTR Jamieson Greer, for holding up the listing because they were negotiating with China.",
+      "source_id": "s3",
+      "source_url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source_date": "2026-12-17T21:56:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: Lutnick blamed the US trade team consisting of Bessent and Greer for holding up adding Megaspeed to the Entity List during negotiations with China.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Senator Elizabeth Warren, ranking member of the Banking Committee and due to become chair in January, asked whether Lutnick was responsible for anything the team does or 'just sit at the kiddie table'.",
+      "source_id": "s3",
+      "source_url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source_date": "2026-12-17T21:56:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge quotes Warren: 'Are you on that team? ... or do you just sit at the kiddie table?' and notes she is set to take over as chair in January.",
+      "quote": "do you just sit at the kiddie table?"
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "TechCrunch reports Lutnick maintained he knows of no way in which Jensen Huang put national security at risk; Huang has testified he did not defy export controls.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "source_date": "2026-12-17T20:52:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: Lutnick maintained he knows of no way Huang put national security at risk; Huang testified earlier this month he did not defy U.S. export controls by sharing classified information or embargoed chips with Megaspeed.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The Verge reports agencies unsealed an indictment against three people last week for allegedly diverting restricted chips to China, including on behalf of Megaspeed.",
+      "source_id": "s3",
+      "source_url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source_date": "2026-12-17T21:56:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: the agencies unsealed an indictment against three people last week for allegedly diverting restricted chips to China, including on behalf of Megaspeed.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Nvidia general counsel Tim Teter testified that Nvidia blocked Megaspeed in October, which Sen. Mike Rounds noted seems to conflict with the June date.",
+      "source_id": "s3",
+      "source_url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source_date": "2026-12-17T21:56:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: Sen. Rounds noted the June date seems to conflict with a statement from Nvidia general counsel Tim Teter, who testified Nvidia blocked Megaspeed that October.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Date Nvidia put Megaspeed on its internal no-sell list: June 2025 (Commerce/DOJ) vs October (Nvidia general counsel)",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
