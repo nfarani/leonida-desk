@@ -1,0 +1,227 @@
+{
+  "packet_id": "story-543",
+  "story_id": 543,
+  "parent_event_id": null,
+  "story_ids": [
+    543
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-19T07:06:52+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 543,
+      "publisher": "9to5Mac",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium",
+      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "published_at": "2026-12-18T16:10:54+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:08:14+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 543,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/google-introduces-gemini-helium-3748410",
+      "title": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+      "published_at": "2026-12-18T19:38:56+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 543,
+      "publisher": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Google: Gemini Helium: fast AI for high-volume workloads",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:07:09+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "9to5Mac published a piece headlined: Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/18/gemini-helium",
+      "source_date": "2026-12-18T16:10:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+      "source_id": "s2",
+      "source_url": "https://androidauthority.com/google-introduces-gemini-helium-3748410",
+      "source_date": "2026-12-18T19:38:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gemini Helium offers lower costs and better performance compared to Hydrogen.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Google announced Gemini Helium on December 18, 2026, as its new model for fast, cost-effective, high-volume and everyday tasks, replacing Gemini Hydrogen.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog: Introducing Gemini Helium, Dec 18 2026; compared throughout with Hydrogen. 9to5Google says it replaces Hydrogen, launched a little over a month earlier.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "At its default thinking setting Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens, according to Google.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog states this.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "In Google's internal live coding tests, Helium lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog, internal tests.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "On the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at xhigh thinking, up from 50 for Hydrogen, per Google.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog states the score.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1 million-token context window.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog pricing paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Helium is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and for Google AI Pro and Ultra subscribers in AI Mode in Google Search; it is the default model for the new Gemini agent.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog availability paragraphs.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Free Gemini app users can access Helium through Auto model selection, while AI Pro and AI Ultra subscribers get it directly.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/18/gemini-helium",
+      "source_date": "2026-12-18T16:10:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: rolling out globally for AI Pro and Ultra, free users via Auto model selection.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Google is dropping the '4' generation number before 'Helium' as part of a simplified naming scheme for all current models.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/18/gemini-helium",
+      "source_date": "2026-12-18T16:10:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google states this.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Google is reintroducing a minimal thinking level for developers via the API, for latency-sensitive routing and high-volume workloads.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog: reintroducing a minimal thinking level.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "All benchmark and cost figures for Helium are Google's own or from the benchmark providers it cites, including internal tests.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog repeatedly says internal evaluations / live internal coding tests.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Helium costs the same per token as Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/18/gemini-helium",
+      "source_date": "2026-12-18T16:10:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: it costs $1.50 / $7.50, like Hydrogen.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "On Arena's Agent Arena Index at xhigh, Helium scores 1,284 against Hydrogen's 1,265, finishing tasks in 43% less median time at a 17% lower median cost per task; Google says its median cost is $1.25 per task against $2.42 for comparable larger competing models.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog, Agent Arena Index paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "On Zapier's AutomationBench v1.5 Helium scores 52% against Hydrogen's 44%; on HLE-Diamond it reaches 64.7% against 58.8%; on GraphWalks (256k-1M tokens) it scores 86.8% against 58.5%.",
+      "source_id": "s3",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google blog and 9to5Google benchmark lists.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

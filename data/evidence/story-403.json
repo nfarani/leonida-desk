@@ -1,0 +1,214 @@
+{
+  "packet_id": "story-403",
+  "story_id": 403,
+  "parent_event_id": null,
+  "story_ids": [
+    403
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-19T07:07:46+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 403,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process",
+      "title": "Epic admits \"we messed something up\" as Palworld is pulled from store, canceling Fortnite crossover",
+      "published_at": "2026-12-18T11:20:34+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:08:16+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 403,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "title": "Fortnite Abruptly Cancels Planned Palworld Collaboration: ‘We Messed Something Up’",
+      "published_at": "2026-12-18T11:30:04+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:09:32+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 403,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+      "title": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
+      "published_at": "2026-12-18T17:57:36+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 403,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover",
+      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "published_at": "2026-12-18T18:10:17+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 403,
+      "publisher": "Insider Gaming",
+      "url": "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely/",
+      "title": "Insider Gaming: Fortnite x Palworld Collab Suddenly Pulled After Launch",
+      "published_at": null,
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:09:32+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Epic admits \"we messed something up\" as Palworld is pulled from store, canceling Fortnite crossover",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process",
+      "source_date": "2026-12-18T11:20:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "\"Palworld will return to the Epic Games Store soon,\" however",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Fortnite Abruptly Cancels Planned Palworld Collaboration: ‘We Messed Something Up’",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "source_date": "2026-12-18T11:30:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The partnership was announced just last week via a trailer at The Game Awards",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
+      "source_id": "s3",
+      "source_url": "https://ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+      "source_date": "2026-12-18T17:57:36+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Epic Games has pulled Palworld from its store and canceled a Fortnite collaboration after it \"messed something up.\"",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: 'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "source_id": "s4",
+      "source_url": "https://pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover",
+      "source_date": "2026-12-18T18:10:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Epic Games Store said on X that it 'messed something up' on its end and cannot deliver the Depresso outfit to players as promised.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "source_date": "2026-12-18T11:30:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes the post.",
+      "quote": "We messed something up on our end and cannot deliver the Depresso outfit to our players as promised."
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Epic is refunding players who bought Palworld while it was available on the Epic Games Store and gifting them the game for free; Palworld will return to the store at an unspecified date.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "source_date": "2026-12-18T11:30:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes Epic's statement.",
+      "quote": "Palworld will return to the Epic Games Store soon."
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The Fortnite collaboration would have featured Palworld's Depresso creature as a playable skin with a special emote, available in the Fortnite item shop and as a free gift to anyone who bought Palworld on the Epic Games Store.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "source_date": "2026-12-18T11:30:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku summarising the now-deleted FAQ.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Epic released a hotfix that permanently disabled the cosmetics linked to the partnership, and Epic did not say what it messed up; Pocketpair directed Kotaku to Epic's statement.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "source_date": "2026-12-18T11:30:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: hotfix disabled cosmetics; exact reasons unknown; Pocketpair redirected to Epic.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Epic announced at The Game Awards a week earlier that a number of indie games would arrive on its store with Fortnite cosmetics, with Palworld due to be first.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "source_date": "2026-12-18T11:30:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku opening paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Insider Gaming reports Palworld became available on the Epic Games Store on December 15 and the Fortnite skin and emote were due December 17; the store listing now reads 'Coming Soon'.",
+      "source_id": "s5",
+      "source_url": "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely/",
+      "source_date": "2026-12-18T18:10:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Insider Gaming: Palworld available from December 15; Fortnite skin due December 17; listing changed to 'Coming Soon'.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "GamesRadar+ reports Epic gave no reason and Pocketpair had not commented at the time of writing.",
+      "source_id": "s1",
+      "source_url": "https://gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process",
+      "source_date": "2026-12-18T11:20:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar: Epic doesn't say; Pocketpair hasn't said anything yet.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Who pulled the game: Kotaku says Pocketpair pulled it from sale; GamesRadar+ and Epic's framing say Epic removed it from its store",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

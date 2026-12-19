@@ -1,0 +1,172 @@
+{
+  "packet_id": "story-617",
+  "story_id": 617,
+  "parent_event_id": null,
+  "story_ids": [
+    617
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-19T07:06:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 617,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "title": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+      "published_at": "2026-12-18T18:30:03+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:08:33+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 617,
+      "publisher": "notebookcheck.net",
+      "url": "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html",
+      "title": "Notebookcheck: GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:07:41+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 617,
+      "publisher": "tomshardware.com",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/take-two-wipes-out-3-007-gta-6-pc-port-repos-from-github-in-massive-dmca-crackdown-as-ai-tools-fuel-wave-of-unofficial-builds",
+      "title": "Tom's Hardware: Take-Two wipes out 3,007 GTA 6 PC port repos from GitHub",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:07:41+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "source_date": "2026-12-18T18:30:03+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Keep in mind that all of these mods are built on top of a version of GTA 6 that was vibe-coded from a leaked Xbox build",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Kotaku reports that GTA 6 is officially not on PC and Rockstar has not teased a PC release, yet people are playing fan-made PC ports built from an Xbox build of the game that the leaker Cyberleek shared online last month.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "source_date": "2026-12-18T18:30:03+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku opening paragraphs.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Kotaku says people have used AI coding tools to create various PC ports of the Xbox build; early builds ran poorly, but some now run as well as on PS5 or better, with some hitting 60 FPS without frame generation.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "source_date": "2026-12-18T18:30:03+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku performance paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Mods Kotaku saw include Fortnite emotes that make nearby NPCs dance, Minecraft enemies and Star Wars ships, and a home-ownership and pet-adoption mod with a dozen homes to buy and decorate; others are modding in multiplayer and web-swinging.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "source_date": "2026-12-18T18:30:03+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku mod paragraphs.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Kotaku says Rockstar and Take-Two have reportedly started issuing DMCA takedowns against some ports and mods, but the ports are spreading too fast to stop.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "source_date": "2026-12-18T18:30:03+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: reportedly started issuing DMCA takedowns.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Notebookcheck reports Take-Two has moved from DMCA takedowns to cease-and-desist notices aimed at developers, and that Project Whiplash lost two developers after Take-Two contacted them.",
+      "source_id": "s2",
+      "source_url": "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Notebookcheck: legal pivot; two devs left Whiplash.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Notebookcheck estimates about 14,000 repositories have vanished since the game's November 19 release, with takedown rounds on December 1, 3 and 15; the December 1 round alone removed 7,900.",
+      "source_id": "s2",
+      "source_url": "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Notebookcheck lists the dates and counts.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Tom's Hardware, citing VideoCardz, reports Take-Two filed a DMCA takedown covering 3,007 GitHub repositories, a day after a 15-year-old's recompilation project was shut down on Discord and GitHub.",
+      "source_id": "s3",
+      "source_url": "https://www.tomshardware.com/video-games/pc-gaming/take-two-wipes-out-3-007-gta-6-pc-port-repos-from-github-in-massive-dmca-crackdown-as-ai-tools-fuel-wave-of-unofficial-builds",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Tom's Hardware opening paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "PortWatch VI, a site tracking unofficial GTA VI PC ports, was following 30 projects at the time of Tom's Hardware's report.",
+      "source_id": "s3",
+      "source_url": "https://www.tomshardware.com/video-games/pc-gaming/take-two-wipes-out-3-007-gta-6-pc-port-repos-from-github-in-massive-dmca-crackdown-as-ai-tools-fuel-wave-of-unofficial-builds",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Tom's Hardware paragraph on PortWatch VI.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Tom's Hardware notes there have been rumours Rockstar will launch GTA VI on PC as early as the first quarter of 2027; Rockstar has not announced a PC version.",
+      "source_id": "s3",
+      "source_url": "https://www.tomshardware.com/video-games/pc-gaming/take-two-wipes-out-3-007-gta-6-pc-port-repos-from-github-in-massive-dmca-crackdown-as-ai-tools-fuel-wave-of-unofficial-builds",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Tom's Hardware says rumors and no word on a PC port.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,389 @@
+{
+  "packet_id": "story-759",
+  "story_id": 759,
+  "parent_event_id": null,
+  "story_ids": [
+    759
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CONFIRMED",
+  "built_at": "2026-12-19T07:07:42+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 759,
+      "publisher": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance",
+      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+      "published_at": "2026-12-19T01:42:00+00:00",
+      "tier": 0,
+      "source_type": "primary",
+      "opened": true,
+      "opened_at": "2026-12-19T07:07:57+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 759,
+      "publisher": "Xbox Wire",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMk1IcDNYWUtlQXByTEZ1QkVOOTluSC1kRzZrNVp3SFl0WkdqSng5MVFVbUNDbGlkVmRvTWl5MjZfbWVsUzRUemU5eTNPMTk4b3d4QWpyWDBDSG85M3UwdWZVNlZOajUzbFh1bmJDV19PcXo5LWJGakt6dlBTVVdaRFVWOXJFeW1zRnN4ZmRtREtNQlJybWlwa0xROA?oc=5",
+      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+      "published_at": "2026-12-19T01:44:07+00:00",
+      "tier": 0,
+      "source_type": "primary",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 759,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+      "published_at": "2026-12-19T01:51:27+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:07:57+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 759,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621",
+      "title": "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
+      "published_at": "2026-12-19T01:59:17+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 759,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "published_at": "2026-12-19T02:25:34+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-19T07:07:57+00:00",
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 759,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+      "title": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+      "published_at": "2026-12-19T04:52:21+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s7",
+      "story_id": 759,
+      "publisher": "Insider Gaming",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5teHNNQXZYMVVpWHRaTlRQc0F5OWx4Slh0NWc4UjJOOTNyNWJaMDVmajVVTjlHamFlYzVxSDVZYVJyLWxCWkJ3ZXV1OTRmcDE3NGpWblB6YW9Xa1pyTGNqOUMwX2k3X2ltMEVvSEJtRElfWDRpcXpKUzVR?oc=5",
+      "title": "XBOX and Skydance Partner for Halo Film and Warcraft Series",
+      "published_at": "2026-12-19T02:08:26+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s8",
+      "story_id": 759,
+      "publisher": "Noisy Pixel",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSC0yVGtleXlOaG5tSzFIWU9TelRPUjYwLUZhRTdJMnJYM3pWbWt3QnFSRWtVMjdNa3kzaUxaOGpKQmRZa1lIbmVqN1pJOTQ5N19LckpmbHpwZlhVNlBMbXZaWl9VMkZudUwtaFdpclJtdXFIM3RKOEstZGVRSjE5V3Q2MA?oc=5",
+      "title": "Xbox And Skydance Announce Halo Feature Film And Warcraft TV Series From Fallout And Westworld Producers",
+      "published_at": "2026-12-19T02:07:16+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s9",
+      "story_id": 759,
+      "publisher": "The Chenab Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDdaYUVyZzdCd3R2Y0dGWWlHUEdQcVYtQ2VoNEQ0Tnp2dGZVTjhDWHdDMFdxUmg4QkZFRTlCQkVsY3kwNy1ZdkVVZE9wWmtPV2hybHJNQWdJdXYyQjFKZnpYbGxzdmxxdF9tOTZUZHZqeEE4akVGbDJ6OFVHclo0cWxNRUdtS0hoMnRUcWppOVJ6OEluSWNjVExRUm04QjR0MXktdm9jWHNBTDF4MnFQaWRfSTAxdw?oc=5",
+      "title": "Skydance and Xbox Forge Expanded Alliance for ‘Halo’ Movie and ‘Warcraft’ Series",
+      "published_at": "2026-12-19T03:47:29+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s10",
+      "story_id": 759,
+      "publisher": "Beebom",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jT1kzTWZodEhpVDN0UHNVODhkakxOelVydlhwZVFqbHhENTktcEdvaEtZX2swaU9TdktFSllzT04tS3I3aHAxXy1nTzhLamJsTGI2eUp1QlRqWTVkSUxOR3g5b0_SAWpBVV95cUxOZmNRS3NTRkdMcG4yS3c3dVNxbW40eUI5ZEhUdnBhTlYydkNNdmxqXzZ4VnpGZ19Ka0V5N19FNEtWcDhyckNqWXhwdHhzc3U4VFlnNURmdVFueDZFeXFFblcxNU1GeVpYWl93?oc=5",
+      "title": "Xbox Announces New Halo Movie in Partnership with Skydance",
+      "published_at": "2026-12-19T05:23:05+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Xbox Wire published a piece headlined: Expanding the Worlds of Halo and Warcraft with Skydance",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance",
+      "source_date": "2026-12-19T01:42:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy, and Athena […] The post Expanding the Worlds of Halo and Warcraft with Sky",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Xbox Wire published a piece headlined: Expanding the Worlds of Halo and Warcraft with Skydance",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMk1IcDNYWUtlQXByTEZ1QkVOOTluSC1kRzZrNVp3SFl0WkdqSng5MVFVbUNDbGlkVmRvTWl5MjZfbWVsUzRUemU5eTNPMTk4b3d4QWpyWDBDSG85M3UwdWZVNlZOajUzbFh1bmJDV19PcXo5LWJGakt6dlBTVVdaRFVWOXJFeW1zRnN4ZmRtREtNQlJybWlwa0xROA?oc=5",
+      "source_date": "2026-12-19T01:44:07+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Expanding the Worlds of Halo and Warcraft with Skydance XBOX Wire",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "source_date": "2026-12-19T01:51:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter “Halo” and a TV series based on the sprawling fantasy game franchise “Warcraft,” the two companies revealed late Friday. The “Warcraft” series will pull from the real-time strategy game and the MMO RPG. Kilter Films’ Jonathan Nolan, […]",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
+      "source_id": "s4",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621",
+      "source_date": "2026-12-19T01:59:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "While there is no creative team on the former, 'Warcraft' will be executive produced by Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films, who have found success with 'Fallout.'",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "source_id": "s5",
+      "source_url": "https://ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "source_date": "2026-12-19T02:25:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+      "source_id": "s6",
+      "source_url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+      "source_date": "2026-12-19T04:52:21+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "If at first you don't succeed...",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "headline",
+      "claim": "Insider Gaming published a piece headlined: XBOX and Skydance Partner for Halo Film and Warcraft Series",
+      "source_id": "s7",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5teHNNQXZYMVVpWHRaTlRQc0F5OWx4Slh0NWc4UjJOOTNyNWJaMDVmajVVTjlHamFlYzVxSDVZYVJyLWxCWkJ3ZXV1OTRmcDE3NGpWblB6YW9Xa1pyTGNqOUMwX2k3X2ltMEVvSEJtRElfWDRpcXpKUzVR?oc=5",
+      "source_date": "2026-12-19T02:08:26+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "XBOX and Skydance Partner for Halo Film and Warcraft Series Insider Gaming",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "headline",
+      "claim": "Noisy Pixel published a piece headlined: Xbox And Skydance Announce Halo Feature Film And Warcraft TV Series From Fallout And Westworld Producers",
+      "source_id": "s8",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSC0yVGtleXlOaG5tSzFIWU9TelRPUjYwLUZhRTdJMnJYM3pWbWt3QnFSRWtVMjdNa3kzaUxaOGpKQmRZa1lIbmVqN1pJOTQ5N19LckpmbHpwZlhVNlBMbXZaWl9VMkZudUwtaFdpclJtdXFIM3RKOEstZGVRSjE5V3Q2MA?oc=5",
+      "source_date": "2026-12-19T02:07:16+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Xbox And Skydance Announce Halo Feature Film And Warcraft TV Series From Fallout And Westworld Producers Noisy Pixel",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "headline",
+      "claim": "The Chenab Times published a piece headlined: Skydance and Xbox Forge Expanded Alliance for ‘Halo’ Movie and ‘Warcraft’ Series",
+      "source_id": "s9",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDdaYUVyZzdCd3R2Y0dGWWlHUEdQcVYtQ2VoNEQ0Tnp2dGZVTjhDWHdDMFdxUmg4QkZFRTlCQkVsY3kwNy1ZdkVVZE9wWmtPV2hybHJNQWdJdXYyQjFKZnpYbGxzdmxxdF9tOTZUZHZqeEE4akVGbDJ6OFVHclo0cWxNRUdtS0hoMnRUcWppOVJ6OEluSWNjVExRUm04QjR0MXktdm9jWHNBTDF4MnFQaWRfSTAxdw?oc=5",
+      "source_date": "2026-12-19T03:47:29+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Skydance and Xbox Forge Expanded Alliance for ‘Halo’ Movie and ‘Warcraft’ Series The Chenab Times",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "headline",
+      "claim": "Beebom published a piece headlined: Xbox Announces New Halo Movie in Partnership with Skydance",
+      "source_id": "s10",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jT1kzTWZodEhpVDN0UHNVODhkakxOelVydlhwZVFqbHhENTktcEdvaEtZX2swaU9TdktFSllzT04tS3I3aHAxXy1nTzhLamJsTGI2eUp1QlRqWTVkSUxOR3g5b0_SAWpBVV95cUxOZmNRS3NTRkdMcG4yS3c3dVNxbW40eUI5ZEhUdnBhTlYydkNNdmxqXzZ4VnpGZ19Ka0V5N19FNEtWcDhyckNqWXhwdHhzc3U4VFlnNURmdVFueDZFeXFFblcxNU1GeVpYWl93?oc=5",
+      "source_date": "2026-12-19T05:23:05+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Xbox Announces New Halo Movie in Partnership with Skydance Beebom",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Xbox announced it is expanding its partnership with Skydance: Halo will be developed into the first-ever Halo feature film and Warcraft into a television series.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance",
+      "source_date": "2026-12-19T01:42:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Xbox Wire: expanding partnership with Skydance; Halo first-ever feature film, Warcraft a TV series.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Kilter Films' Jonathan Nolan, Lisa Joy and Athena Wickham will executive produce the Warcraft series.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance",
+      "source_date": "2026-12-19T01:42:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Xbox Wire names the three as executive producers of the Warcraft series.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Skydance and Xbox already have A Minecraft Movie Squared set for July 23, 2027 and a Call of Duty: Modern Warfare film, directed and co-written by Peter Berg with Taylor Sheridan, set for June 30, 2028 from Paramount Pictures.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance",
+      "source_date": "2026-12-19T01:42:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Xbox Wire lists both release dates under existing Skydance work.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "The Halo movie is being developed at Skydance in tandem with the Xbox team; creative talent, casting and premiere timing for both projects will be announced later.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "source_date": "2026-12-19T01:51:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: Halo movie developed at Skydance in tandem with Xbox team; talent, casting, premiere timing to be announced later.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "The Warcraft series will pull from both the real-time strategy games and the MMO RPG.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "source_date": "2026-12-19T01:51:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety says the series will draw on the RTS game and the MMO RPG.",
+      "quote": null
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Paramount's made-for-streaming Halo series ran for two seasons from 2022 to 2024 and followed Master Chief's mission to defeat the Covenant.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "source_date": "2026-12-19T01:51:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety background paragraph on the earlier Halo TV series.",
+      "quote": null
+    },
+    {
+      "id": "c17",
+      "kind": "fact",
+      "claim": "Universal's 2016 Warcraft film, directed by Duncan Jones, was criticised by critics but grossed $439 million worldwide.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "source_date": "2026-12-19T01:51:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: lambasted by critics, moderate box office success, $439 million worldwide.",
+      "quote": null
+    },
+    {
+      "id": "c18",
+      "kind": "fact",
+      "claim": "Skydance CEO David Ellison said the company takes the responsibility seriously and is committed to working closely with the creative talent behind the franchises.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "source_date": "2026-12-19T01:51:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety quotes Ellison.",
+      "quote": "Our commitment is to work closely with the creative talent behind these franchises to make films and television that are worthy of the worlds they’ve built and the fans who love them."
+    },
+    {
+      "id": "c19",
+      "kind": "fact",
+      "claim": "Xbox CEO Asha Sharma said Xbox wants to work with teams who understand what makes the franchises special.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "source_date": "2026-12-19T01:51:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety quotes Sharma.",
+      "quote": "We want to work with teams who understand what makes these franchises special and will do right by the players and creators who built them."
+    },
+    {
+      "id": "c20",
+      "kind": "fact",
+      "claim": "IGN reports that details of the Halo movie are unclear for now, and that Warcraft has had a film (2016) but will be a newcomer on TV with its plot undisclosed.",
+      "source_id": "s5",
+      "source_url": "https://ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "source_date": "2026-12-19T02:25:34+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: details of the Halo movie unclear; Warcraft series plot a mystery.",
+      "quote": null
+    },
+    {
+      "id": "c21",
+      "kind": "fact",
+      "claim": "Amazon's Prime Video announced at The Game Awards that the second season of animated anthology Secret Level would take inspiration from Warcraft and Halo.",
+      "source_id": "s3",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "source_date": "2026-12-19T01:51:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety notes the Secret Level season 2 announcement a week earlier.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Release year of Universal's Warcraft film: Variety says 2016, IGN says 2017",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
