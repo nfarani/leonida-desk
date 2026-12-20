@@ -1,0 +1,183 @@
+{
+  "packet_id": "story-550",
+  "story_id": 550,
+  "parent_event_id": null,
+  "story_ids": [
+    550
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-20T07:07:44+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 550,
+      "publisher": "Nintendo Life",
+      "url": "https://nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:49+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 550,
+      "publisher": "GGRecon",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZG5UUTNZdndFanBpa1RySzVFNF9oSkVZd240V0tGdFo0d2JTS1YzVEw4WXFEeTY5SEZVVy15MXFONnd4OVVRVWFDYUJld3BtUUxYUWFoRGlIeUQxMXZoLTVGcnMtM3o5Q1ExTFlKTGtqb1FBUC1HVGdCdFQ3VHhZTTBOQkJHR2VRZWthN29PTnk5MkpN?oc=5",
+      "title": "RuneScape: Dragonwilds' January update targets Switch 2 blur",
+      "published_at": "2026-12-19T18:17:05+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 550,
+      "publisher": "ggrecon.com",
+      "url": "https://www.ggrecon.com/articles/runescape-dragonwilds-1-1-1-switch-2-performance-january/",
+      "title": "RuneScape: Dragonwilds' January update targets Switch 2 blur",
+      "published_at": "2026-12-19",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:49+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Nintendo Life published a piece headlined: RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "source_date": "2026-12-19T14:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Update 1.1.1 arrives next month. RuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at launch , it has slowly updated this version. As part of its end of year post (and January 2027 preview), the developer has now announced Switch 2 improvements are on the way, including",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "GGRecon published a piece headlined: RuneScape: Dragonwilds' January update targets Switch 2 blur",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZG5UUTNZdndFanBpa1RySzVFNF9oSkVZd240V0tGdFo0d2JTS1YzVEw4WXFEeTY5SEZVVy15MXFONnd4OVVRVWFDYUJld3BtUUxYUWFoRGlIeUQxMXZoLTVGcnMtM3o5Q1ExTFlKTGtqb1FBUC1HVGdCdFQ3VHhZTTBOQkJHR2VRZWthN29PTnk5MkpN?oc=5",
+      "source_date": "2026-12-19T18:17:05+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "RuneScape: Dragonwilds' January update targets Switch 2 blur GGRecon",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Jagex says RuneScape: Dragonwilds update 1.1.1, due in January 2027, will improve Switch 2 performance, with 20-60% gains in dynamic resolution (depending on region) and a stable 30fps.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "source_date": "2026-12-19T14:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life quoting Jagex's website: 'Depending on the region, we're seeing 20-60% improvements on Dynamic resolutions, and stable 30fps.' Update 1.1.1 releasing January 2027.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Jagex targeted three things: reduced blurriness (distance smear and soft ground textures), stable 30fps in low-intensity spaces, and Dowdun Reach, where many performance issues were reported.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "source_date": "2026-12-19T14:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: list of three main targets from Jagex's post.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Jagex has been manually rebuilding HLODs, the lower-polygon stand-ins for distant objects, and also improving distant foliage materials.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "source_date": "2026-12-19T14:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: HLODs rebuilt manually, reducing tris; distant foliage materials improved.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Jagex says areas of high density, large vistas and certain times of day still need further improvement, and that the changes should help lower-end hardware and Xbox Series S as well as Switch 2.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "source_date": "2026-12-19T14:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: still looking to make further incremental improvements; not just Switch 2 but also lower end hardware and Xbox Series S.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "GGRecon reports there is no exact date for 1.1.1 because the studio is closing for the holidays and console platforms are closed too, so Switch 2 players stay on the current build over the festive break.",
+      "source_id": "s3",
+      "source_url": "https://www.ggrecon.com/articles/runescape-dragonwilds-1-1-1-switch-2-performance-january/",
+      "source_date": "2026-12-19",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GGRecon: no exact date for 1.1.1 yet; studio closing for holidays; console platforms closed.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "1.1.1 also includes two small quests, Room with a Brew in Umbral Sands (rewarding a Sword mount and a Shield Hook) and Mole in our Midst, plus Party Hats.",
+      "source_id": "s3",
+      "source_url": "https://www.ggrecon.com/articles/runescape-dragonwilds-1-1-1-switch-2-performance-january/",
+      "source_date": "2026-12-19",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GGRecon: two quests and Party Hats come in the same update.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Only the first five quality-of-life changes in Jagex's list are confirmed for January: Farming Plots on Foundations, menus closing with the same key that opened them, a bigger Linked radius for crafting from chests, Placed Lodestones on the standard map, and Deposit All leaving the hotbar alone; the rest are being looked at.",
+      "source_id": "s3",
+      "source_url": "https://www.ggrecon.com/articles/runescape-dragonwilds-1-1-1-switch-2-performance-january/",
+      "source_date": "2026-12-19",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GGRecon table: five items marked January (1.1.1); others marked 'Being looked at'.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Dragonwilds' 1.0 update brought the game to consoles in September, and a free Luminance update added Prayer on December 8.",
+      "source_id": "s3",
+      "source_url": "https://www.ggrecon.com/articles/runescape-dragonwilds-1-1-1-switch-2-performance-january/",
+      "source_date": "2026-12-19",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GGRecon: 1.0 release brought it to consoles in September; free Luminance update adding Prayer on December 8.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Nintendo Life describes Dragonwilds as an open-world survival game from Jagex that launched on Switch 2 in September and has been slowly updated since, with the Switch 2 version not where the team wanted it at launch.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "source_date": "2026-12-19T14:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: launched on Switch 2 in September; wasn't exactly where the team wanted it to be at launch; slowly updated.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

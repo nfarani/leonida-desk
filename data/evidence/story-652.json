@@ -1,0 +1,203 @@
+{
+  "packet_id": "story-652",
+  "story_id": 652,
+  "parent_event_id": null,
+  "story_ids": [
+    652
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-20T07:06:43+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 652,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+      "published_at": "2026-12-19T19:28:19+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:48+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 652,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+      "published_at": "2026-12-19T19:41:29+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:48+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source_date": "2026-12-19T19:28:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The secret identity of the developer behind viral indie game Megabonk has been revealed to be none other than YouTuber DaniDev.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: Megabonk Creator Finally Reveals Their Secret Identity",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "source_date": "2026-12-19T19:41:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Megabonk developer Vedinad has been revealed to be YouTuber DaniDev, who confirmed it in a roughly 40-minute video titled \"I Secretly Made a Viral Game\".",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source_date": "2026-12-19T19:28:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: Dani confirmed in a 40-minute video titled 'I Secretly Made a Viral Game' that he is and always has been Megabonk developer Vedinad.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Polygon describes Dani as a Norwegian YouTuber and game developer who returned to YouTube after a four-year hiatus; its description of the video is 41 minutes long.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "source_date": "2026-12-19T19:41:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: after a four-year hiatus, Norwegian YouTuber and game developer Dani returned and revealed he is vedinad; the video runs 41 minutes.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Megabonk began as a response to a challenge from a YouTube commenter saying Dani's games are only popular because he is famous, and the secret identity was meant to let the game succeed on its own quality.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source_date": "2026-12-19T19:28:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: the challenge read 'Dani's games are only popular because he's famous… Try making a viral game without your audience.' The identity was created so Megabonk could survive on its own quality.",
+      "quote": "Dani's games are only popular because he's famous… Try making a viral game without your audience. Or you can't do that?"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Vedinad asked The Game Awards organizer Geoff Keighley in November 2025 to remove Megabonk from the Best Debut Indie Game category, because it was not a debut indie game.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source_date": "2026-12-19T19:28:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: Vedinad personally reached out to Keighley in November 2025 to request Megabonk be removed from Best Debut Indie Game; it wasn't a debut indie game.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Megabonk reached an all-time peak of 117,336 concurrent users on Steam last fall and was back to about 9,000 at the time IGN published, according to SteamDB.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source_date": "2026-12-19T19:28:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN, via SteamDB: all-time peak 117,336 concurrent users; about 9,000 at publication.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "IGN reports Dani said he has permission for people to pirate Megabonk if they cannot afford it; it is his first paid game, and was on sale for $5.49 against a usual $9.99.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source_date": "2026-12-19T19:28:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: on sale for $5.49 instead of $9.99; Dani said he feels awkward taking people's money but gives permission to pirate if you can't afford it.",
+      "quote": "if you can't afford Megabonk, you have my full permission to pirate it or just get it some other way"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Megabonk's Steam page now lists Dani as developer and publisher alongside vedinad, and Polygon says Megabonk is 45% off until Jan. 4.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "source_date": "2026-12-19T19:41:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: Steam page now lists Dani as developer and publisher alongside vedinad; available for 45% off until Jan. 4.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Dani says he will keep working on Megabonk and hopes to add multiplayer soon; Megabonk has received a handful of free updates since launch.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "source_date": "2026-12-19T19:41:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: Dani has revealed he will continue working on it and hopes to add multiplayer soon; a handful of free updates since launch.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Fans suspected Dani because Vedinad is danived spelled backwards, because of the game's style, and because Keighley accidentally revealed Megabonk wasn't a debut indie game.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "source_date": "2026-12-19T19:41:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: fans speculated for these reasons; danived is literally vedinad backward.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The reveal video is titled \"I Secretly Made a Viral Game\".",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source_date": "2026-12-19T19:28:19+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: the 40-minute video is titled 'I Secretly Made a Viral Game'.",
+      "quote": "I Secretly Made a Viral Game"
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Megabonk is a 3D roguelike-action bullet-heaven game, similar to Vampire Survivors, released in summer 2025.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "source_date": "2026-12-19T19:41:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: roguelike-action bullet-heaven indie Megabonk was released in summer 2025; it is a 3D game quite similar to Vampire Survivors.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "A substantial part of the video covers marketing and shows how Dani got Megabonk to the top of the Steam charts, and it doubles as a making-of.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "source_date": "2026-12-19T19:41:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: video serves as a making-of; substantial portion covers marketing, climbing to top of Steam charts.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,212 @@
+{
+  "packet_id": "story-670",
+  "story_id": 670,
+  "parent_event_id": null,
+  "story_ids": [
+    670
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-20T07:06:43+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 670,
+      "publisher": "Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ29uU0tkcmVEdFdpWkc5VzVHX2x3UWRjT0Y4RkFGNzR5dGk3OF9ySU1TTmd4S0R1cVhobFlxbVBHTWhqT3hoRUZaTTdGTWRLem5abEIzZy1wQ2M3YlliNjdOOS1vMnYtMTFzN2licWNGTWdrZzRpTzZfcElMVHBqNzdISXdwQUNpMmhWUTBfamJHUmNYQjliVEI2QVQ?oc=5",
+      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+      "published_at": "2026-12-19T20:30:31+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 670,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+      "published_at": "2026-12-19T20:30:31+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:48+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 670,
+      "publisher": "comicbook.com",
+      "url": "https://comicbook.com/gaming/news/how-to-register-customize-gta-6-tank-the-hauners-ridgway-as-your-personal-vehicle-but-theres-a-catch/",
+      "title": "How to Register & Customize GTA 6 Tank the Hauners Ridgway As Your Personal Vehicle But There's a Catch",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:48+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 670,
+      "publisher": "comingsoon.net",
+      "url": "https://www.comingsoon.net/games/news/2247203-gta-6-player-registers-military-tank-glitch",
+      "title": "GTA 6 Player Pulls Off Wild Garage Glitch to Make a Military Tank Their Own",
+      "published_at": "2026-12-16",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:48+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ29uU0tkcmVEdFdpWkc5VzVHX2x3UWRjT0Y4RkFGNzR5dGk3OF9ySU1TTmd4S0R1cVhobFlxbVBHTWhqT3hoRUZaTTdGTWRLem5abEIzZy1wQ2M3YlliNjdOOS1vMnYtMTFzN2licWNGTWdrZzRpTzZfcElMVHBqNzdISXdwQUNpMmhWUTBfamJHUmNYQjliVEI2QVQ?oc=5",
+      "source_date": "2026-12-19T20:30:31+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank Kotaku",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "source_date": "2026-12-19T20:30:31+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "With the aid of an SUV and a pile of tires, a now-viral clip shows players how they can register a war machine as if it were any other vehicle",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Kotaku reports a newly spotted GTA 6 glitch that appears to let players register a tank and customize it like other vehicles.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "source_date": "2026-12-19T20:30:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: 'One newly spotted glitch ... if pulled off correctly it seems you will not only register a tank to keep, but customize it like your other vehicles.' Based on a clip shared on X.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Normally garages will not accept tracked vehicles such as police cruisers or military rigs, and they cannot be registered for continual use.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "source_date": "2026-12-19T20:30:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: normally garages won't allow tracked vehicles; you can't register them beyond the temporary joyride.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "In the clip Kotaku describes, the player uses a separate SUV to nudge a pile of tires under the garage door at Watkins Auto Parts, propping it open when the shutter tries to reject the tank, during the Chapter 2 mission 'Take A Vehicle to Moses'.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "source_date": "2026-12-19T20:30:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: mission 'Take A Vehicle to Moses'; player nudges tires underneath the garage door with an SUV to keep it open; story progresses with the tank.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Kotaku says the tank is obtained through the side quests of President Russo's Bunkers, and that the clip shows customization options appearing and working.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "source_date": "2026-12-19T20:30:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: you'll need to comb through the side quests of President Russo's Bunkers; customization options appear and fully function.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "ComicBook.com names the vehicle as the Hauners Ridgway, found parked inside an old bunker after finishing the President Russo's Bunker questline that starts with Jose Bermudez at the Friends and Freedom memorial in downtown Vice City, and says it can be recalled via the Scooter Bros app once registered.",
+      "source_id": "s3",
+      "source_url": "https://comicbook.com/gaming/news/how-to-register-customize-gta-6-tank-the-hauners-ridgway-as-your-personal-vehicle-but-theres-a-catch/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ComicBook.com: Ridgway parked inside bunker after questline with Jose Bermudez; once registered it can be recalled through the Scooter Bros app like a personal vehicle.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "ComicBook.com says the trick can be done as early as Chapter 2, when Moses' garage first becomes available, and warns it is a glitch that could be patched in a future update.",
+      "source_id": "s3",
+      "source_url": "https://comicbook.com/gaming/news/how-to-register-customize-gta-6-tank-the-hauners-ridgway-as-your-personal-vehicle-but-theres-a-catch/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ComicBook.com: can be done as early as Chapter 2; 'subject to potentially being patched in a future update'.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "ComingSoon.net, citing PlayStation LifeStyle, reports a separate clip posted on X on 16 December in which a player had the Hauners Ridgway registered at Watkins Auto Parts, where the in-game message reads 'Moses has registered you as the owner of this vehicle.'",
+      "source_id": "s4",
+      "source_url": "https://www.comingsoon.net/games/news/2247203-gta-6-player-registers-military-tank-glitch",
+      "source_date": "2026-12-16",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ComingSoon.net (originally reported on PlayStation LifeStyle): clip by @BADZOmvp dated Dec 16, 2026; on-screen notification states Moses has registered you as the owner.",
+      "quote": "Moses has registered you as the owner of this vehicle."
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "In that account the player customized paint color and personalized license plates, and Moses says 'You all set. That one's free, the next one you pay for.'",
+      "source_id": "s4",
+      "source_url": "https://www.comingsoon.net/games/news/2247203-gta-6-player-registers-military-tank-glitch",
+      "source_date": "2026-12-16",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ComingSoon.net: shop lets the player change paint color and add personalized license plates; Moses says the line.",
+      "quote": "You all set. That one’s free, the next one you pay for."
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Kotaku notes that after launch players found a bug allowing first-person play, which a patch removed before players found a new bug days later, and says it is yet to be seen whether Rockstar will patch the tank glitch.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "source_date": "2026-12-19T20:30:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: first-person bug patched out, new one found days later; unclear whether Rockstar will patch the tank glitch.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The mission in which the glitch occurs is called \"Take A Vehicle to Moses\".",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "source_date": "2026-12-19T20:30:31+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Chapter 2 mission 'Take A Vehicle to Moses'.",
+      "quote": "Take A Vehicle to Moses"
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Kotaku calls the vehicle a 'vintage tank' while ComicBook.com and ComingSoon.net name it the Hauners Ridgway, described as an armored vehicle; the clips credited (Themalickwrld for Kotaku, @BADZOmvp for ComingSoon) and the exact steps differ between outlets.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

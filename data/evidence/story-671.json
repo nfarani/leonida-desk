@@ -1,0 +1,170 @@
+{
+  "packet_id": "story-671",
+  "story_id": 671,
+  "parent_event_id": null,
+  "story_ids": [
+    671
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-20T07:06:43+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 671,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
+      "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+      "published_at": "2026-12-19T20:39:04+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:49+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 671,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739",
+      "title": "Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment”",
+      "published_at": "2026-12-19T22:14:46+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:49+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
+      "source_date": "2026-12-19T20:39:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver, with whom she co-stars in “Paper Tiger,” the “Lost in Translation” actress explained […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment”",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739",
+      "source_date": "2026-12-19T22:14:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "\"I've been trying to find something to do with Rob for a long time,\" the actress said of boarding Matt Reeves' upcoming DC sequel.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Scarlett Johansson told Vanity Fair she had long wanted to work with Robert Pattinson and asked whether there was a part for her in The Batman Part II.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
+      "source_date": "2026-12-19T20:39:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: speaking with Vanity Fair alongside Adam Driver, she said she'd been trying to find something with Rob; when she knew he was doing Batman she asked if there was anything for her.",
+      "quote": "I’ve been trying to find something to do with Rob for a long time"
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Johansson says Pattinson told her there was a great role for her, and she then reached out to director Matt Reeves.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
+      "source_date": "2026-12-19T20:39:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety quoting Vanity Fair interview.",
+      "quote": "There is a part that is a great role for you."
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Johansson says she cannot say much about her character because she is under the veil of secrecy.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
+      "source_date": "2026-12-19T20:39:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: she couldn't say too much about her character.",
+      "quote": "I’m under the veil of secrecy"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The Batman Part II is currently set for Feb. 18, 2028, after moving from Oct. 2, 2026 to Oct. 1, 2027 and then to the current date.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
+      "source_date": "2026-12-19T20:39:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: release-date history.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Variety reports Matt Reeves stepped away from production for a family matter and Steven Soderbergh will complete the film and take over principal photography.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
+      "source_date": "2026-12-19T20:39:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: delay in part due to Reeves stepping away; Soderbergh will complete the film and take over principal photography.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Hollywood Reporter says Johansson's first public comments on the role last month were that it gave her a lot of existential angst and was hard to crack.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739",
+      "source_date": "2026-12-19T22:14:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: first public comments last month; 'a lot of existential angst'.",
+      "quote": "a lot of existential angst"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Sebastian Stan, Charles Dance, Brian Tyree Henry and Sebastian Koch have also joined The Batman Part II, and Johansson's other film Paper Tiger, directed by James Gray, was released on digital video-on-demand on Dec. 15.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739",
+      "source_date": "2026-12-19T22:14:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: Along with Johansson, Stan, Dance, Henry and Koch have joined; Paper Tiger released on digital VOD Dec. 15.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "THR says production briefly paused in October after Reeves stepped away, and Soderbergh stepped in later that month with the studio's support.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739",
+      "source_date": "2026-12-19T22:14:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: production briefly paused in October; later that month with studio support, Soderbergh stepped in to help complete principal photography.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Johansson's quoted words about Pattinson, from Vanity Fair as reported by Variety.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
+      "source_date": "2026-12-19T20:39:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety quotes: 'I also love Rob’s work so much too, and I’ve been trying to find something to do with Rob for a long time'.",
+      "quote": "I’ve been trying to find something to do with Rob for a long time"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

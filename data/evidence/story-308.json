@@ -1,0 +1,150 @@
+{
+  "packet_id": "story-308",
+  "story_id": 308,
+  "parent_event_id": null,
+  "story_ids": [
+    308
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-20T07:06:43+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 308,
+      "publisher": "The Verge (tech)",
+      "url": "https://theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "published_at": "2026-12-18T14:18:28+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:49+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 308,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/google-pixel-11a-retail-leak-specs-3748143",
+      "title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
+      "published_at": "2026-12-18T11:22:26+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 308,
+      "publisher": "notebookcheck.net",
+      "url": "https://www.notebookcheck.net/Google-s-unreleased-Pixel-11a-leaks-before-launch-with-Tensor-G6-and-3-300-nit-screen.1482529.0.html",
+      "title": "Google's unreleased Pixel 11a leaks before launch with Tensor G6 and 3,300-nit screen",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-20T07:07:49+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Verge (tech) published a piece headlined: Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source_date": "2026-12-18T14:18:28+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
+      "source_id": "s2",
+      "source_url": "https://androidauthority.com/google-pixel-11a-retail-leak-specs-3748143",
+      "source_date": "2026-12-18T11:22:26+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google's next mid-ranger is shaping up to be a substantial upgrade.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The Verge reports that an Australian electronics retailer appears to have leaked Google Pixel 11a details: a Redditor photographed a JB Hi-Fi display before Google has officially announced the phone.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source_date": "2026-12-18T14:18:28+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: a Redditor snapped a photo of a display at a JB Hi-Fi store, as spotted by Android Authority; Google has not officially announced it.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The display lists the Tensor G6 chipset, skipping the Tensor G5, and 8GB of RAM, the same as the Pixel 10a.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source_date": "2026-12-18T14:18:28+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: 11A will use Tensor G6 and skip G5; same 8GB RAM as 10A.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The 6.3-inch display is listed as brighter, rising from 3,000 to 3,300 nits; colors appear to be green, pink, silver and black; the selfie camera gets improved autofocus.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source_date": "2026-12-18T14:18:28+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: 3,000 to 3,300 nits; green, pink, silver, black; upgraded selfie camera with improved autofocus.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The listing claims over 36 hours of battery life, against Google's over-30-hour estimate for the Pixel 10a; the 11a's exact battery capacity is not known.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source_date": "2026-12-18T14:18:28+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: over 36 hours; 10A estimated over 30 hours with 5,100mAh battery; exact specs of 11A's battery aren't known.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Notebookcheck says the Reddit user posted a photo from the interactive display and comparison tool at JB Hi-Fi, that the phone was not in stock, and that the listing says 'a massive 60% boost in processing speed' and charges quickly.",
+      "source_id": "s3",
+      "source_url": "https://www.notebookcheck.net/Google-s-unreleased-Pixel-11a-leaks-before-launch-with-Tensor-G6-and-3-300-nit-screen.1482529.0.html",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Notebookcheck: u/Alphabet_pasta posted photo on r/pixel_phones; display promises a massive 60% boost in processing speed; Google says it charges quickly.",
+      "quote": "a massive 60% boost in processing speed"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Notebookcheck says most details match a July leak from Mystic Leaks, which claimed 3,350 nits rather than 3,300; Google hasn't announced the phone, Notebookcheck can't verify the photo, and previous reports put the launch around March 2027.",
+      "source_id": "s3",
+      "source_url": "https://www.notebookcheck.net/Google-s-unreleased-Pixel-11a-leaks-before-launch-with-Tensor-G6-and-3-300-nit-screen.1482529.0.html",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Notebookcheck: matches July leak apart from brightness (3,350 vs 3,300); can't verify; launch around March 2027.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
