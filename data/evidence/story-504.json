@@ -1,0 +1,174 @@
+{
+  "packet_id": "story-504",
+  "story_id": 504,
+  "parent_event_id": null,
+  "story_ids": [
+    504
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-21T07:06:35+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 504,
+      "publisher": "Eurogamer",
+      "url": "https://eurogamer.net/queens-domain-500000-copies-sold",
+      "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "published_at": "2026-12-20T12:31:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:07:45+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 504,
+      "publisher": "Eurogamer",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53enVjOGVqOU9uQ3NwektyTzljc3ByQWJzZ0NCRHpTZWYyTklINXRPeVk2Wll4c0R4a0ZrLXEwM1NSemRUV0g0Q1RtWThYMzdPX05lSThUTERpTGNEVkF2WEk5NFpPS2lsNXc?oc=5",
+      "title": "King's Field-inspired RPG Queen's Domain has sold 500,000 copies, and it was made by just two people",
+      "published_at": "2026-12-20T12:31:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 504,
+      "publisher": "destroy all fanboys!",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFEtczlBM0JwNHVNWkJOQU5aZGs1MGRqamZWODd3aFQzRm5kb0I0TU9QLWhzUHd6NjI3MldDMC1pLVJsbVlrM0dSSktSMHR6bjZfVUVOZzVxemE4SUFTLWk0MWx4VTIzRG82RjFuandvcjVRb2tCRjBRazFoVENRcUF1YmNiUzBUXzAyVWV3?oc=5",
+      "title": "Queen's Domain Sells 500,000 Copies on Steam",
+      "published_at": "2026-12-20T09:53:30+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 504,
+      "publisher": "vgchartz.com",
+      "url": "https://www.vgchartz.com/article/469722/queens-domain-sales-top-300000-units/",
+      "title": "Queen's Domain Sales Top 300,000 Units",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:08:48+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Eurogamer published a piece headlined: Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/queens-domain-500000-copies-sold",
+      "source_date": "2026-12-20T12:31:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Eurogamer published a piece headlined: King's Field-inspired RPG Queen's Domain has sold 500,000 copies, and it was made by just two people",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53enVjOGVqOU9uQ3NwektyTzljc3ByQWJzZ0NCRHpTZWYyTklINXRPeVk2Wll4c0R4a0ZrLXEwM1NSemRUV0g0Q1RtWThYMzdPX05lSThUTERpTGNEVkF2WEk5NFpPS2lsNXc?oc=5",
+      "source_date": "2026-12-20T12:31:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "King's Field-inspired RPG Queen's Domain has sold 500,000 copies, and it was made by just two people Eurogamer.net",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "destroy all fanboys! published a piece headlined: Queen's Domain Sells 500,000 Copies on Steam",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFEtczlBM0JwNHVNWkJOQU5aZGs1MGRqamZWODd3aFQzRm5kb0I0TU9QLWhzUHd6NjI3MldDMC1pLVJsbVlrM0dSSktSMHR6bjZfVUVOZzVxemE4SUFTLWk0MWx4VTIzRG82RjFuandvcjVRb2tCRjBRazFoVENRcUF1YmNiUzBUXzAyVWV3?oc=5",
+      "source_date": "2026-12-20T09:53:30+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Queen's Domain Sells 500,000 Copies on Steam destroy all fanboys!",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Queen's Domain, a retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/queens-domain-500000-copies-sold",
+      "source_date": "2026-12-20T12:31:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer opening line.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The developer announced the milestone in a Steam post on 17 December; publisher Future Friends Games said it has reached the bestseller charts on Steam and Switch 2.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/queens-domain-500000-copies-sold",
+      "source_date": "2026-12-20T12:31:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Queen's Domain launched on 30 October on PC, PS5, Xbox Series X/S and Switch 2, passed 100,000 copies in less than five days and 300,000 in November (as reported by RPG Site).",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/queens-domain-500000-copies-sold",
+      "source_date": "2026-12-20T12:31:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The game takes its cue from FromSoftware's King's Field; the player searches for their father on the Isle of Neasied. Freshly Baked Games previously released ambient exploration game The New Flesh in summer 2025.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/queens-domain-500000-copies-sold",
+      "source_date": "2026-12-20T12:31:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Eurogamer gave the game five out of five stars, and it is currently 20 percent off on Steam.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/queens-domain-500000-copies-sold",
+      "source_date": "2026-12-20T12:31:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "VGChartz reports the developer announced 300,000 copies sold, up from 100,000 as of 5 November; the developer wrote 'We have officially sold 300,000 copies!!!'",
+      "source_id": "s4",
+      "source_url": "https://www.vgchartz.com/article/469722/queens-domain-sales-top-300000-units/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VGChartz",
+      "quote": "We have officially sold 300,000 copies"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

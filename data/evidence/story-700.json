@@ -1,0 +1,126 @@
+{
+  "packet_id": "story-700",
+  "story_id": 700,
+  "parent_event_id": null,
+  "story_ids": [
+    700
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-21T07:11:04+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 700,
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline",
+      "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "published_at": "2026-12-20T21:40:12+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:11:04+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 700,
+      "publisher": "cbsnews.com",
+      "url": "https://www.cbsnews.com/news/apple-settlement-iphone-siri-claim/",
+      "title": "Have an iPhone 15 or 16? File a claim by December 21 for up to $95",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:11:04+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "9to5Mac published a piece headlined: Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline",
+      "source_date": "2026-12-20T21:40:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you could be entitled to a payment. more…",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Monday, December 21 is the deadline to file a claim in Apple's $250 million settlement over delayed Siri and Apple Intelligence features; Apple settled the class action without admitting wrongdoing.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline",
+      "source_date": "2026-12-20T21:40:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "To qualify you must live in the US and be the original purchaser of an eligible iPhone in the US between June 10, 2024 and March 29, 2025; personal and business purchases qualify but devices bought for resale are excluded; you must confirm you expected Apple Intelligence Siri features you did not receive.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline",
+      "source_date": "2026-12-20T21:40:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The settlement administrator puts the potential payout at $25 per eligible iPhone, which could go up or down with the number of valid claims, with a maximum of $95 per device; final court approval is still needed, with a hearing currently scheduled for February 24, 2027.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline",
+      "source_date": "2026-12-20T21:40:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "To claim, copy the iPhone serial number from Settings > General > About, visit the settlement website and select File A Claim; if you lack the serial number you can give the Apple Account email and phone number; multiple iPhones need separate claims.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline",
+      "source_date": "2026-12-20T21:40:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "CBS News reports eligible devices are the iPhone 15 Pro, iPhone 15 Pro Max and any iPhone 16 model; claims are filed at SmartphoneAISettlement.com, per a Clarkson Law Firm spokesperson, with payment by PayPal, Venmo, direct deposit or check, one cash payment per eligible device.",
+      "source_id": "s2",
+      "source_url": "https://www.cbsnews.com/news/apple-settlement-iphone-siri-claim/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "CBS News",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Co-lead counsel Ryan Clarkson called the fund 'the largest false advertising settlement in history'; Apple declined to comment and the settlement agreement says it is not an admission of liability or wrongdoing.",
+      "source_id": "s2",
+      "source_url": "https://www.cbsnews.com/news/apple-settlement-iphone-siri-claim/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "CBS News",
+      "quote": "the largest false advertising settlement in history"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

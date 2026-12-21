@@ -1,0 +1,177 @@
+{
+  "packet_id": "story-763",
+  "story_id": 763,
+  "parent_event_id": null,
+  "story_ids": [
+    763
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-21T07:06:53+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 763,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165",
+      "title": "Lance Henriksen, Actor in ‘Aliens’ and ‘Millennium,’ Dies at 86",
+      "published_at": "2026-12-21T02:35:07+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:07:08+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 763,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004",
+      "title": "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
+      "published_at": "2026-12-21T03:07:35+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:07:08+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 763,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414",
+      "title": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
+      "published_at": "2026-12-21T03:17:35+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:07:08+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: Lance Henriksen, Actor in ‘Aliens’ and ‘Millennium,’ Dies at 86",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165",
+      "source_date": "2026-12-21T02:35:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deeply committed to his work, he also was memorable in ‘Pumpkinhead,’ ‘Near Dark,’ ‘Hard Target’ and lots more.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004",
+      "source_date": "2026-12-21T03:07:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Lance Henriksen, who played the android Bishop in the “Alien” franchise, starred in Fox’s cult hit series “Millennium” and played the police detective in the original “The Terminator,” died Dec. 17. He was 86. His obit was posted on his official Facebook page. “Family and friends will remember his generous spirit, his impish and often […]",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Deadline published a piece headlined: Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414",
+      "source_date": "2026-12-21T03:17:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Lance Henriksen, the intense actor who often stole scenes from bigger stars in projects such as Aliens, Millennium and The X-Files, has died. The news of his passing on December 17 was announced in a post to the actor’s X account. He was 86. In director James Cameron’s Aliens, Henriksen played the android Bishop. He […]",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Lance Henriksen, the actor known for Aliens and Millennium, has died aged 86; his family announced he died on Thursday (17 December).",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165",
+      "source_date": "2026-12-21T02:35:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR obituary dated 20 Dec 2026 says he died Thursday, family announced; Variety and Deadline give Dec. 17.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Henriksen played the android Bishop in Aliens (1986) and appeared in Alien 3, and played Detective Hal Vukovich in the original The Terminator.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004",
+      "source_date": "2026-12-21T03:07:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety obituary describes Bishop in Aliens, Alien 3, and the detective role in The Terminator (1984).",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "In Alien 3 and Alien vs. Predator he played Weyland Industries founder Charles Bishop Weyland, a role he reprised in several games based on the films.",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414",
+      "source_date": "2026-12-21T03:17:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline obituary states this; Variety adds the 2007 game CR: Alien vs. Predator and 2013's Aliens: Colonial Marines.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Henriksen did a great deal of voiceover work, including voicing Kerchak in Disney's 1999 Tarzan and working on numerous video games.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004",
+      "source_date": "2026-12-21T03:07:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety obituary.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "In Chris Carter's Fox series Millennium, Henriksen played former FBI agent Frank Black, and Carter called him his 'first and last' choice for the role.",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414",
+      "source_date": "2026-12-21T03:17:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline obituary: Carter described Henriksen as his 'first and last' choice.",
+      "quote": "first and last"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Henriksen earned three Golden Globe nominations for Millennium, one for each season; he lived in Washington state after retiring about three years ago, his manager Jane Henriksen told THR.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165",
+      "source_date": "2026-12-21T02:35:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR obituary.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "He is survived by his children Alcamy and Sage, son-in-law Drew, grandson Lazlo and his partner Jane; the family suggests donations to Children of the Night and Sea Shepherd Conservation Society in lieu of flowers.",
+      "source_id": "s3",
+      "source_url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414",
+      "source_date": "2026-12-21T03:17:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline obituary.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Jane Henriksen is called his ex-wife and manager by THR, but his partner/'best friend' by Deadline and other outlets",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

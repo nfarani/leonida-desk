@@ -1,0 +1,185 @@
+{
+  "packet_id": "story-611",
+  "story_id": 611,
+  "parent_event_id": null,
+  "story_ids": [
+    611
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-21T07:06:35+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 611,
+      "publisher": "Eurogamer",
+      "url": "https://eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "published_at": "2026-12-20T17:18:10+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:07:45+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 611,
+      "publisher": "Eurogamer",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX3ptZU41UDUtdVU1YURPc3RzNjlpU182a2dOdFl3SzBvazhsZ3VRRjdjSllwS3kxTDJucS1nWXprTHNmNTZ0SENIdjE0aGx1cVZhdnFBOUFRRjl2bnJvZmF0S2JBbGFlTlNTLXNCaWRKZDAzN1VaZmVHbHBfUzV2SGlR?oc=5",
+      "title": "Steam players spent just 10 percent of their time on 2026's new games this year",
+      "published_at": "2026-12-20T17:18:10+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 611,
+      "publisher": "TechPowerUp",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTJVdEF0bUdyOG1iVHQ2T29aNWYySy1xZ2FwSDMycXRmX3NFOW5mUmV0OFF3WF8yT1lhWjVfVjFvUkFxcE81cmVoaGx5RVFCQUREQmowSmxFb0s3a2htYWFYN1kwWVR0Vm1IWldqekJNV3VsMVNLXzl4MXJSem94Rm03M2piMFVkdUpDMGRrZ3NidE5Gak91UV9UbjTSAaIBQVVfeXFMT1FYYTZVeHlGc0UzOUt2RFd6aFpwR0JXcHY3djJ5UHktT0FRcFlkQVVHek5iLVFRQklPRkVuX2FEWDE3UXhoaWIweWotQUFCcmVncDRILTBRbUdta3RVSzA5UW02dGtSdWg1b1FxRVhMODRWcjExcGtGc1ktUTZvSGlrTWVVbFp2NkRiQmRnVXJPVzJYN1I0YUJHMnV0TE0tVWlR?oc=5",
+      "title": "Steam Players Spent Most of 2026 Playing Games From Years Ago",
+      "published_at": "2026-12-20T23:58:38+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 611,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487",
+      "title": "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:08:47+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Eurogamer published a piece headlined: Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "source_date": "2026-12-20T17:18:10+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Eurogamer published a piece headlined: Steam players spent just 10 percent of their time on 2026's new games this year",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX3ptZU41UDUtdVU1YURPc3RzNjlpU182a2dOdFl3SzBvazhsZ3VRRjdjSllwS3kxTDJucS1nWXprTHNmNTZ0SENIdjE0aGx1cVZhdnFBOUFRRjl2bnJvZmF0S2JBbGFlTlNTLXNCaWRKZDAzN1VaZmVHbHBfUzV2SGlR?oc=5",
+      "source_date": "2026-12-20T17:18:10+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Steam players spent just 10 percent of their time on 2026's new games this year Eurogamer.net",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "TechPowerUp published a piece headlined: Steam Players Spent Most of 2026 Playing Games From Years Ago",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTJVdEF0bUdyOG1iVHQ2T29aNWYySy1xZ2FwSDMycXRmX3NFOW5mUmV0OFF3WF8yT1lhWjVfVjFvUkFxcE81cmVoaGx5RVFCQUREQmowSmxFb0s3a2htYWFYN1kwWVR0Vm1IWldqekJNV3VsMVNLXzl4MXJSem94Rm03M2piMFVkdUpDMGRrZ3NidE5Gak91UV9UbjTSAaIBQVVfeXFMT1FYYTZVeHlGc0UzOUt2RFd6aFpwR0JXcHY3djJ5UHktT0FRcFlkQVVHek5iLVFRQklPRkVuX2FEWDE3UXhoaWIweWotQUFCcmVncDRILTBRbUdta3RVSzA5UW02dGtSdWg1b1FxRVhMODRWcjExcGtGc1ktUTZvSGlrTWVVbFp2NkRiQmRnVXJPVzJYN1I0YUJHMnV0TE0tVWlR?oc=5",
+      "source_date": "2026-12-20T23:58:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Steam Players Spent Most of 2026 Playing Games From Years Ago TechPowerUp",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Just 10 percent of all playtime on Steam in 2026 went to games released in 2026, according to Steam Replay 2026, down from 14 percent in 2025 and 15 percent in 2024.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "source_date": "2026-12-20T17:18:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer, spotted by Kotaku.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Games released between one and seven years ago accounted for 42 percent of playtime; games released eight or more years ago took 46 percent, up from 40 percent last year.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "source_date": "2026-12-20T17:18:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The median Steam user played four games, unlocked 10 achievements and had a longest daily streak of six days. Valve will publish a Best of Steam 2026 round-up on 29 December.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "source_date": "2026-12-20T17:18:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Earlier this month Valve cancelled its February 2027 Steam Next Fest because it could not handle the number of submissions, and Steam recorded its first-ever November revenue drop, which Eurogamer says appears down to the launch of console exclusive GTA 6.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "source_date": "2026-12-20T17:18:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer; the GTA 6 link is Eurogamer's reading ('appears to be').",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Kotaku's list of Steam new-game playtime shares: 17 percent in 2022 (as stated by Kotaku), 9 percent in 2023, 15 percent in 2024, 14 percent in 2025 and 10 percent in 2026; Kotaku calls 2026 the third year in a row of decline from 2024 and says 88 percent went to older games.",
+      "source_id": "s4",
+      "source_url": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku, published 15 Dec 2026",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Steam Replay 2026 went live on 15 December. Kotaku's reading: with Steam filling with AI-generated games, expensive games, a weak economy and pricier hardware, people may stick with older games; it says the problem is industry-wide.",
+      "source_id": "s4",
+      "source_url": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku; opinion/analysis by the outlet",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Kotaku lists new-game share of Steam playtime in past Replays: 17 percent in 2022, 9 percent in 2023, 15 percent in 2024 and 14 percent in 2025; Kotaku headlines 2026's drop as the third year in a row of decline in the share and says 88 percent of 2026 playtime went to games a year old or older.",
+      "source_id": "s4",
+      "source_url": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku, 15 Dec 2026",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

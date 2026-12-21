@@ -1,0 +1,150 @@
+{
+  "packet_id": "story-551",
+  "story_id": 551,
+  "parent_event_id": null,
+  "story_ids": [
+    551
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-21T07:10:11+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 551,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+      "title": "Free PS5 Open World Ananta's Microtransactions Revealed",
+      "published_at": "2026-12-20T13:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-21T07:10:31+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 551,
+      "publisher": "Push Square",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGRyRzluV2R2UDdvMXRFLTh3LXlNVjlfdUxkUk0xUkJYUzBEMS1CWWh4THFvT0V4MkMwZFp5TEJMcS1Lc3lOZ2Utd3pMTEF1X3Ayd0VUMFRQWEpPTkpSMzltalVtam9nUVE3Snh5UWFEcURIQnlrQVBjV0dmY0NtNXBXTV9jVDUwZlk3STI3c2plY2dfYnkzc3VB?oc=5",
+      "title": "Free PS5 Open World Ananta's Microtransactions Revealed",
+      "published_at": "2026-12-20T13:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 551,
+      "publisher": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+      "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
+      "published_at": null,
+      "tier": 0,
+      "source_type": "primary",
+      "opened": true,
+      "opened_at": "2026-12-21T07:10:31+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Free PS5 Open World Ananta's Microtransactions Revealed",
+      "source_id": "s1",
+      "source_url": "https://pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+      "source_date": "2026-12-20T13:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Cosmix invasion. There have been massive questions about how free-to-play open world Ananta will be monetised, and finally we have our first look. As part of its pre-release listing, the App Store has assigned several microtransactions to the NetEase published title, which give us a look at the type of currencies that will be available in the final game. Read the full article on pushsquare.com",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Free PS5 Open World Ananta's Microtransactions Revealed",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGRyRzluV2R2UDdvMXRFLTh3LXlNVjlfdUxkUk0xUkJYUzBEMS1CWWh4THFvT0V4MkMwZFp5TEJMcS1Lc3lOZ2Utd3pMTEF1X3Ayd0VUMFRQWEpPTkpSMzltalVtam9nUVE3Snh5UWFEcURIQnlrQVBjV0dmY0NtNXBXTV9jVDUwZlk3STI3c2plY2dfYnkzc3VB?oc=5",
+      "source_date": "2026-12-20T13:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Free PS5 Open World Ananta's Microtransactions Revealed Push Square",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Ananta's pre-release App Store listing shows a currency called Cosmix in six packs: 60 for $0.95, 300 for $4.59, 980 for $14.99, 1,980 for $30.49, 3,280 for $50.90 and 6,480 for $99.99; Push Square says this is accurate for the App Store at publication and may differ on PS5 or change before launch.",
+      "source_id": "s1",
+      "source_url": "https://pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+      "source_date": "2026-12-20T13:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Push Square says Ananta is not a traditional gacha game because all characters are free, and that the developer has insisted microtransactions are cosmetics only, though it would not confirm at Gamescom whether costumes will have a gacha attached.",
+      "source_id": "s1",
+      "source_url": "https://pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+      "source_date": "2026-12-20T13:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square, Sammy Barker",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The App Store listing also shows a Monthly Perks purchase ($4.59) and two Battle Pass versions, Premium ($9.99) and Extreme ($18.99); Push Square's guesses about what each item does are its own speculation.",
+      "source_id": "s1",
+      "source_url": "https://pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+      "source_date": "2026-12-20T13:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The PlayStation Blog says the urban open-world RPG Ananta launches on PlayStation 5 on January 15, 2027, and was written by Kun Lin, Global Publishing Lead at Naked Rain Studio.",
+      "source_id": "s3",
+      "source_url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "PlayStation Blog, 7 Dec 2026",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "In Ananta you arrive in Nova City as a newly appointed Captain of the Anti-Chaos Directorate, rebuild the agency by taking missions and recruiting companions, and use social media fame after going viral as the 'Yeet Master'; you can swap between characters such as Taffy, Richie and Seymour during missions.",
+      "source_id": "s3",
+      "source_url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "PlayStation Blog",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Two cities are described: Nova City, with arcades, cat cafes, radio stations and building your own ride, and Chongxiao, inspired by modern China with Shanghai and Hangzhou landmarks; combat draws on kung fu movies, with hidden masters teaching styles you can switch between.",
+      "source_id": "s3",
+      "source_url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+      "source_date": null,
+      "verification": "CONFIRMED",
+      "evidence": "PlayStation Blog",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
