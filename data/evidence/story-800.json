@@ -1,0 +1,207 @@
+{
+  "packet_id": "story-800",
+  "story_id": 800,
+  "parent_event_id": null,
+  "story_ids": [
+    800
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-22T07:08:44+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 800,
+      "publisher": "Nintendo Life",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWkVnbkVOVFh2bXBKdDN1Z182aGhxU3d5N2VYNWgtY2pxdVJncUlBMld3WmJ2SVhkc2RxaTBOSXBhcTlxN0hxb2ZCRC14dHlBOURwRGJSRnN4MGxJWDc4NjRLOEtIeGVXWWRzX0xxOVNnM1Y5R2tRcGgwWnZTVnJZZldYSW0xS1FGVEQ5Tmtwd2I1bXY2MXRnZ3B3VTJSMWxLOXRoM0FENVVLbnhQX1RUWDZ6TkxQTTdOQVZYcUl4clNzRlJiNjB6MEUzUHhnX3luR0lmX0J6dXFBcGs2aWc?oc=5",
+      "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns (US)",
+      "published_at": "2026-12-22T03:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 800,
+      "publisher": "Nintendo Life",
+      "url": "https://nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+      "published_at": "2026-12-22T03:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:09:06+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 800,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "title": "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
+      "published_at": "2026-12-17",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:09:06+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 800,
+      "publisher": "gamesbeat.com",
+      "url": "https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/",
+      "title": "Grand Theft Auto VI sets records for November (and every other month) | Circana",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:09:06+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Nintendo Life published a piece headlined: GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns (US)",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWkVnbkVOVFh2bXBKdDN1Z182aGhxU3d5N2VYNWgtY2pxdVJncUlBMld3WmJ2SVhkc2RxaTBOSXBhcTlxN0hxb2ZCRC14dHlBOURwRGJSRnN4MGxJWDc4NjRLOEtIeGVXWWRzX0xxOVNnM1Y5R2tRcGgwWnZTVnJZZldYSW0xS1FGVEQ5Tmtwd2I1bXY2MXRnZ3B3VTJSMWxLOXRoM0FENVVLbnhQX1RUWDZ6TkxQTTdOQVZYcUl4clNzRlJiNjB6MEUzUHhnX3luR0lmX0J6dXFBcGs2aWc?oc=5",
+      "source_date": "2026-12-22T03:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns (US) Nintendo Life",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Nintendo Life published a piece headlined: GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+      "source_id": "s2",
+      "source_url": "https://nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "source_date": "2026-12-22T03:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Here are the best-selling games of November in the US. November was a huge month in video game history ( and also on the Switch 2 ), and we've now got a look at the US chart data. Read the full article on nintendolife.com",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Call of Duty: Modern Warfare 4, the top seller in October, fell to third in November; Circana does not provide sales figures in its chart.",
+      "source_id": "s2",
+      "source_url": "https://nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "source_date": "2026-12-22T03:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: MW4 dropped from top to third; note that sales figures are not provided.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Circana says GTA VI's debut was the biggest video game launch in US history in dollar sales, and it is now the best-selling game life-to-date across both PS5 and Xbox Series in dollar sales.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "source_date": "2026-12-17",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: GTA VI's debut became the biggest launch in US history by dollar sales per Circana; best-selling life-to-date on PS5 and Xbox Series.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The Legend of Zelda: Ocarina of Time (2026) debuted second in November and became the best-selling Switch 2 game life-to-date in dollar sales, passing Donkey Kong Bananza.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "source_date": "2026-12-17",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Ocarina of Time debuted at No. 2 and passed Donkey Kong Bananza as best-selling Switch 2 game in life-to-date dollar sales.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The top two games in November's top 10 accounted for more than 93% of the total sales of all titles in that top 10, according to Circana's Mat Piscatella.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "source_date": "2026-12-17",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Piscatella: top two games accounted for more than 93% of the top 10's total sales.",
+      "quote": "the top two games in November’s top 10 accounted for more than 93% of the total sales of all titles in that top 10"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Grand Theft Auto V jumped from No. 18 to No. 9 in November; Piscatella said its average sales price was $23, and speculated that this may have appealed to people unsure about buying GTA VI yet.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "source_date": "2026-12-17",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes Piscatella on GTA V's rise and $23 average price, flagged as his speculation.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Circana says overall software spending rose 27% year over year, digital console game spending grew 386%, spending on new physical games rose 87%, and hardware spending rose 56%.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "source_date": "2026-12-17",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku reports 27% software, 386% digital console, 87% new physical, 56% hardware.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The Switch 2 led hardware in unit and dollar sales, followed by PS5 and Xbox Series; it is 19% ahead of the original Switch's pace but is now the fifth fastest-selling platform in US history behind Wii, GBA, GBC and PS2.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "source_date": "2026-12-17",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku hardware section.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "GTA VI is projected to be the best-selling game of 2026 in the US, with Ocarina of Time currently fourth.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "source_date": "2026-12-17",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: GTA VI currently projected best-selling game of the year; Ocarina of Time No. 4.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Piscatella said it is highly likely that supply constraints affected November hardware spending; hardware dollar sales rose 82% for Switch 2, 26% for PS5 and 207% for Xbox Series, and accessories spending set a November record, up 22%.",
+      "source_id": "s4",
+      "source_url": "https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GamesBeat reports the platform percentages, the supply-constraint remark and accessories growth.",
+      "quote": "It is highly likely that supply constraints impacted November hardware spending"
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Call of Duty: Modern Warfare 4, the top seller in October, fell to third in November; the chart does not include sales figures.",
+      "source_id": "s2",
+      "source_url": "https://nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "source_date": "2026-12-22T03:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life: MW4 dropped from top to third; sales figures are not provided.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

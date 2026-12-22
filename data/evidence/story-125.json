@@ -1,0 +1,209 @@
+{
+  "packet_id": "story-125",
+  "story_id": 125,
+  "parent_event_id": null,
+  "story_ids": [
+    125
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-22T07:08:35+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 125,
+      "publisher": "Eurogamer",
+      "url": "https://eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "published_at": "2026-12-18T17:55:10+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:08:44+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 125,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+      "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+      "published_at": "2026-12-17T18:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:08:44+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 125,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+      "title": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI",
+      "published_at": "2026-12-17T18:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 125,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
+      "title": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
+      "published_at": "2026-12-17T20:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 125,
+      "publisher": "New Game Network",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84VWk3Zks4TkVYa3Z3WDZrUEhfeEsyWHJ4eVQ3UEFlQjVZUHFhZHJEaGlxYjRIbDR4a1lyalpjTXFCMG5SU3BPd0RnR08taFU3Z1lFQWZYWl95ZzBIZjN5NmxwM1RwUlZI?oc=5",
+      "title": "Sony CEO Totoki: PS5 Run Continues, No Rush to PS6",
+      "published_at": "2026-12-21T21:47:14+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Eurogamer published a piece headlined: PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "source_date": "2026-12-18T17:55:10+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: 'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+      "source_id": "s2",
+      "source_url": "https://pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+      "source_date": "2026-12-17T18:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "\"PS5 is doing very well\". If you believe everything Sony CEO Hiroki Totoki is saying during a new investor interview , then there’s very little chance of the PS6 releasing next year. Speaking with analyst Yasuo Nakane from Mizuho Securities, the suit explained that PlayStation does not need to chase “hardware penetration”, as the PS5 has already sold over 100 million units . Read the full article ",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: 'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI",
+      "source_id": "s3",
+      "source_url": "https://pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+      "source_date": "2026-12-17T18:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "\"People are drawn to the stories of the artists\". Sony is increasingly positioning itself as an entertainment company, and you’d hope it would understand the importance of human creativity as a result. In an insightful investors interview with Mizuho Securities analyst Yasuo Nakane, CEO Hiroki Totoki seemed open-minded about the potential of AI – but also sceptical at the same time. Read the full ",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
+      "source_id": "s4",
+      "source_url": "https://pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
+      "source_date": "2026-12-17T20:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "\"Think about why publishers keep bringing their major titles\". Sony famously convinced the industry’s biggest publishers to join its PS1 project by treating them like rockstars, a lesson it learned from sister subsidiary Sony Music. And in an investors interview , CEO Hiroki Totoki has hinted that human relationships remain at the very core of its gaming business, as it continues to work hard to c",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "New Game Network published a piece headlined: Sony CEO Totoki: PS5 Run Continues, No Rush to PS6",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84VWk3Zks4TkVYa3Z3WDZrUEhfeEsyWHJ4eVQ3UEFlQjVZUHFhZHJEaGlxYjRIbDR4a1lyalpjTXFCMG5SU3BPd0RnR08taFU3Z1lFQWZYWl95ZzBIZjN5NmxwM1RwUlZI?oc=5",
+      "source_date": "2026-12-21T21:47:14+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Sony CEO Totoki: PS5 Run Continues, No Rush to PS6 New Game Network",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Sony CEO Hiroki Totoki said in an interview with Mizuho Securities analyst Yasuo Nakane that Sony is 'not in a situation where we really need to push a generational transition aggressively or chase hardware penetration.'",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "source_date": "2026-12-18T17:55:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer quotes Totoki; Push Square quotes slightly differently ('not in a position').",
+      "quote": "We're not in a situation where we really need to push a generational transition aggressively or chase hardware penetration."
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Totoki said Sony has sold 100 million PS5 units to date, that engagement is very high, and that 'customers have continued to buy it even after past price increases.'",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "source_date": "2026-12-18T17:55:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer quote of Totoki.",
+      "quote": "We've sold 100 million PS5 units to date, and engagement on the platform is very high."
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "On memory costs, Totoki said Sony has reached agreements to secure a certain quantity of the memory it expects to need, and does not expect memory shortages to prevent products reaching market; the question is what Sony pays and how it manages profitability.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "source_date": "2026-12-18T17:55:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer paraphrase and quotes.",
+      "quote": "reached agreements to secure a certain quantity of the memory we expect to need"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Totoki did not name the PS6. Eurogamer notes he said this summer the PS6 release date had not been set, and Sony CFO Lin Tao said last month the next PlayStation was 'progressing as scheduled'.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "source_date": "2026-12-18T17:55:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer closing paragraphs.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Push Square reads the comments as making a 2027 PS6 launch unlikely, but notes the PS6 is not announced and Totoki could be putting a brave face on things; it says speculation suggested the console once targeted 2027.",
+      "source_id": "s2",
+      "source_url": "https://pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+      "source_date": "2026-12-17T18:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square analysis, attributed as its own view.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Totoki on a generational transition.",
+      "source_id": "s1",
+      "source_url": "https://eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "source_date": "2026-12-18T17:55:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Eurogamer.",
+      "quote": "We're not in a situation where we really need to push a generational transition aggressively or chase hardware penetration"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

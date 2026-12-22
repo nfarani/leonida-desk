@@ -1,0 +1,137 @@
+{
+  "packet_id": "story-669",
+  "story_id": 669,
+  "parent_event_id": null,
+  "story_ids": [
+    669
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-22T07:07:04+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 669,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "published_at": "2026-12-21T23:50:55+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:08:44+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 669,
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans",
+      "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
+      "published_at": "2026-12-21T20:27:18+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:08:44+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: Meta launches Muse Network, letting users' personal AI agents work together",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "source_date": "2026-12-21T23:50:55+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "For making plans via AI assistants, rather than actually talking to people you know.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "9to5Mac published a piece headlined: Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans",
+      "source_date": "2026-12-21T20:27:18+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Meta introduced Muse Network today, letting your personal AI agent talk to a friend’s Muse to find a night you’re both free for dinner. more…",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Meta launched Muse Network, which lets a user's Muse AI agent interact with an agent owned by a person they trust to accomplish tasks on their shared behalf, such as coordinating plans for a family, friend group or work team.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "source_date": "2026-12-21T23:50:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "According to Meta, the agents can take over administrative tasks such as comparing schedules or adjusting travel plans, and with permission can access spaces owned by connections.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "source_date": "2026-12-21T23:50:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Muse Network is available in the Muse app now and will roll out to WhatsApp, but Meta has not given a timeline.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "source_date": "2026-12-21T23:50:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "In October Meta disabled a feature for sharing Muse chats after researchers found a vulnerability that exposed users' private information; Meta published a technical update on the privacy steps taken for Muse Network.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "source_date": "2026-12-21T23:50:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "In Meta's example, two Muse agents check their owners' calendars and agree on Thursday for dinner without one friend's agent learning why the other is busy on Wednesday; users decide what their Muse can share with each person and can follow the conversation in real time.",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans",
+      "source_date": "2026-12-21T20:27:18+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "To connect, users must be Facebook friends or follow each other on Instagram and both must approve; Meta also launched Shared Spaces, where friends can work on a Muse-built trip planner or concert calendar, shareable with people outside a user's Muse Network.",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans",
+      "source_date": "2026-12-21T20:27:18+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

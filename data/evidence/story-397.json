@@ -1,0 +1,205 @@
+{
+  "packet_id": "story-397",
+  "story_id": 397,
+  "parent_event_id": null,
+  "story_ids": [
+    397
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-22T07:07:04+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 397,
+      "publisher": "NME (music)",
+      "url": "https://nme.com/news/music/king-gizzard-lizard-wizard-on-surprise-gta-6-hit-not-sure-how-that-happened-3979471",
+      "title": "King Gizzard & The Lizard Wizard on their surprise ‘GTA 6’ hit: “Not sure how that happened!”",
+      "published_at": "2026-12-21T09:44:38+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:08:44+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 397,
+      "publisher": "NME",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGpXMDhqRG5ZVVJfamhDV0ZZeG9NNlFLUER3QmwzdXk0X1lSejhfbGM4Vl8zMnk5Q2E4NXFDbUhtNU1jUmxxSW0wemJmRVktM192V3VhMXBCVy1xLTNaSHlzZDJRdnp4Z2ltU25Wd1ZHN1VRRnJiUE9vdG0yV2dFMmpPZDVaZWpQS2hkSzFNVllaM1hDdzByLXFid2E2THozeGpDZWswQi1wSU5MV1I4NFMySXo?oc=5",
+      "title": "King Gizzard & The Lizard Wizard on their surprise ‘GTA 6’ hit: “Not sure how that happened!”",
+      "published_at": "2026-12-21T09:48:38+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 397,
+      "publisher": "spinmagazine.com",
+      "url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "title": "King Gizzard & the Lizard Wizard on GTA VI (SPIN)",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-22T07:08:44+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "NME (music) published a piece headlined: King Gizzard & The Lizard Wizard on their surprise ‘GTA 6’ hit: “Not sure how that happened!”",
+      "source_id": "s1",
+      "source_url": "https://nme.com/news/music/king-gizzard-lizard-wizard-on-surprise-gta-6-hit-not-sure-how-that-happened-3979471",
+      "source_date": "2026-12-21T09:44:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Stu Mackenzie also revealed that he hopes to release the band's original demo of their collaboration with Justice, Tame Impala and SZA The post King Gizzard & The Lizard Wizard on their surprise ‘GTA 6’ hit: “Not sure how that happened!” appeared first on NME .",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "NME published a piece headlined: King Gizzard & The Lizard Wizard on their surprise ‘GTA 6’ hit: “Not sure how that happened!”",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGpXMDhqRG5ZVVJfamhDV0ZZeG9NNlFLUER3QmwzdXk0X1lSejhfbGM4Vl8zMnk5Q2E4NXFDbUhtNU1jUmxxSW0wemJmRVktM192V3VhMXBCVy1xLTNaSHlzZDJRdnp4Z2ltU25Wd1ZHN1VRRnJiUE9vdG0yV2dFMmpPZDVaZWpQS2hkSzFNVllaM1hDdzByLXFid2E2THozeGpDZWswQi1wSU5MV1I4NFMySXo?oc=5",
+      "source_date": "2026-12-21T09:48:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "King Gizzard & The Lizard Wizard on their surprise ‘GTA 6’ hit: “Not sure how that happened!” NME",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "'Flower In A Hurricane', Justice's collaboration with Tame Impala, SZA and King Gizzard & The Lizard Wizard, soundtracked the GTA VI launch trailer in October and has peaked at No. 11 on the Billboard Hot 100, a career high for both King Gizzard and Justice, with over 165 million Spotify streams.",
+      "source_id": "s1",
+      "source_url": "https://nme.com/news/music/king-gizzard-lizard-wizard-on-surprise-gta-6-hit-not-sure-how-that-happened-3979471",
+      "source_date": "2026-12-21T09:44:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME and SPIN both report the No. 11 peak and 165m+ streams.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Justice, who composed the game's original score, first approached King Gizzard about music for the bayou and swamp sections of Leonida; the band recorded 10 or 12 tracks over a few days at its Melbourne studio.",
+      "source_id": "s3",
+      "source_url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SPIN.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Stu Mackenzie told SPIN: 'It evolved outside of our hands.' The finished track was very different from what the band sent; Ambrose Kenny-Smith described the band's original as 'more Stones-y, ’60s blues rock.'",
+      "source_id": "s3",
+      "source_url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SPIN quotes Mackenzie and Kenny-Smith.",
+      "quote": "It evolved outside of our hands."
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "King Gizzard also worked with Justice in Brisbane on 'Penthouse', composed for the game's final mission, with a guitar solo added by Def Leppard's Phil Collen.",
+      "source_id": "s3",
+      "source_url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SPIN and NME.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Mackenzie said he has not yet asked Rockstar whether the band's original demo of 'Flower In A Hurricane' can be released, but is keen to.",
+      "source_id": "s1",
+      "source_url": "https://nme.com/news/music/king-gizzard-lizard-wizard-on-surprise-gta-6-hit-not-sure-how-that-happened-3979471",
+      "source_date": "2026-12-21T09:44:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME quoting Mackenzie.",
+      "quote": "I’ve been biding my time to ask Rockstar if we can release the demo, but I haven’t yet"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "King Gizzard released the techno album Alien Metal in August and Entropy earlier this month, and has tour dates in Australia in April, Europe in the summer and North America in August and October 2027.",
+      "source_id": "s3",
+      "source_url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SPIN.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Rockstar's VP of Music Ivan Pavlovich is, per Mackenzie, an admitted Gizzard fan, and Mackenzie said he learned there are probably 1,000 musicians working on the game.",
+      "source_id": "s3",
+      "source_url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SPIN, as told by Mackenzie.",
+      "quote": "there are probably 1,000 musicians working on this game"
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Mackenzie told SPIN the band had little idea what the track would become.",
+      "source_id": "s3",
+      "source_url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SPIN.",
+      "quote": "Not sure how that happened!"
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Mackenzie on the finished track versus the band's version.",
+      "source_id": "s3",
+      "source_url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SPIN.",
+      "quote": "They sent it through and I was like, this is sooooo different to what we sent across, but it’s cool!"
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Kenny-Smith on the band's original version.",
+      "source_id": "s3",
+      "source_url": "https://www.spinmagazine.com/2026/12/king-gizzard-grand-theft-auto/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SPIN.",
+      "quote": "more Stones-y, ‘60s blues rock"
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Mackenzie on asking Rockstar to release the demo.",
+      "source_id": "s1",
+      "source_url": "https://nme.com/news/music/king-gizzard-lizard-wizard-on-surprise-gta-6-hit-not-sure-how-that-happened-3979471",
+      "source_date": "2026-12-21T09:44:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME.",
+      "quote": "I’ve been biding my time to ask Rockstar if we can release the demo, but I haven’t yet"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

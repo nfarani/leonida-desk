@@ -1,0 +1,209 @@
+{
+  "packet_id": "story-521",
+  "story_id": 521,
+  "parent_event_id": null,
+  "story_ids": [
+    521
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CONFIRMED",
+  "built_at": "2026-12-22T07:07:03+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 521,
+      "publisher": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
+      "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+      "published_at": "2026-12-21T15:00:28+00:00",
+      "tier": 0,
+      "source_type": "primary",
+      "opened": true,
+      "opened_at": "2026-12-22T07:08:44+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 521,
+      "publisher": "PlayStation Blog",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnRrRlNxdS1oSTFFSUlvemJSMzRLMnp4MUNDNEpYbGV2dFJMODE3VUpRcy1JZXJZb1VtNDVZZlczZEtKMWlNY1BFT0l6dW5HWUhrRF9oMVpCZkN1eUc4SEp0SzV6cU9WVTAzNlZPZGtIeVVzdnI1WlZQZ2ZvcEJzeEZFbFFOQnZpbmxWaDFqM1ZOcWtiXzFsZzUzT1NzdzQ?oc=5",
+      "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+      "published_at": "2026-12-21T15:00:28+00:00",
+      "tier": 0,
+      "source_type": "primary",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 521,
+      "publisher": "Sportskeeda",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrSGdSQmFJT0p5eE50TmZvMFJlNHJfSVJINWZ0Tl9YU1NfR2xybGJJUDg3X0lmNk1XQWVzanQ5ZEZTTHEwaS1vVVlFUWtETGFKMkcwZzlvNHF4NGlhNVIxZENRSG9JV3lvSndET2tIYkxNMzRs?oc=5",
+      "title": "All Stalker 2 PS5 mods and how to install them",
+      "published_at": "2026-12-21T17:01:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 521,
+      "publisher": "OpenCritic",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0RUX2h4ZmpwdFZyU1ZFUzR5WnZnQkVQQ1NENnp4cmZjc01lLTVOc0did1BuLXV5S19mZ3pOQUFLV3lCYkhETnBMRW0xbmxlRGhDX0JGNlphMTV0LXV5QUtaeVZxQ3NZd3prNnV1RENZWjN1b0hQTDZIeGFZRld0WUJB?oc=5",
+      "title": "STALKER 2 Gets Game-Changing Update on PS5",
+      "published_at": "2026-12-21T18:30:08+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 521,
+      "publisher": "Gamereactor UK",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qLWJQYjNPQlNnSWVsc1FSajRrMXMxSnZwQ2FPSGQtYXR4QkU0cXNmUEc4R1gwczJPbDBPeWpzaGRRX3NVT1NwMGp5QTNBZV9MdEREeHIzX2pYSG9qX2YtSDBNSQ?oc=5",
+      "title": "S.T.A.L.K.E.R. 2 Mods Are Live on PS5: Here's How to Install Them",
+      "published_at": "2026-12-22T01:09:47+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "PlayStation Blog published a piece headlined: S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+      "source_id": "s1",
+      "source_url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
+      "source_date": "2026-12-21T15:00:28+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Today, we’re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect: Plus, a first look at what’s next for modding. The Day 0 mods, already available We wanted to pick the team’s favorites for this post, since almost everyone on the GSC Game World […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "PlayStation Blog published a piece headlined: S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnRrRlNxdS1oSTFFSUlvemJSMzRLMnp4MUNDNEpYbGV2dFJMODE3VUpRcy1JZXJZb1VtNDVZZlczZEtKMWlNY1BFT0l6dW5HWUhrRF9oMVpCZkN1eUc4SEp0SzV6cU9WVTAzNlZPZGtIeVVzdnI1WlZQZ2ZvcEJzeEZFbFFOQnZpbmxWaDFqM1ZOcWtiXzFsZzUzT1NzdzQ?oc=5",
+      "source_date": "2026-12-21T15:00:28+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today PlayStation.Blog",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Sportskeeda published a piece headlined: All Stalker 2 PS5 mods and how to install them",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrSGdSQmFJT0p5eE50TmZvMFJlNHJfSVJINWZ0Tl9YU1NfR2xybGJJUDg3X0lmNk1XQWVzanQ5ZEZTTHEwaS1vVVlFUWtETGFKMkcwZzlvNHF4NGlhNVIxZENRSG9JV3lvSndET2tIYkxNMzRs?oc=5",
+      "source_date": "2026-12-21T17:01:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "All Stalker 2 PS5 mods and how to install them Sportskeeda",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "OpenCritic published a piece headlined: STALKER 2 Gets Game-Changing Update on PS5",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0RUX2h4ZmpwdFZyU1ZFUzR5WnZnQkVQQ1NENnp4cmZjc01lLTVOc0did1BuLXV5S19mZ3pOQUFLV3lCYkhETnBMRW0xbmxlRGhDX0JGNlphMTV0LXV5QUtaeVZxQ3NZd3prNnV1RENZWjN1b0hQTDZIeGFZRld0WUJB?oc=5",
+      "source_date": "2026-12-21T18:30:08+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "STALKER 2 Gets Game-Changing Update on PS5 OpenCritic",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Gamereactor UK published a piece headlined: S.T.A.L.K.E.R. 2 Mods Are Live on PS5: Here's How to Install Them",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qLWJQYjNPQlNnSWVsc1FSajRrMXMxSnZwQ2FPSGQtYXR4QkU0cXNmUEc4R1gwczJPbDBPeWpzaGRRX3NVT1NwMGp5QTNBZV9MdEREeHIzX2pYSG9qX2YtSDBNSQ?oc=5",
+      "source_date": "2026-12-22T01:09:47+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "S.T.A.L.K.E.R. 2 Mods Are Live on PS5: Here's How to Install Them Gamereactor UK",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "GSC Game World launched official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 on 21 December through an in-game Mod Browser, with the most popular mods available to install at launch.",
+      "source_id": "s1",
+      "source_url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
+      "source_date": "2026-12-21T15:00:28+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "PlayStation Blog post by GSC Game World brand manager Mykyta Horodyvskyi.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "To install a mod on PS5, players open the Mod Browser from the main menu, pick a mod and press Download; GSC warns some mods change the same parts of the game and may not work together, some may affect performance, and using mods disables achievements.",
+      "source_id": "s1",
+      "source_url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
+      "source_date": "2026-12-21T15:00:28+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "PS Blog 'How do I get mods on PS5?' section.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Launch-day mods named by GSC include Better Ballistics Redux, Living Zone, Dynamic Weather Overhaul (14 weather types), Enhanced Combat VFX, Emission Warning System, MoreSideQuestOptions, Alife Found A Way, Distant Horizons and NoFallDamage.",
+      "source_id": "s1",
+      "source_url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
+      "source_date": "2026-12-21T15:00:28+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "PS Blog selection of day-0 mods, with descriptions.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Update 2.1.5, which brings mods to PS5, raises the space for mod data to 20 GB, which adds to the game's size on every PS5, and opens up more of the game's data to modmakers.",
+      "source_id": "s1",
+      "source_url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
+      "source_date": "2026-12-21T15:00:28+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "PS Blog future-of-modding section.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The next major Zone Kit update, planned for early 2027, will give modmakers GSC's internal debug tool in Zone Kit 'Play In Editor' sessions, and GSC says it is looking into ways to make it simpler to bring mods to consoles.",
+      "source_id": "s1",
+      "source_url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
+      "source_date": "2026-12-21T15:00:28+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "PS Blog: plans for the future of modding.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The post says S.T.A.L.K.E.R. 2's first story expansion, Cost of Hope, was released in August.",
+      "source_id": "s1",
+      "source_url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
+      "source_date": "2026-12-21T15:00:28+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "PS Blog closing paragraph.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
