@@ -1,0 +1,170 @@
+{
+  "packet_id": "story-670-roblox-ftc-suit",
+  "story_id": 670,
+  "parent_event_id": null,
+  "story_ids": [
+    670
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-23T07:06:54+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 670,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/roblox-lawsuit-ftc-child-safety-predators",
+      "title": "The US Government Is Officially Suing Roblox",
+      "published_at": "2026-12-22T21:20:51+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:22+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 670,
+      "publisher": "ftc.gov",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children's Privacy",
+      "published_at": "2026-12-22",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:22+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: The US Government Is Officially Suing Roblox",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/roblox-lawsuit-ftc-child-safety-predators",
+      "source_date": "2026-12-22T21:20:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The FTC is suing Roblox over failing to protect children and teens from predators on the service, and deceiving parents about safety.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "The FTC, with Pennsylvania and Utah, sued Roblox and its CEO on December 22, 2026, alleging failure to protect children and teens from predators, deceiving parents and users about safety protections, and violating the COPPA Rule and state laws.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release dated December 22, 2026 states this.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The complaint was filed in the US District Court for the District of Utah, partially under seal, and the Commission vote authorizing it was 2-0.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release: filed in D. Utah; filed partially under seal; vote 2-0.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The FTC alleges Roblox and co-founder and CEO David Baszucki promoted the site as safe for children while taking steps to protect profits over child safety.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release allegation.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The FTC alleges Roblox did not notify parents or require parental involvement to set up or approve a child's account or communication features, and made parental controls and account deletion hard to find and use.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release allegations; multi-step processes.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The FTC alleges Roblox's claims that it filters all text chat are false or misleading because text chat is not filtered in numerous places, and that voice chat is not filtered.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release allegations.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The complaint alleges that until November 2024 users of any age could chat with any other user, including adults, by default.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The FTC alleges Roblox violated the COPPA Rule by failing to notify parents about personal information it collects and failing to obtain verifiable parental consent.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release COPPA section.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "FTC Chairman Andrew N. Ferguson said Roblox 'has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators'.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release quote.",
+      "quote": "Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators"
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The FTC notes it files a complaint when it has 'reason to believe' a law is being violated, and that the case will be decided by the court.",
+      "source_id": "s2",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "FTC release note.",
+      "quote": "The case will be decided by the court."
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Polygon reports the suit adds to a growing list of state lawsuits against Roblox over child safety, and follows a congressional investigation earlier this year; Polygon said it had contacted Roblox for comment.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/roblox-lawsuit-ftc-child-safety-predators",
+      "source_date": "2026-12-22T21:20:51+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon text.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

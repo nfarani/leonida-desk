@@ -1,0 +1,153 @@
+{
+  "packet_id": "story-662",
+  "story_id": 662,
+  "parent_event_id": null,
+  "story_ids": [
+    662
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-23T07:06:53+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 662,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+      "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
+      "published_at": "2026-12-22T21:04:15+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:11+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 662,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/gta-6-boss-reveals-how-that-very-surprising-cameo-happened-and-what-it-means-for-the-character-2001000526",
+      "title": "GTA 6 Boss Talks About That Big Cameo Near The End",
+      "published_at": "2026-11-25",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:11+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+      "source_date": "2026-12-22T21:04:15+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "IGN reports that Rockstar North co-studio head Rob Nelson explained to VGC how Niko Bellic's GTA 6 cameo came about.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+      "source_date": "2026-12-22T21:04:15+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: 'When speaking with VGC, Rockstar North co-studio head Rob Nelson explained how Niko's cameo came to be.'",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Nelson said Niko's appearance was not planned from the outset and grew out of the storyline with the antagonist Giorgio, which is based on real events involving an Italian shipping company taken over by Balkan cartels.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+      "source_date": "2026-12-22T21:04:15+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quotes Nelson: wasn't planned from the outset; came with the storyline with Giorgio; based on a big Italian shipping company taken over by Balkan cartels.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Kotaku's interview with Nelson says Niko is the Balkan cartel's hitman who arrives to deal with Giorgio after the shipping magnate fails, and that Niko's original voice actor Michael Hollick returned.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/gta-6-boss-reveals-how-that-very-surprising-cameo-happened-and-what-it-means-for-the-character-2001000526",
+      "source_date": "2026-11-25",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: a higher-up from the Balkan cartel arrives to kill Giorgio; that hitman is Niko Bellic; Nelson confirmed Michael Hollick returned.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Nelson told Kotaku that Niko's story was left open after GTA IV: he is still kicking around and still in play.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/gta-6-boss-reveals-how-that-very-surprising-cameo-happened-and-what-it-means-for-the-character-2001000526",
+      "source_date": "2026-11-25",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes Nelson: 'He's still kicking around. He's still in play.'",
+      "quote": "He’s still kicking around. He’s still in play"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Nelson would not say which GTA IV ending is canon, and said nothing Niko says or does in either cutscene points to one; he confirmed Niko is going back to Liberty City.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/gta-6-boss-reveals-how-that-very-surprising-cameo-happened-and-what-it-means-for-the-character-2001000526",
+      "source_date": "2026-11-25",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Nelson wouldn't say either way; confirmed Niko will go back to Liberty City.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "After the Niko cutscene the GTA IV mission-complete jingle plays instead of a GTA 6 one; Nelson called that a late addition.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/gta-6-boss-reveals-how-that-very-surprising-cameo-happened-and-what-it-means-for-the-character-2001000526",
+      "source_date": "2026-11-25",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: jingle from GTA IV plays; Nelson says it was a 'late addition'.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "IGN says that in a handful of endings Jason is seen driving off with the dog Rocco, whom Niko seems to take in, which IGN says may imply the two work together but is hard to say if canon.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+      "source_date": "2026-12-22T21:04:15+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: endings suggest Jason joins Niko; 'hard to say if this is canon'.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "IGN notes Michael Hollick had previously spoken about being paid $100,000 for GTA IV with no royalties, and that Niko was absent from GTA 5.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+      "source_date": "2026-12-22T21:04:15+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: actor was paid $100,000 for the game, no royalties; Niko notably absent from GTA 5.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Rob Nelson's title: IGN calls him Rockstar North co-studio head; Kotaku calls him head of production. Article uses 'Rockstar's Rob Nelson'.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

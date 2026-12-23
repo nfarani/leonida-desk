@@ -1,0 +1,194 @@
+{
+  "packet_id": "story-328",
+  "story_id": 328,
+  "parent_event_id": null,
+  "story_ids": [
+    328
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-23T07:07:39+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 328,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:37+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 328,
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6",
+      "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+      "published_at": "2026-12-21T19:43:59+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:37+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 328,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981",
+      "title": "Anthropic’s new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same",
+      "published_at": "2026-12-22T05:45:59+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "source_date": "2026-12-21T19:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pricing will remain the same for both models.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "9to5Mac published a piece headlined: Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6",
+      "source_date": "2026-12-21T19:43:59+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design. Sonnet 5.6 is now the default model for free Claude users, and it outscored the previous Opus model on a coding test. more…",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Anthropic’s new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same",
+      "source_id": "s3",
+      "source_url": "https://androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981",
+      "source_date": "2026-12-22T05:45:59+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Santa Claude is also offering more usage for the holidays!",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 on Monday, December 21, 2026, about three months after the 5.5 versions in September; pricing stays the same.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "source_date": "2026-12-21T19:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch dated Dec 21 2026.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Both models are available on all paid Claude plans and Sonnet 5.6 is now the default on the free plan.",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6",
+      "source_date": "2026-12-21T19:43:59+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac pricing and availability section.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "On FrontierCode 2.0, Sonnet 5.6 scored 52.1%, up from 42.2% for Sonnet 5.5 and ahead of Opus 5.5 at 47.3%; Opus 5.6 scored 57.6%.",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6",
+      "source_date": "2026-12-21T19:43:59+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac benchmark figures.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "On Terminal-Bench 4.1 Opus improved from 69.2% to 73% while Sonnet slipped from 68.8% to 67.9%.",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6",
+      "source_date": "2026-12-21T19:43:59+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The models add a new artifact type, 3D Builds, letting Claude generate a 3D model that can be edited, shared or exported to a standalone CAD program.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "source_date": "2026-12-21T19:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch; 9to5Mac describes export for printing.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "TechCrunch says enhanced safeguards are in place for tasks related to cybersecurity, biology, cryptography research and LLM pretraining.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "source_date": "2026-12-21T19:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Unity Technologies used a prerelease Opus 5.6 to build a real-time model of its Montreal office, according to Anthropic as reported by TechCrunch.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "source_date": "2026-12-21T19:30:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "In Anthropic's 10-minute test of building a virtual computer that runs a Linux desktop in a browser tab, Opus 5.6 succeeded three out of five times while Opus 5.5 said it needed more time; given 12 hours both succeeded, with boot times of 35 seconds versus two minutes.",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6",
+      "source_date": "2026-12-21T19:43:59+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Both models are rolling out to Claude Duet; 9to5Mac says Sonnet costs half as much per token as Opus for developers.",
+      "source_id": "s2",
+      "source_url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6",
+      "source_date": "2026-12-21T19:43:59+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

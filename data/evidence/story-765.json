@@ -1,0 +1,142 @@
+{
+  "packet_id": "story-765",
+  "story_id": 765,
+  "parent_event_id": null,
+  "story_ids": [
+    765
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-23T07:06:54+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 765,
+      "publisher": "Gematsu",
+      "url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
+      "published_at": "2026-12-23T05:19:19+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:36+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 765,
+      "publisher": "Nintendo Life",
+      "url": "https://nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+      "title": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+      "published_at": "2026-12-23T05:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:36+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Gematsu published a piece headlined: Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "source_date": "2026-12-23T05:19:19+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027. …",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Nintendo Life published a piece headlined: Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+      "source_id": "s2",
+      "source_url": "https://nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+      "source_date": "2026-12-23T05:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "\"The sleeping blades have woken!\". Team Cherry might have only just released the Sea of Sorrow DLC for Hollow Knight: Silksong , but it's not done just yet. It's today teased the game's second expansion ' Steelslayer ', which will be arriving at some point in 2027 . As noted in the video above, this DLC will be \" free for all players \". Here's a bit more about what you can expect from Team Cherry'",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Team Cherry announced a second free expansion for Hollow Knight: Silksong, called Steelslayer, due in 2027 and free for all players.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "source_date": "2026-12-23T05:19:19+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu and Nintendo Life both report this.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Team Cherry's blog post says the expansion brings new lethal boss fights, new tools and new music from Chris (Christopher Larkin).",
+      "source_id": "s2",
+      "source_url": "https://nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+      "source_date": "2026-12-23T05:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life quotes the blog: new lethal boss fights, new tools to expand your arsenal, awesome new music from Chris.",
+      "quote": "new lethal boss fights, new tools to expand your arsenal, awesome new music from Chris"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The expansion is led by Steel Assassin Sharpe, a Kickstarter backer character originally conceived by Jaspal Boodram, and its squad will descend on Pharloom.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "source_date": "2026-12-23T05:19:19+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Team Cherry quote carried by Gematsu.",
+      "quote": "Steel Assassin Sharpe—a Kickstarter backer character originally conceived by Jaspal Boodram"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The first free expansion, Sea of Sorrow, launched on December 11.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "source_date": "2026-12-23T05:19:19+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu: 'The free expansion Sea of Sorrow launched on December 11.'",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Nintendo Life says the Sea of Sorrow soundtrack (15 songs by Christopher Larkin) is now on YouTube and that a second patch for Sea of Sorrow is due in the new year; it found the expansion a little on the easier side.",
+      "source_id": "s2",
+      "source_url": "https://nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+      "source_date": "2026-12-23T05:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life text.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Silksong is available on PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch and PC, and via Game Pass.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "source_date": "2026-12-23T05:19:19+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu platform line.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Exact 2027 release date for Steelslayer not given by either source.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,137 @@
+{
+  "packet_id": "story-680",
+  "story_id": 680,
+  "parent_event_id": null,
+  "story_ids": [
+    680
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-23T07:08:46+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 680,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
+      "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+      "published_at": "2026-12-22T21:51:30+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:47+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 680,
+      "publisher": "laughingplace.com",
+      "url": "https://www.laughingplace.com/disney-entertainment/marvel-games-avengers-doomsday/",
+      "title": "Marvel Games Introduces Doctor Doom and Avengers: Doomsday Tie-Ins",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-23T07:08:47+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
+      "source_date": "2026-12-22T21:51:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Marvel Games is bringing Avengers: Doomsday tie-ins to 10 games as part of what it calls its largest theatrical initiative ever; the film opened in US theaters on December 18.",
+      "source_id": "s2",
+      "source_url": "https://www.laughingplace.com/disney-entertainment/marvel-games-avengers-doomsday/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Laughing Place and Polygon both say 10 games and 'largest theatrical initiative'.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "In Fortnite Reload, Doctor Doom takes over with a new Doomsday Island, and LEGO Fortnite Odyssey lets players breach Doomstadt's shield from December 18 and fight Doctor Doom.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
+      "source_date": "2026-12-22T21:51:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon list.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Marvel Rivals gets a 15-player co-op Avengers: Doomsday Mode at the Xavier Institute (listed through January 14, 2027 in patch notes) and Doctor Doom joins the playable roster on January 8 in Season 12.",
+      "source_id": "s2",
+      "source_url": "https://www.laughingplace.com/disney-entertainment/marvel-games-avengers-doomsday/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Laughing Place.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "MONOPOLY GO!'s Doomsday GO! season runs through January 27, 2027; MARVEL Cosmic Invasion's Dave & Buster's takeover runs through January 31, 2027 and its DLC The Siege of Castle Doom adds Doctor Doom as playable.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
+      "source_date": "2026-12-22T21:51:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "MARVEL SNAP's Doomsday: Unleashed season adds film-inspired cards and a Duos mechanic pairing two heroes on a card; Contest of Champions adds Doctor Doom as its 12th-anniversary Champion.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
+      "source_date": "2026-12-22T21:51:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "MARVEL Future Fight gets a December 22 update with new Timeline Quest and uniforms; MARVEL Puzzle Quest's 6-Star Doctor Doom follows December 22; Disney Tsum Tsum gets a Japan-only Doctor Doom Tsum on December 18.",
+      "source_id": "s2",
+      "source_url": "https://www.laughingplace.com/disney-entertainment/marvel-games-avengers-doomsday/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Laughing Place.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Polygon says Avengers: Doomsday has smashed box office records since its Dec. 18 release though critics have almost universally panned it.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
+      "source_date": "2026-12-22T21:51:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon intro.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
