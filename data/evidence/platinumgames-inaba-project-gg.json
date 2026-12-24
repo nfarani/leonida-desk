@@ -1,0 +1,221 @@
+{
+  "packet_id": "story-449",
+  "story_id": 449,
+  "parent_event_id": null,
+  "story_ids": [
+    449
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-24T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 449,
+      "publisher": "VGC",
+      "url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "title": "Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’",
+      "published_at": "2026-12-23T10:16:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:08:13+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 449,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
+      "title": "After Major Leads Departed the Studio, PlatinumGames Boss Has 'No Regrets,' Confirms Project GG on Hold",
+      "published_at": "2026-12-23T11:57:43+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:08:13+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 449,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
+      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+      "published_at": "2026-12-23T17:23:59+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:08:13+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "VGC published a piece headlined: Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T10:16:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Platinum's CEO says the company has shifted gears from ‘making games we wanted to make’",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: After Major Leads Departed the Studio, PlatinumGames Boss Has 'No Regrets,' Confirms Project GG on Hold",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T11:57:43+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "There have been significant departures of top talent at action title specialists PlatinumGames over the past few years, including Devil May Cry and Ōkami creator Hideki Kamiya. Now, CEO Atsushi Inaba said he has no regrets over the decisions that led to this exodus.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+      "source_id": "s3",
+      "source_url": "https://pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
+      "source_date": "2026-12-23T17:23:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The first update since Project GG was announced nearly seven years ago may also be its last.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "PlatinumGames CEO Atsushi Inaba said in an interview on Platinum's own website that he has no regrets over his decisions, and confirmed that Project GG, the superhero title, has had development suspended.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T10:16:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: Inaba made the comments in an interview published on Platinum's website; says he has no regrets; confirmed Project GG has ended development / on hold.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Inaba called the last five years a period of \"transformation and survival\" and said the studio's traditional development approach was no longer sustainable as games grew in scale.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T10:16:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: calls last five years 'transformation and survival'; studio recognised traditional approach no longer sustainable as games grew.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Departures that followed series co-founder Hideki Kamiya include Bayonetta Origins director Abebe Tinari, Bayonetta 3 director Yusuke Miyata, Astral Chain director Takahisa Taura, Metal Gear Rising director Kenji Saito and Bayonetta 2 director Yusuke Hashimoto; Kamiya's new studio is Clovers.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T10:16:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC lists these directors as having followed Kamiya out the door; says senior developers followed Kamiya to his new studio Clovers.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Inaba on Project GG: \"As we piled multiple new challenges onto a large-scale project, the fragility of the foundation supporting it came to the surface, and we had to suspend the project.\"",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T10:16:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC quotes Inaba verbatim on suspending Project GG.",
+      "quote": "As we piled multiple new challenges onto a large-scale project, the fragility of the foundation supporting it came to the surface, and we had to suspend the project"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Since Kamiya and other leads left around 2023, Platinum has released only work-for-hire projects such as Team Ninja's Ninja Gaiden 4, plus extra work on Final Fantasy XVI, eFootball and Metal Gear Solid Delta: Snake Eater, and is working on a Teenage Mutant Ninja Turtles game with Paramount.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T10:16:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: only work-for-hire projects like Ninja Gaiden 4 and additional work on FFXVI, eFootball, MGS Delta; currently working on a TMNT game with Paramount.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Inaba said Platinum had become a company that could not carry games past a certain scale to the finish line: \"We'd stall out mid-development and start over again and again.\" IGN says the plan is now to make calls earlier when something is not working.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T11:57:43+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quotes Inaba; summarises plan to make calls earlier if something isn't working.",
+      "quote": "We'd stall out mid-development and start over again and again"
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Inaba said PlatinumGames is \"swamped with work\" on major projects and contracted development for other companies; IGN says Platinum has put out none of its own titles since 2023.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T11:57:43+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: Inaba said Platinum is swamped with work; since 2023 the studio hasn't put out any of its own titles.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "PC Gamer says Project GG, a kaiju-fighting action game, was revealed in February 2020 and nothing had been heard about it since; its status emerged from a PlatinumGames roundtable, and Kamiya left Platinum in 2023.",
+      "source_id": "s3",
+      "source_url": "https://pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
+      "source_date": "2026-12-23T17:23:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: nothing heard since revealed in February 2020; kaiju-fighting action game; officially on hold; emerged from roundtable (via GamesRadar); Kamiya left in 2023.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Inaba on Platinum's old way of working: stalling mid-development and starting over repeatedly.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T11:57:43+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quote.",
+      "quote": "We'd stall out mid-development and start over again and again"
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Inaba's phrase for the last five years.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T10:16:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC quote.",
+      "quote": "transformation and survival"
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Inaba said there is only gratitude and respect toward those who left.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold",
+      "source_date": "2026-12-23T10:16:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: 'only gratitude and respect for everything they did'.",
+      "quote": "gratitude and respect"
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "VGC says Project GG has 'ended development' in its lede but 'on hold' in its headline and body; IGN and PC Gamer say suspended / on hold. Article uses 'suspended' / 'on hold'.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

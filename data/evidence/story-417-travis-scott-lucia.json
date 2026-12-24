@@ -1,0 +1,330 @@
+{
+  "packet_id": "story-417-travis-scott-lucia",
+  "story_id": 417,
+  "parent_event_id": null,
+  "story_ids": [
+    417
+  ],
+  "angle_id": "travis-scott-lucia",
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-24T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 417,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
+      "published_at": "2026-12-23T20:40:43+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:07:43+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 417,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia",
+      "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+      "published_at": "2026-12-23T20:47:27+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:07:43+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 417,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+      "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
+      "published_at": "2026-12-23T21:50:23+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:07:43+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 417,
+      "publisher": "Billboard",
+      "url": "https://billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661",
+      "title": "Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take Over Vice City for the Heist of a Lifetime in ‘Burn This Sh– Down’ Video",
+      "published_at": "2026-12-24T00:23:53+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:07:43+00:00",
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 417,
+      "publisher": "Rolling Stone (music)",
+      "url": "https://rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365",
+      "title": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
+      "published_at": "2026-12-24T00:48:36+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 417,
+      "publisher": "NME (music)",
+      "url": "https://nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
+      "title": "Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
+      "published_at": "2026-12-23T19:41:52+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s7",
+      "story_id": 417,
+      "publisher": "Sportskeeda",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0UzZE54MFBkWVdqS3lwUFNPU3dDa19tRXJZcG5yNlNGOWpCRTc5a0N4S1dJX0oxSFVKYkZ0LVZIaTlQM1pRVlQ2VnVlOXhQNmQyT3Vac181M0xMdTNrcklVOE1fa0d5V0Y5YXhITW5NdlE4OE1Cb2NhN3FkakZaWjBwdHdXSDZEd3JuRHJUd3BPcWxmTGhQYTRmTnJWbjR6WUM4V3h3b1duZFk?oc=5",
+      "title": "GTA 6 Lucia actress Manni L. Perez joins Travis Scott’s new music video",
+      "published_at": "2026-12-23T08:20:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s8",
+      "story_id": 417,
+      "publisher": "RockstarINTEL",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY1lNOFpKNnhFUGR1YUdtWlRCR3B6RG9sSFZaQTltOXgtNUJua0tWaS1ZRFRzNnpnRUF3eUtka2JTQWtXNE5XY205bWUzQms2S3N1ZzhPcWZqMV9RX3VuR3kzd3VtZWRqSk1zZFBKYU1xM1pxWXlTVDRyVXJKRXJxX0cxZndOR3Iybkh5Q3JhS0hhakZsUmE1dEUzU0NwczZDXy1DZW05U3otZDFfVERfSXNxdFVQN1E?oc=5",
+      "title": "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez",
+      "published_at": "2026-12-23T20:38:55+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+      "source_date": "2026-12-23T20:40:43+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Lucia actress Manni L. Perez has reprised her GTA 6 role in a newly released music video of Travis Scott's \"Burn This S**t Down.\"",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia",
+      "source_date": "2026-12-23T20:47:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+      "source_date": "2026-12-23T21:50:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Turns out the real Lucia is just as cool and awesome as the one you hung out with in Vice City",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Billboard published a piece headlined: Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take Over Vice City for the Heist of a Lifetime in ‘Burn This Sh– Down’ Video",
+      "source_id": "s4",
+      "source_url": "https://billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661",
+      "source_date": "2026-12-24T00:23:53+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Grand Theft Auto VI: The Album track reached No. 61 on the Billboard Hot 100.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Rolling Stone (music) published a piece headlined: Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
+      "source_id": "s5",
+      "source_url": "https://rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365",
+      "source_date": "2026-12-24T00:48:36+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "It’s one of the rapper's two songs featured in the official soundtrack for Grand Theft Auto VI",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "NME (music) published a piece headlined: Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
+      "source_id": "s6",
+      "source_url": "https://nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
+      "source_date": "2026-12-23T19:41:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The pair return to Vice City The post Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video appeared first on NME .",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "headline",
+      "claim": "Sportskeeda published a piece headlined: GTA 6 Lucia actress Manni L. Perez joins Travis Scott’s new music video",
+      "source_id": "s7",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0UzZE54MFBkWVdqS3lwUFNPU3dDa19tRXJZcG5yNlNGOWpCRTc5a0N4S1dJX0oxSFVKYkZ0LVZIaTlQM1pRVlQ2VnVlOXhQNmQyT3Vac181M0xMdTNrcklVOE1fa0d5V0Y5YXhITW5NdlE4OE1Cb2NhN3FkakZaWjBwdHdXSDZEd3JuRHJUd3BPcWxmTGhQYTRmTnJWbjR6WUM4V3h3b1duZFk?oc=5",
+      "source_date": "2026-12-23T08:20:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Lucia actress Manni L. Perez joins Travis Scott’s new music video Sportskeeda",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "headline",
+      "claim": "RockstarINTEL published a piece headlined: Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez",
+      "source_id": "s8",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY1lNOFpKNnhFUGR1YUdtWlRCR3B6RG9sSFZaQTltOXgtNUJua0tWaS1ZRFRzNnpnRUF3eUtka2JTQWtXNE5XY205bWUzQms2S3N1ZzhPcWZqMV9RX3VuR3kzd3VtZWRqSk1zZFBKYU1xM1pxWXlTVDRyVXJKRXJxX0cxZndOR3Iybkh5Q3JhS0hhakZsUmE1dEUzU0NwczZDXy1DZW05U3otZDFfVERfSXNxdFVQN1E?oc=5",
+      "source_date": "2026-12-23T20:38:55+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez RockstarINTEL",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Travis Scott released the official music video for \"Burn This Shit Down\" on YouTube on December 23.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+      "source_date": "2026-12-23T21:50:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: on December 23, Scott released the video on YouTube as an early Christmas gift for GTA 6 fans.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The video stars Manni L. Perez as a live-action Lucia and is set in Vice City, with scenes of drugs, money, guns and armed robberies.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+      "source_date": "2026-12-23T20:40:43+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: the video stars Perez as live-action Lucia, takes place in Vice City, shows Lucia in its criminal underworld; drugs, money, guns and armed robberies on display.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Perez wears a real version of Lucia's signature gold dress, seen in the game's Day Release mission.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+      "source_date": "2026-12-23T20:40:43+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: Perez wears a real version of Lucia's signature golden dress seen in the Day Release mission.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Perez also wears outfits inspired by the game, including the bloody tank top from Chapter 2; she tells Scott to send her a pin, a phrase she uses with Jason in the game, and the video shows people playing GTA 6.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+      "source_date": "2026-12-23T21:50:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: outfits directly inspired by Lucia's clothes incl. gold dress and bloody tank top from Chapter 2; she tells Travis Scott to send her a pin; people can be spotted playing GTA 6.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Jason, played by Dylan Rourke, does not appear in the video; Scott takes the role alongside Perez in a string of robberies.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia",
+      "source_date": "2026-12-23T20:47:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: Jason doesn't make an appearance; arguably Scott assumes the role as the duo do a string of robberies.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Polygon says it is not known that Rockstar approved the video; it assumes Scott had Rockstar's permission given how closely the video follows the game, and notes Rockstar has so far shown no interest in a GTA movie.",
+      "source_id": "s2",
+      "source_url": "https://polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia",
+      "source_date": "2026-12-23T20:47:27+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: 'you've got to assume Scott had Rockstar's permission'; 'it sounds like Rockstar is not interested in expanding its open-world franchise into a new medium.'",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "The song plays during the closing mission of Chapter One in the game and is on the deluxe edition of Grand Theft Auto VI: The Album, which landed in November; the track peaked at No. 61 on the Billboard Hot 100 and sits at No. 94.",
+      "source_id": "s4",
+      "source_url": "https://billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661",
+      "source_date": "2026-12-24T00:23:53+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: heard during the thrilling closing mission of Chapter One; landed on the deluxe edition in November; peaked at No. 61 on Hot 100, currently No. 94.",
+      "quote": null
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Grand Theft Auto VI: The Album arrived on Nov. 20 and became the first video game soundtrack to top the Billboard 200, where it stayed for two weeks.",
+      "source_id": "s4",
+      "source_url": "https://billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661",
+      "source_date": "2026-12-24T00:23:53+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: arrived Nov. 20, first video game soundtrack to top the Billboard 200, remained for a pair of weeks.",
+      "quote": null
+    },
+    {
+      "id": "c17",
+      "kind": "fact",
+      "claim": "Perez won Best Performance at The Game Awards earlier this month and has more than 3 million Instagram followers; IGN says she has not done press or interviews for the game.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+      "source_date": "2026-12-23T20:40:43+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: over 3 million Instagram followers; won Best Performance at The Game Awards; hasn't done any press or interviews for the game yet.",
+      "quote": null
+    },
+    {
+      "id": "c18",
+      "kind": "fact",
+      "claim": "The song is titled \"Burn This Shit Down\" and appears in-game and on the official GTA 6 album.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+      "source_date": "2026-12-23T21:50:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: the song was created for GTA 6 and appears in-game and on the official GTA 6 Album.",
+      "quote": "Burn This Shit Down"
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Which chapter the song plays in: IGN and Billboard say the end of Chapter 1 / Chapter One; Polygon says the end of chapter 2. The article does not name a chapter for the needle drop.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

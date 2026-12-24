@@ -1,0 +1,192 @@
+{
+  "packet_id": "story-349",
+  "story_id": 349,
+  "parent_event_id": null,
+  "story_ids": [
+    349
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-24T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 349,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "published_at": "2026-12-22T20:30:12+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:08:17+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 349,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time",
+      "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+      "published_at": "2026-12-23T01:40:59+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:08:17+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: SpaceX recovered Starship and its booster together for the first time",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: SpaceX recovers its entire Starship launch vehicle for the first time",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time",
+      "source_date": "2026-12-23T01:40:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "SpaceX says it's the first time an entire orbital launch system was recovered.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "SpaceX recovered both the Super Heavy booster and the Starship upper stage on Starship's 16th test flight, which launched Monday (December 22); TechCrunch calls the first joint recovery of both stages a key milestone toward a fully reusable rocket.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: recovered both first-stage booster and spacecraft; 16th test flight launched Monday; first joint recovery.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The booster, with 33 Raptor engines, put the ship on an orbital trajectory and landed back at Starbase near Brownsville, Texas; the ship flew around the planet overnight, survived re-entry, and was lowered onto the same tower that had caught the booster the day before.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch description of flight.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Engadget reports Mechazilla, the launch tower's chopstick arms, caught the booster a few minutes after liftoff and caught Starship between 2:45 and 2:46PM Eastern on December 22, after the ship orbited for 22 hours and deployed 24 Starlink V3 satellites.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time",
+      "source_date": "2026-12-23T01:40:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: booster caught minutes after liftoff; ship orbited 22 hours; deployed 24 Starlink V3; caught 2:45-2:46PM ET Dec 22.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The 15th flight was planned as a double catch, but its booster's boostback burn ended early and it splashed down in the ocean instead.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time",
+      "source_date": "2026-12-23T01:40:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: originally planned double catch on Flight 15; boostback burn ended early; splashdown.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "SpaceX engineer Kate Tice said on the livestream: \"Starship has officially entered its full and rapid reusability era. We have completed the holy grail of rocketry.\"",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch quotes Tice.",
+      "quote": "We have completed the holy grail of rocketry."
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "TechCrunch notes that full reusability requires more than recovering both stages: SpaceX must actually fly a previously flown vehicle, and SpaceX has not shared when it might reuse Starship; it is also unclear how much payload Starship can lift or whether it will meet its goal of 100 metric tons to low-Earth orbit.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: need to see SpaceX launch a previously flown rocket; hasn't shared when; unclear payload; 100 t goal.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Elon Musk said on X that both the booster and ship \"are in good shape\" and will be reflown, with no target date announced.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time",
+      "source_date": "2026-12-23T01:40:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: Musk said both in good shape; confirmed re-fly; no target date. TechCrunch quotes Musk 'Both ship and booster are in good shape and will be reflown'.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "SpaceX plans to begin launching Starship from Kennedy Space Center in Florida as well as Starbase, and executives expect a regular cadence of Starlink launches next year.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch final paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Context: before Starship, most rockets other than the Space Shuttle were single-use; reusing Falcon 9's booster lowered launch costs, and Starship aims to also reuse the second stage that carries payloads. Shuttles needed a complex, expensive refurbishment between flights, and Falcon 9 boosters need a week or more of preparation between launches.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch paragraphs on reuse.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Tice's phrase on the livestream.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch quote.",
+      "quote": "full and rapid reusability era"
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Musk's post on X.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_date": "2026-12-22T20:30:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch quote of Musk on X.",
+      "quote": "Both ship and booster are in good shape and will be reflown"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

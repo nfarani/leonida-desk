@@ -1,0 +1,124 @@
+{
+  "packet_id": "story-670",
+  "story_id": 670,
+  "parent_event_id": null,
+  "story_ids": [
+    670
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-24T07:06:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 670,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
+      "published_at": "2026-12-23T22:15:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:08:19+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "source_date": "2026-12-23T22:15:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year. From his roles in the recently released “The Legend of Zelda: Ocarina of Time” remake and “Warframe” game update “Tau” to the announcements that he’s joining the upcoming “Kingdom Hearts 4″ and developing a […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Matthew Mercer joined Digital Extremes' Warframe earlier this month in a voice role that marked a first for the game: he plays Brysko, the first standard Warframe with spoken dialogue.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "source_date": "2026-12-23T22:15:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: His latest gig came earlier this month; plays Brysko, the first-ever standard Warframe with spoken dialogue.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Brysko is part of the Warframe update \"Tau\"; Mercer describes the role as \"very sci-fi film noir\", with the Warframe having an internal monologue because he cannot speak.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "source_date": "2026-12-23T22:15:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: Warframe update 'Tau'; Mercer: 'very sci-fi film noir, to the point where your Warframe has an internal monologue because he cannot speak'.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Mercer said the role carried pressure because it shifts the established lore of a long-running, beloved game, and that Warframe creative director Rebecca Ford first told him about the concept.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "source_date": "2026-12-23T22:15:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety quotes: 'big responsibility'; 'when Rebecca [Ford, creative director] first told me about it'.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Variety reports Mercer is also joining the upcoming Kingdom Hearts 4, voiced a role in the recently released The Legend of Zelda: Ocarina of Time remake, and is developing a live-action Exandria movie for Fox with the Critical Role crew.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "source_date": "2026-12-23T22:15:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety intro paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Mercer said the Critical Role team is \"deep in the script\" of the Exandria movie and very closely involved creatively, and that it is not a licensed project handed to others.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "source_date": "2026-12-23T22:15:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: 'We're deep in the script'; 'This isn't like a licensed ... scenario'.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "For Kingdom Hearts 4, asked about Disney IP, Mercer said he would like the game to dig into Disney's vault, naming The Black Cauldron and Pete's Dragon as examples.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "source_date": "2026-12-23T22:15:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety quote: 'pull out some Black Cauldron'; 'Pete's Dragon'. His wish, not an announcement.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Mercer's description of the Critical Role team's progress on the Exandria film.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "source_date": "2026-12-23T22:15:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety quote 'We're deep in the script.'",
+      "quote": "deep in the script"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

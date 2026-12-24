@@ -1,0 +1,312 @@
+{
+  "packet_id": "story-625",
+  "story_id": 625,
+  "parent_event_id": null,
+  "story_ids": [
+    625
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-24T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 625,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "published_at": "2026-12-23T19:48:39+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:08:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 625,
+      "publisher": "PC Gamer",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVEFFOVFoaWV5dHFQbWgzY3doV3A4UHNvT1F6U2dUVGJUeTh0UnBuQ1UtNXpETXlaaTJSRVlXSWJIV3BWbmJPSDVuMUJuTTg5ZmhPSzZOZGJfa0EtdFdmZGFCN21naFZVMDlzNXNmMS1xeEVvX2RXdUNBXy1RLVU0ejJNNGMyOEJ1djhobExILUZnQVlpTWxVd3JPWmRyNTY0b1hreFprcDdWbjM1SWh5NnBfU3FDWTZuZExUVEtkdEVQeUhLMGxfdndzMU93bVBGUFVLenZ4bXNCdHlOWmxUeGY5ajA5alRzV2c0XzRtR3ZuOWlIYU9YOVkxTURZRHZINnc?oc=5",
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "published_at": "2026-12-23T19:48:39+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 625,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+      "title": "Valve Forced To Take Beloved Indie Roguelike’s Steam Workshop Offline After It’s Flooded With AI-Generated Malware Mods",
+      "published_at": "2026-12-23T20:52:07+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-24T07:08:15+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 625,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop",
+      "title": "Steam review study finds players reject gen AI that misses \"what players need\"",
+      "published_at": "2026-12-23T21:24:05+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 625,
+      "publisher": "TechRaptor",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3Y1VUIxQS1BTU9hbUIzRFg0TUVqdHBXS2FRMVkzV3FWel9QQVZRdWhGWDB0aDJWZnZWbVBhNGI5dURlZ0VEZGd3ZlhZODNqdHpRdkh4S1pDZ1RVcFc0bUxQZGxMR1ZuQkJaa0VXcU1MX3cyNDFjX1dDeFQ0UnpaVWplcmluSWxZRzJ0b0k2UzBKSGdsV2NURTRWUXpOcXpQc3dzVw?oc=5",
+      "title": "Brotato Steam Workshop Disabled Due to AI Mods Distributing Malware",
+      "published_at": "2026-12-23T20:43:54+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 625,
+      "publisher": "Inven Global",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2xWelBfZjctd3lESFl5TWk1RllnQ0d3YXdlOTk1aFJTOHF0YmptaDQ4c2ZETzVVM0FUcFhzblZuM3NJcm1GQXdjSG4yTEJxWHlmT25uQ0hKYkhETXFmUHFxNEEyeVBGZTFmSW8zNW96clJsRjFMV1M0UWN5UEhwaW9xQ0dZS1Bsdmp3ZkJZcUJjdTVsZURTU000QnRzLUtqU0x6MDdNN0otMTFKU052WXlycw?oc=5",
+      "title": "Brotato Steam Workshop suspended after surge in AI-made malicious mods",
+      "published_at": "2026-12-23T23:07:54+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s7",
+      "story_id": 625,
+      "publisher": "GBHackers News",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhWDJHMU44MExJZ2xoVkd1ckwxSW9vSjF6NTFuVXU1ak5oSW1lVks1QVlacVc0cndURDc5N0g2NVpad3hESHpicEFBTzVUOV9tMGh2SUxnOUU0dXBlakQ5aEVfMELSAWpBVV95cUxNdVk1ZDlXMHpoOWVrQThCYlpjeTB0bkFWaURPQXFhU1l6R0pWNTA3QUE1S0hlc2xJa1F0QkxTbDI1NUI0ZGFoUVhidFg4dFlaWkxxR3VMWDBiNlpvdU95eVpBVDJiYjU2MFZB?oc=5",
+      "title": "Six Malicious Chrome Extensions Hijack Steam Sessions and Manipulate Players Into Fraudulent Trades",
+      "published_at": "2026-12-24T04:50:42+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVEFFOVFoaWV5dHFQbWgzY3doV3A4UHNvT1F6U2dUVGJUeTh0UnBuQ1UtNXpETXlaaTJSRVlXSWJIV3BWbmJPSDVuMUJuTTg5ZmhPSzZOZGJfa0EtdFdmZGFCN21naFZVMDlzNXNmMS1xeEVvX2RXdUNBXy1RLVU0ejJNNGMyOEJ1djhobExILUZnQVlpTWxVd3JPWmRyNTY0b1hreFprcDdWbjM1SWh5NnBfU3FDWTZuZExUVEtkdEVQeUhLMGxfdndzMU93bVBGUFVLenZ4bXNCdHlOWmxUeGY5ajA5alRzV2c0XzRtR3ZuOWlIYU9YOVkxTURZRHZINnc?oc=5",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players' PC Gamer",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Valve Forced To Take Beloved Indie Roguelike’s Steam Workshop Offline After It’s Flooded With AI-Generated Malware Mods",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+      "source_date": "2026-12-23T20:52:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Steam's slop problem, which now apparently includes malware, is only getting worse",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Steam review study finds players reject gen AI that misses \"what players need\"",
+      "source_id": "s4",
+      "source_url": "https://gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop",
+      "source_date": "2026-12-23T21:24:05+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The study singles out \"what makes development cheaper\"",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "TechRaptor published a piece headlined: Brotato Steam Workshop Disabled Due to AI Mods Distributing Malware",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3Y1VUIxQS1BTU9hbUIzRFg0TUVqdHBXS2FRMVkzV3FWel9QQVZRdWhGWDB0aDJWZnZWbVBhNGI5dURlZ0VEZGd3ZlhZODNqdHpRdkh4S1pDZ1RVcFc0bUxQZGxMR1ZuQkJaa0VXcU1MX3cyNDFjX1dDeFQ0UnpaVWplcmluSWxZRzJ0b0k2UzBKSGdsV2NURTRWUXpOcXpQc3dzVw?oc=5",
+      "source_date": "2026-12-23T20:43:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Brotato Steam Workshop Disabled Due to AI Mods Distributing Malware TechRaptor",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "Inven Global published a piece headlined: Brotato Steam Workshop suspended after surge in AI-made malicious mods",
+      "source_id": "s6",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2xWelBfZjctd3lESFl5TWk1RllnQ0d3YXdlOTk1aFJTOHF0YmptaDQ4c2ZETzVVM0FUcFhzblZuM3NJcm1GQXdjSG4yTEJxWHlmT25uQ0hKYkhETXFmUHFxNEEyeVBGZTFmSW8zNW96clJsRjFMV1M0UWN5UEhwaW9xQ0dZS1Bsdmp3ZkJZcUJjdTVsZURTU000QnRzLUtqU0x6MDdNN0otMTFKU052WXlycw?oc=5",
+      "source_date": "2026-12-23T23:07:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Brotato Steam Workshop suspended after surge in AI-made malicious mods Inven Global",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "headline",
+      "claim": "GBHackers News published a piece headlined: Six Malicious Chrome Extensions Hijack Steam Sessions and Manipulate Players Into Fraudulent Trades",
+      "source_id": "s7",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhWDJHMU44MExJZ2xoVkd1ckwxSW9vSjF6NTFuVXU1ak5oSW1lVks1QVlacVc0cndURDc5N0g2NVpad3hESHpicEFBTzVUOV9tMGh2SUxnOUU0dXBlakQ5aEVfMELSAWpBVV95cUxNdVk1ZDlXMHpoOWVrQThCYlpjeTB0bkFWaURPQXFhU1l6R0pWNTA3QUE1S0hlc2xJa1F0QkxTbDI1NUI0ZGFoUVhidFg4dFlaWkxxR3VMWDBiNlpvdU95eVpBVDJiYjU2MFZB?oc=5",
+      "source_date": "2026-12-24T04:50:42+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Six Malicious Chrome Extensions Hijack Steam Sessions and Manipulate Players Into Fraudulent Trades GBHackers News",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Brotato's Steam Workshop has been \"temporarily suspended\" because of what developer Evil Empire called \"the rise of malicious mods posted by ill-intent users.\"",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: Workshop now 'temporarily suspended'; Evil Empire cites rise of malicious mods posted by ill-intent users.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Evil Empire wrote that with AI facilitating the creation of such mods, \"the amount of malicious mods posted each day reached a critical point where we feared for the safety of Brotato modded players.\"",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer quotes the studio's Steam post.",
+      "quote": "the amount of malicious mods posted each day reached a critical point where we feared for the safety of Brotato modded players"
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The studio said Valve, aware of its multiple reports on virus mods, decided to temporarily suspend new additions to the Workshop; PC Gamer reads this as Valve's call.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: studio says Valve took the decision; 'That suggests it was actually Valve's call'.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Going forward, mods will need developer approval before they can be downloaded; because Evil Empire is on a holiday break there will be no new mods or updates, apart from names, descriptions and images, until the team returns.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: mods will require approval from developers; studio taking a break so no new mods or updates aside from names, descriptions, images.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Brotato, released in 2023, has an \"overwhelmingly positive\" Steam rating across more than 117,000 user reviews.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: released 2023; overwhelmingly positive across more than 117,000 reviews.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "The studio told players to be careful downloading mods and to watch for signs such as copies of very popular mods or a user posting several mods within a few minutes, and to report mods they fear are malicious.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer quotes the studio's advice.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Kotaku reports the malicious mods contained .dll files able to contact remote servers, and that the Workshop will return in a \"curated format\" where new mods must be approved by the developers until there is a better solution.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+      "source_date": "2026-12-23T20:52:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: malicious mods containing .dll files that were able to contact remote servers; return in 'curated format' approved by developers until better solution.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "Evil Empire is the studio that took over Brotato's post-launch development, per Kotaku.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+      "source_date": "2026-12-23T20:52:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Evil Empire, the studio that took over Brotato's post-launch development.",
+      "quote": null
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Evil Empire's description of why the Workshop was suspended.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer quote.",
+      "quote": "the rise of malicious mods posted by ill-intent users"
+    },
+    {
+      "id": "c17",
+      "kind": "fact",
+      "claim": "Context: Kotaku says Steam has faced a rapid increase of AI-generated games, Valve has \"a significant number of people\" working on the problem, and the February 2027 Steam Next Fest was cancelled because Valve was overwhelmed.",
+      "source_id": "s3",
+      "source_url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+      "source_date": "2026-12-23T20:52:07+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku intro: thousands of games a month, many AI-generated; Valve has a significant number of people tackling it; developers delayed games and missed February 2027 Next Fest, cancelled due to Valve being overwhelmed.",
+      "quote": null
+    },
+    {
+      "id": "c18",
+      "kind": "fact",
+      "claim": "Context: PC Gamer says AI has caused headaches across modding, including clones of existing mods uploaded as original work, and that Nexus Mods recently adopted an AI disclosure policy while acknowledging it cannot enforce it fully.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+      "source_date": "2026-12-23T19:48:39+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer last paragraph.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
