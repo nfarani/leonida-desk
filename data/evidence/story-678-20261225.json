@@ -1,0 +1,181 @@
+{
+  "packet_id": "story-678-20261225",
+  "story_id": 678,
+  "parent_event_id": null,
+  "story_ids": [
+    678
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-25T07:06:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 678,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "published_at": "2026-12-24T19:33:04+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:09:17+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 678,
+      "publisher": "theloadout.com",
+      "url": "https://theloadout.com/fortnite-refunds-ftc-sends-669977-payments-worth-48m",
+      "title": "Fortnite Refunds: FTC Sends 669,977 Payments Worth $48M",
+      "published_at": "2026-12-24",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:09:17+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: Fortnite players get another $48 million in refunds from the US government",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "source_date": "2026-12-24T19:33:04+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "The FTC has sent more than $48 million to Fortnite players in the US, the latest round of refunds from a 2022 settlement with Epic Games.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "source_date": "2026-12-24T19:33:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer opening paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Players began sharing refunds on Reddit earlier in the week, ranging from around $10 to more than $200.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "source_date": "2026-12-24T19:33:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer, citing Eurogamer: refunds ranging from around $10 to more than $200.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "In December 2022 Epic agreed to pay $520 million: a $275 million penalty over COPPA and $245 million for player refunds.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "source_date": "2026-12-24T19:33:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: COPPA violation earned $275 million penalty, balance $245 million to be paid as compensation.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The FTC said 669,977 payments totalling more than $48 million went out in this round, on top of earlier rounds in December 2024 and June 2025 that added up to more than $183 million, for about $231 million so far.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "source_date": "2026-12-24T19:33:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer gives the totals.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The claim deadline was 9 July 2025 and the FTC is not accepting new claims; refunds are for US players only.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "source_date": "2026-12-24T19:33:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer final paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Some players on Reddit say they are still waiting for payments.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "source_date": "2026-12-24T19:33:04+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: some say they are still waiting.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The three groups who could claim were players charged for unwanted items between January 2017 and September 2022, parents whose child made card charges without their knowledge between January 2017 and November 2018, and players locked out after disputing charges between January 2017 and September 2022.",
+      "source_id": "s2",
+      "source_url": "https://theloadout.com/fortnite-refunds-ftc-sends-669977-payments-worth-48m",
+      "source_date": "2026-12-24",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Loadout 'Who could claim' table.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Payments are made in the way claimants chose: PayPal payments must be accepted within 30 days and cheques cashed within 90 days.",
+      "source_id": "s2",
+      "source_url": "https://theloadout.com/fortnite-refunds-ftc-sends-669977-payments-worth-48m",
+      "source_date": "2026-12-24",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Loadout: How the money arrives.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The FTC has not announced a fourth round of refunds.",
+      "source_id": "s2",
+      "source_url": "https://theloadout.com/fortnite-refunds-ftc-sends-669977-payments-worth-48m",
+      "source_date": "2026-12-24",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Loadout: It has not announced a fourth round.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The FTC never charges a fee to file a claim or release a refund; a request for payment or an Epic Games login is a scam.",
+      "source_id": "s2",
+      "source_url": "https://theloadout.com/fortnite-refunds-ftc-sends-669977-payments-worth-48m",
+      "source_date": "2026-12-24",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Loadout: Watch out for refund scams.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The Loadout dates this round 24 December 2026 and says it is the third.",
+      "source_id": "s2",
+      "source_url": "https://theloadout.com/fortnite-refunds-ftc-sends-669977-payments-worth-48m",
+      "source_date": "2026-12-24",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Loadout: Dec 24, 2026; third round of refunds.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

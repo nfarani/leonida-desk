@@ -1,0 +1,161 @@
+{
+  "packet_id": "story-667-20261225",
+  "story_id": 667,
+  "parent_event_id": null,
+  "story_ids": [
+    667
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-25T07:07:46+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 667,
+      "publisher": "GamesRadar+",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTE4yaHJtX2E2bklQcGRqUUpUa3A0V2Rra0NDNUhWRmVaWUx0THdqc05sTWVoM3VxeXAyNm51eDJoZHkwN2I4SVNzaHVNemZBbnRiREN0emo2YlFnRnl1NGZYNm9veU1mR3NrWEVvNWZXZEdYNlhvQW43VlRUYnFKMHEwRXEzVUtKUlgtb2E0eFRNb3dqNDVQZDFJYS03a2IxbFQ5X3kzeVVBODNiaExlVERuWDRfMmZ4eDROcEdTWnJVcG5tbTRvcXhFNF9lcVl1YVkzTVA4Zm41Y2c3alU0WUJiTQ?oc=5",
+      "title": "Despite all of GTA 6's details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+      "published_at": "2026-12-24T19:00:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 667,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites",
+      "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+      "published_at": "2026-12-24T19:00:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:07:54+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 667,
+      "publisher": "thetab.com",
+      "url": "https://thetab.com/2026/12/24/five-clever-hidden-features-the-gta-6-developers-would-love-you-to-find-for-yourself",
+      "title": "Five clever hidden features the GTA 6 developers would love you to find for yourself",
+      "published_at": "2026-12-24",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:07:54+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Despite all of GTA 6's details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTE4yaHJtX2E2bklQcGRqUUpUa3A0V2Rra0NDNUhWRmVaWUx0THdqc05sTWVoM3VxeXAyNm51eDJoZHkwN2I4SVNzaHVNemZBbnRiREN0emo2YlFnRnl1NGZYNm9veU1mR3NrWEVvNWZXZEdYNlhvQW43VlRUYnFKMHEwRXEzVUtKUlgtb2E0eFRNb3dqNDVQZDFJYS03a2IxbFQ5X3kzeVVBODNiaExlVERuWDRfMmZ4eDROcEdTWnJVcG5tbTRvcXhFNF9lcVl1YVkzTVA4Zm41Y2c3alU0WUJiTQ?oc=5",
+      "source_date": "2026-12-24T19:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Despite all of GTA 6's details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites GamesRadar+",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites",
+      "source_date": "2026-12-24T19:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "\"You can do this thing with dog s***\"",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Rockstar North co-studio head Rob Nelson named launching dog poop at NPCs as his favourite tiny detail in GTA 6, in an interview with VGC.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites",
+      "source_date": "2026-12-24T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ says that, speaking to VGC, Nelson picked launching dog poop at unsuspecting NPCs when asked for his favourite tiny detail.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Nelson said he gave one of the details to the South Park team, who asked for something that had not been shown yet.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites",
+      "source_date": "2026-12-24T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ quotes Nelson recalling a call in which South Park asked for something unshown, a big deal.",
+      "quote": "Do you have something that you haven't shown anybody, like a big deal, something that we could have?"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Nelson says he assumed South Park wanted something huge, such as sneaking through the airport and stealing a jumbo jet, before suggesting the dog poop feature.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites",
+      "source_date": "2026-12-24T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ quotes Nelson on what he first thought they meant.",
+      "quote": "I was thinking they meant like being able to sneak through the airport and steal a jumbo jet"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "In the South Park episode, the feature was explained by a character voiced by Tish Hicks, narrator of GTA 5's Official Gameplay Video: you can throw dog poop at a person, and if they fight back you can pick it up and attack them with it.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites",
+      "source_date": "2026-12-24T19:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ describes the South Park explanation and quotes the line.",
+      "quote": "you can pick up the dog poop and actually attack them with the dog poop"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "A short clip of the feature appeared in the South Park episode Guinea Pig On A Stick.",
+      "source_id": "s3",
+      "source_url": "https://thetab.com/2026/12/24/five-clever-hidden-features-the-gta-6-developers-would-love-you-to-find-for-yourself",
+      "source_date": "2026-12-24",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Tab states a little clip of the feature made it into the episode Guinea Pig On A Stick.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "To use it, a player must find an NPC walking a dog, wait for the dog to defecate and the NPC to pick up the bag, startle the NPC so they drop it, then pick the bag up.",
+      "source_id": "s3",
+      "source_url": "https://thetab.com/2026/12/24/five-clever-hidden-features-the-gta-6-developers-would-love-you-to-find-for-yourself",
+      "source_date": "2026-12-24",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Tab describes these steps in its Dog poo section.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The Tab credits Video Games Chronicle for Nelson's answer.",
+      "source_id": "s3",
+      "source_url": "https://thetab.com/2026/12/24/five-clever-hidden-features-the-gta-6-developers-would-love-you-to-find-for-yourself",
+      "source_date": "2026-12-24",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Tab: Video Games Chronicle asked Rob Nelson what his favourite tiny detail is.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

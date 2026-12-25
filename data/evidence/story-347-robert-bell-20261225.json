@@ -1,0 +1,208 @@
+{
+  "packet_id": "story-347-robert-bell-20261225",
+  "story_id": 347,
+  "parent_event_id": null,
+  "story_ids": [
+    347
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-25T07:10:05+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 347,
+      "publisher": "Rolling Stone (music)",
+      "url": "https://rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433",
+      "title": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
+      "published_at": "2026-12-24T20:11:08+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:10:21+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 347,
+      "publisher": "NME (music)",
+      "url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "title": "Robert Bell, founding member of The Blue Nile, dies aged 74",
+      "published_at": "2026-12-23T14:36:20+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:10:21+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Rolling Stone (music) published a piece headlined: Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433",
+      "source_date": "2026-12-24T20:11:08+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Enigmatic Scottish art-pop outfit released just four albums over 40 years, but gained cult following that included fans like Annie Lennox, Peter Gabriel, and Taylor Swift",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "NME (music) published a piece headlined: Robert Bell, founding member of The Blue Nile, dies aged 74",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Tributes have been paid to the bassist and co-songwriter, who helped shape the sound of the revered Scottish band The post Robert Bell, founding member of The Blue Nile, dies aged 74 appeared first on NME .",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Robert Bell, bassist and co-founder of the Scottish band the Blue Nile, has died aged 74; the band's social media account confirmed it on Thursday, two days after news of his death first circulated online, and no cause of death was given.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433",
+      "source_date": "2026-12-24T20:11:08+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone opening paragraphs.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The Blue Nile's statement thanked everyone who shared messages of love and respect for Robert.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433",
+      "source_date": "2026-12-24T20:11:08+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone quotes the statement.",
+      "quote": "Thank you to everyone who has shared messages of love and respect for Robert"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Bell, singer Paul Buchanan and drummer Paul Moore formed the band in the early 1980s and released 1984's A Walk Across Rooftops, featuring Tinseltown in the Rain and Heatwave, and 1989's Hats, featuring The Downtown Lights.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433",
+      "source_date": "2026-12-24T20:11:08+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone paragraph on formation and albums.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The band never scored a huge hit but became a favourite of critics and artists including Peter Gabriel, Rickie Lee Jones, Annie Lennox, Lloyd Cole and Matty Healy of the 1975.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433",
+      "source_date": "2026-12-24T20:11:08+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "NME says the news was broken on 22 December by Irish music journalist Ken Sweeney, and the band's management then confirmed it, saying: \"We are sad to announce that Robert Bell has passed away.\"",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME second paragraph.",
+      "quote": "We are sad to announce that Robert Bell has passed away."
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Bell had reportedly been ill for some time and died peacefully within the last week; no cause of death has been announced.",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Bell formed The Blue Nile in Glasgow in 1981 with Paul Buchanan and PJ Moore, whom he met while studying at the University of Glasgow, and co-produced the 1984 debut A Walk Across The Rooftops.",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Two further albums followed Hats: Peace At Last in 1996 and High in 2004, which reached Number 10 on the UK Albums Chart, before the band went on hiatus in 2006.",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Bell and Buchanan performed together at Glasgow Royal Concert Hall in 2008 and worked together on Buchanan's 2012 solo album Mid Air.",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Garbage paid tribute on Instagram, writing: \"Scotland has lost a precious gem from one of her finest crowns.\"",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME quotes Garbage's post.",
+      "quote": "Scotland has lost a precious gem from one of her finest crowns."
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Lloyd Cole wrote on X: \"He lives forever.\"",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Annie Lennox covered The Downtown Lights on her 1995 album Medusa.",
+      "source_id": "s2",
+      "source_url": "https://nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796",
+      "source_date": "2026-12-23T14:36:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NME.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Rolling Stone says the band's social media account confirmed the death on Thursday 24 December; NME says management confirmed it on 23 December (the day after news was broken on 22 December). The article does not give a confirmation date.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

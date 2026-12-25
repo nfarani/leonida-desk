@@ -1,0 +1,148 @@
+{
+  "packet_id": "story-724-fable-fulton-20261225",
+  "story_id": 724,
+  "parent_event_id": null,
+  "story_ids": [
+    724
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-25T07:06:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 724,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims",
+      "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+      "published_at": "2026-12-24T22:02:10+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:09:20+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 724,
+      "publisher": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all/",
+      "title": "Fable devs know some players \"just want to break s***\" because it's \"inherently funny,\" so they built the RPG \"warts and all\"",
+      "published_at": "2026-12-24",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:09:20+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims",
+      "source_date": "2026-12-24T22:02:10+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "That sounds like a challenge.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "In a Game Informer interview, Playground Games co-founder and general manager Ralph Fulton said Fable 4 will also be a game for players who \"just want to break shit\".",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims",
+      "source_date": "2026-12-24T22:02:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: According to a Game Informer interview with Ralph Fulton.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Fulton says the team researched what players want from Fable and found many want interconnected systems to twist as they see fit; for them it is like \"playing with levers and sliders and toys\".",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims",
+      "source_date": "2026-12-24T22:02:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer paraphrase of Fulton about romance system open-endedness.",
+      "quote": "playing with levers and sliders and toys"
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Fulton compared it to \"taking away the swimming pool steps from your Sims\" and called the chaos \"inherently funny\".",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims",
+      "source_date": "2026-12-24T22:02:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer quotes.",
+      "quote": "It's like taking away the swimming pool steps from your Sims"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "PC Gamer says Fable 4 is a reboot with systems that carry some of the original series' ideas forward, like the morality system, and that it is out on 23 February.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims",
+      "source_date": "2026-12-24T22:02:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: full-on reboot; out on February 23.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "In Fable 4 a player can reset their reputation with townsfolk by paying a town crier to change their image.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims",
+      "source_date": "2026-12-24T22:02:10+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer states you can reset reputation by paying a town crier.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Fulton described the player archetype as 'I just want to break shit' and said they want to push things and see where it breaks.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all/",
+      "source_date": "2026-12-24",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ quotes Fulton.",
+      "quote": "I just want to break shit"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Fulton said the team built it 'warts and all' rather than a more elegant but fake way, and that this part of the game could be played forever.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all/",
+      "source_date": "2026-12-24",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ quotes.",
+      "quote": "We had to sort of build it warts and all"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Fable does not restrict how many NPCs a player can romance, but divorce is 'punishingly expensive' and blackmail is possible if you play your cards wrong.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all/",
+      "source_date": "2026-12-24",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ image caption and paragraph.",
+      "quote": "punishingly expensive"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

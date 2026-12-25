@@ -1,0 +1,175 @@
+{
+  "packet_id": "story-407-20261225",
+  "story_id": 407,
+  "parent_event_id": null,
+  "story_ids": [
+    407
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-25T07:06:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 407,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "published_at": "2026-12-23T19:27:01+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:08:32+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 407,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+      "title": "Tesla makes its first Cybercab delivery to an external customer",
+      "published_at": "2026-12-24T09:29:46+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-25T07:08:32+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: Tesla delivers its first Cybercab to a private customer",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source_date": "2026-12-23T19:27:01+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: Tesla makes its first Cybercab delivery to an external customer",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+      "source_date": "2026-12-24T09:29:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Tesla delivered its first Cybercab to an external customer on 23 December 2026, as Elon Musk said on X; the buyer was Matt Holm, founder of the Tesla Owners Club of Austin, Texas.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source_date": "2026-12-23T19:27:01+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: Tesla has delivered its first Cybercab to an external customer, Musk said on Wednesday on X; delivered to Matt Holm.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The Cybercab is a two-seater robotaxi without a steering wheel or pedals, and the delivery is Tesla's first sale of it to a private customer.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source_date": "2026-12-23T19:27:01+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch describes the delivery as the first sale of the two-seater robotaxi, which lacks a steering wheel and pedals, to a private customer.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Tesla is selling the Cybercab to select private buyers for $29,990 plus a $299 monthly subscription, and the vehicles are restricted to areas approved for Tesla's robotaxi service.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source_date": "2026-12-23T19:27:01+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch gives the price, the monthly subscription and the geographic restriction.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "NHTSA is investigating whether the Cybercab meets federal vehicle safety standards, which require manual controls such as brake pedals and features such as mirrors.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source_date": "2026-12-23T19:27:01+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: NHTSA announced an investigation hours after operations began in Austin; FMVSS require manual controls and mirrors.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Tesla said on its earnings call two months earlier that it would start selling the Cybercab to customers by the end of the year, starting small and scaling.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source_date": "2026-12-23T19:27:01+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch reports the earlier earnings-call statement.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Musk added that the car \"delivered itself, naturally\"; the car drove itself and parked in front of the owner's house.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+      "source_date": "2026-12-24T09:29:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget describes Holm's video and Musk's reply.",
+      "quote": "It delivered itself, naturally"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Tesla began sending purchase invites to select customers for personal use in November, after previously selling to companies buying whole fleets.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+      "source_date": "2026-12-24T09:29:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: invites went out in November; Tesla had earlier sold to companies that can purchase fleets.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The Cybercab only works within Tesla's geofenced robotaxi locations, which include Tampa, Florida and several Texas locations such as Austin.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+      "source_date": "2026-12-24T09:29:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget lists Tampa and Texas locations including Austin.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The owner cannot charge the Cybercab at home; it must go to a Supercharger site where an attendant plugs it in, then drives itself back.",
+      "source_id": "s2",
+      "source_url": "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+      "source_date": "2026-12-24T09:29:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: the vehicle cannot turn house electricity into battery charge; it goes to a Supercharger where an attendant plugs it in.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "TechCrunch lists the approved areas as Austin, Dallas and Miami; Engadget lists Tampa, Florida and several Texas locations such as Austin.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
