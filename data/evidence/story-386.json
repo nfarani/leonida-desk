@@ -1,0 +1,170 @@
+{
+  "packet_id": "story-386",
+  "story_id": 386,
+  "parent_event_id": null,
+  "story_ids": [
+    386
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-26T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 386,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
+      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+      "published_at": "2026-12-24T11:05:54+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:51+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 386,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "published_at": "2026-12-24T15:40:17+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:51+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
+      "source_date": "2026-12-24T11:05:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: Roblox to pay $75M to settle Texas child safety lawsuit",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "source_date": "2026-12-24T15:40:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Roblox agreed to pay $75 million to settle a Texas lawsuit over child safety, Attorney General Ken Paxton said on Wednesday (December 23).",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "source_date": "2026-12-24T15:40:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch dated December 24: Paxton said on Wednesday; Texas AG press release announces the settlement.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Texas sued in November 2025, accusing Roblox of misrepresenting the effectiveness of its safety measures, exposing children to sexually explicit content and failing to warn parents about predators.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "source_date": "2026-12-24T15:40:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch; Texas AG release cites the Deceptive Trade Practices Act and common nuisance.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The settlement requires stronger age verification, tighter restrictions on adult-child communication, and safeguards against grooming, sexual exploitation and inappropriate content.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "source_date": "2026-12-24T15:40:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch settlement terms.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Roblox must also expand parental controls, set default screen-time limits for children under 13, notify parents of potentially dangerous interactions, strengthen cooperation with law enforcement and undergo independent third-party audits.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "source_date": "2026-12-24T15:40:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch settlement terms.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The settlement comes days after the FTC sued Roblox, accusing it of misleading people about its safety features; Roblox told Engadget 'We disagree with these flawed claims.'",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
+      "source_date": "2026-12-24T11:05:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget on the FTC lawsuit and Roblox statement.",
+      "quote": "We disagree with these flawed claims"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Engadget says Paxton's office announced the settlements shortly before he steps down.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
+      "source_date": "2026-12-24T11:05:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget opening paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "TechCrunch says Roblox did not immediately respond to a request for comment.",
+      "source_id": "s2",
+      "source_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "source_date": "2026-12-24T15:40:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Roblox has previously added age verification requirements, restricted direct messages to users in the same age group and introduced mandatory age-gated account tiers.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
+      "source_date": "2026-12-24T11:05:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: Roblox has implemented safety measures including age verification, restricting DMs to same age group, age-gated account tiers.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The FTC called Roblox's chat filters and parental controls 'empty promises' in its lawsuit; Roblox says it has been certified by an FTC-approved children's privacy program and was among the first to require a real age check before chat.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
+      "source_date": "2026-12-24T11:05:54+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget on FTC complaint and Roblox response.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

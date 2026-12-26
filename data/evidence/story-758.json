@@ -1,0 +1,174 @@
+{
+  "packet_id": "story-758",
+  "story_id": 758,
+  "parent_event_id": null,
+  "story_ids": [
+    758
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-26T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 758,
+      "publisher": "Gematsu",
+      "url": "https://gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+      "title": "Melty Blood: Type Lumina shipments and digital sales top 800,000",
+      "published_at": "2026-12-26T04:29:04+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:50+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 758,
+      "publisher": "noisypixel.net",
+      "url": "https://noisypixel.net/melty-blood-type-lumina-800000-sales-worldwide/",
+      "title": "Noisy Pixel: Melty Blood: Type Lumina Surpasses 800,000 Units Sold Worldwide",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": "2026-12-26T07:07:09+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 758,
+      "publisher": "consolepcgaming.com",
+      "url": "https://consolepcgaming.com/melty-blood-type-lumina-800000-steam-sale/",
+      "title": "ConsolePCGaming: Melty Blood: Type Lumina Hits 800,000 During 90% Steam Sale",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:50+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 758,
+      "publisher": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-700000",
+      "title": "Gematsu: Melty Blood: Type Lumina shipments and digital sales top 700,000",
+      "published_at": null,
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:09:37+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Gematsu published a piece headlined: Melty Blood: Type Lumina shipments and digital sales top 800,000",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+      "source_date": "2026-12-26T04:29:04+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Total shipments and digital sales for Melty Blood: Type Lumina have surpassed 800,000 units worldwide, …",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Total shipments and digital sales of Melty Blood: Type Lumina have passed 800,000 units worldwide, according to a Project Lumina announcement.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+      "source_date": "2026-12-26T04:29:04+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu: totals surpassed 800,000 units worldwide, Project Lumina announced.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The previous total, 700,000 units, was reported on December 16, so about 100,000 more units were moved in just over a week.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+      "source_date": "2026-12-26T04:29:04+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu says 700,000 was reported on December 16, meaning an additional 100,000 units in just over a week.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Melty Blood: Type Lumina launched digitally on September 30, 2021 for PlayStation 4, Xbox One, Switch and PC via Steam.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+      "source_date": "2026-12-26T04:29:04+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu gives the launch date and platforms.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "A new entry, Melty Blood: Twi-Lumina, is due on April 22, 2027 for PlayStation 5, Switch 2, PlayStation 4, Xbox One, Switch and PC via Steam.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+      "source_date": "2026-12-26T04:29:04+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu names the new entry, date and platforms.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The 800,000 figure combines physical shipments and digital sales across PC, PlayStation 4, Xbox One and Nintendo Switch; ConsolePCGaming attributes this to Gematsu.",
+      "source_id": "s3",
+      "source_url": "https://consolepcgaming.com/melty-blood-type-lumina-800000-steam-sale/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ConsolePCGaming: figure combines physical shipments and digital sales across PC, PlayStation 4, Xbox One and Nintendo Switch, according to Gematsu.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The base game is 90% off on Steam until January 4.",
+      "source_id": "s3",
+      "source_url": "https://consolepcgaming.com/melty-blood-type-lumina-800000-steam-sale/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ConsolePCGaming: Steam has the base game at 90% off until January 4.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Len, White Len and Satsuki Yumizuka join the roster in Melty Blood: Twi-Lumina, due April 22, 2027.",
+      "source_id": "s3",
+      "source_url": "https://consolepcgaming.com/melty-blood-type-lumina-800000-steam-sale/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ConsolePCGaming: all three join the roster in Twi-Lumina, due April 22, 2027.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Gematsu's 700,000 report said the total had last stood at 600,000 units in December 2025, so the game added 100,000 units over roughly a year before adding another 100,000 in about ten days.",
+      "source_id": "s4",
+      "source_url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-700000",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu 700,000 article: last reported 600,000 in December 2025, an additional 100,000 since; 800,000 article: 700,000 on December 16, additional 100,000 in just over a week.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

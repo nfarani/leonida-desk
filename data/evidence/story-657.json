@@ -1,0 +1,183 @@
+{
+  "packet_id": "story-657",
+  "story_id": 657,
+  "parent_event_id": null,
+  "story_ids": [
+    657
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-26T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 657,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+      "published_at": "2026-12-25T18:53:02+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:51+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 657,
+      "publisher": "brickfanatics.com",
+      "url": "https://www.brickfanatics.com/27-years-later-lego-racers-getting-fresh-content",
+      "title": "Brick Fanatics: 27 years later, LEGO Racers is still getting fresh content",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:09+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 657,
+      "publisher": "cbr.com",
+      "url": "https://www.cbr.com/27-year-old-lego-video-game-gets-new-free-release-with-4-additional-tracks/",
+      "title": "CBR: 90s LEGO Video Game Gets New Free Release With 4 Additional Retro-Inspired Racing Tracks",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:10+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "source_date": "2026-12-25T18:53:02+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Original LEGO Racers developers helped add four new courses to Step On It, a free browser-based fan remake of the 1999 game.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "source_date": "2026-12-25T18:53:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: fan remake drew out some original developers who pitched in with four new courses.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Step On It's developer is Navigator Sharp, who contacted original LEGO Racers developers; the update drew on cut material and adds a four-track circuit, an upgraded kart builder and a feudal Japan-themed rival.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "source_date": "2026-12-25T18:53:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Navigator Sharp got in touch with original developers; update brings new four-track circuit, upgraded kart builder and feudal Japan-themed rival, drawing on cut material.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Navigator Sharp says the original team had planned Time Twisters as the theme meant to tie everything together.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "source_date": "2026-12-25T18:53:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes Navigator Sharp on the planned Time Twisters theme.",
+      "quote": "They had actually PLANNED to do Time Twisters as a theme"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Navigator Sharp says High Voltage also intended more ninja-themed material, which was pulled due to offensive imagery, and that more tracks are on the way.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "source_date": "2026-12-25T18:53:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: fan developer says ninja material was pulled due to offensive imagery; more tracks on the way.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "LEGO Racers was originally released in 1999 and created by High Voltage, the Hunter: The Reckoning developers; the final showdown with Rocket Racer is a single track.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "source_date": "2026-12-25T18:53:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku and Brick Fanatics describe the 1999 origin, High Voltage and the single-track Rocket Racer finale.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The four new tracks are Monkey Head Mountain, High-Way Temple, Storm Surge Speedway and Temporal Trek, and the new circuit ends in a showdown with The Shogun, matching the game's first six circuits.",
+      "source_id": "s2",
+      "source_url": "https://www.brickfanatics.com/27-years-later-lego-racers-getting-fresh-content",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Brick Fanatics lists the track names and the Shogun boss.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "LEGO Racers lead artist Pete McLennon helped bring the update to life; the update was built from source material cut from the 1999 release.",
+      "source_id": "s2",
+      "source_url": "https://www.brickfanatics.com/27-years-later-lego-racers-getting-fresh-content",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Brick Fanatics: lead artist Pete McLennon helped; circuit uses source material cut from the initial release.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The update also adds eight-player online multiplayer, new building parts and a revamped builder, and the game can be played in the browser at steponit.online.",
+      "source_id": "s2",
+      "source_url": "https://www.brickfanatics.com/27-years-later-lego-racers-getting-fresh-content",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Brick Fanatics: capacity for eight-player online multiplayer, new parts, revamped builder; playable at steponit.online.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Step On It is free to play and is available on Windows, macOS, Linux and Android, with reported browser play.",
+      "source_id": "s3",
+      "source_url": "https://www.cbr.com/27-year-old-lego-video-game-gets-new-free-release-with-4-additional-tracks/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "CBR: free to play at time of publication; available on Windows, macOS, Linux and Android, with reported browser play.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "LEGO 2K Drive, the last spiritual successor, was delisted from stores earlier this year.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "source_date": "2026-12-25T18:53:02+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: 2023's Lego 2K Drive was unceremoniously delisted earlier this year.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

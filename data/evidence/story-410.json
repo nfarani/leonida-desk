@@ -1,0 +1,246 @@
+{
+  "packet_id": "story-410",
+  "story_id": 410,
+  "parent_event_id": null,
+  "story_ids": [
+    410
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-26T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 410,
+      "publisher": "Gematsu",
+      "url": "https://gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "title": "Zeverland launches in Early Access on February 17, 2027",
+      "published_at": "2026-12-24T13:35:56+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:51+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 410,
+      "publisher": "KeenGamer",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1o4TDdORk5xUnNPY0dhdFZlU1VsOEUwY2lmc0xGQ1hORV9HNGNRUU5EcmNFOGVaS19PWXdmSGFNZmVwZ2U5bVVnMW1BSlpvQ1h1ZXJBZkJBeld2RjNQMHBmcXFlOUl2ancxQTNlOEkxelpRbG9MSWZvMHdlYzU4ZC1TZXowaWxEMXV1OUJ6ZjRrMjB1N2dBNmtOSmRsenFia1E?oc=5",
+      "title": "Hearts Gone Black Free Demo Hits Steam Ahead of 2027 Launch",
+      "published_at": "2026-12-25T07:22:57+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 410,
+      "publisher": "Outsider Gaming",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CdUE5NEhCWkZNQXM3TTZreS1zM3Z0LWMwbVl6UHpxSFRYaWZZc2JWNjlRbHBiWjh6X1ZFV3pka2hyYjNfZWNkVEFDYzJOemFYWmxLb2dHTjFiM2o4VDhR?oc=5",
+      "title": "Zeverland Release Date: Early Access in February 2027",
+      "published_at": "2026-12-25T22:00:06+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 410,
+      "publisher": "Enduins",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFhXVjVtbVVkYXgzTU43SmFpbjZTQVM5MlZ0SS1HOXA5SGJoQXZsckZoSjZVUnotLWhycHRrTDc0UEd1VWM0VUd4Q1A5YURDVEE0OGEwY0NOZWdDbUtLdHJPU3NVTHlpX2hrSjZFT0VNU1RSYmVvOXRFSGRoSjI5bm1JdUdaYjlPazdIbC1IeDdiMjA?oc=5",
+      "title": "Zeverland Launches in Steam Early Access on February 17, 2027",
+      "published_at": "2026-12-26T03:43:54+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 410,
+      "publisher": "MIXED News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEhwRWpPNjNwM2hOdlp6c0hYSTlmdVpaV1I4a2lzSXJnN3JNQmMxV2FzMWMyamI1X2trSjdtVGo3ZzdRSld1UVBDY084OXB6Y2tEYmRLNTJDQzFnRENHUm5GTS1fSTlxZ3IzNDZJU3piUmxTaVFXZThSQm9wV0dNYm1Hbm4tR0JQNldONg?oc=5",
+      "title": "Pin City’s free VR bowling demo gets three chapters and a Steam Frame launch option, but loses multiplayer",
+      "published_at": "2026-12-26T03:55:27+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 410,
+      "publisher": "pixelsinorbit.com",
+      "url": "https://pixelsinorbit.com/news/zeverland-early-access-february-17-2027",
+      "title": "Pixels in Orbit: Zeverland Enters Steam Early Access on February 17, 2027",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": "2026-12-26T07:07:33+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s7",
+      "story_id": 410,
+      "publisher": "allkeyshop.com",
+      "url": "https://www.allkeyshop.com/blog/zeverland-february-17-steam-early-access-launch-demo-news-r/",
+      "title": "AllKeyShop: Zeverland Sets February 17 for Its Steam Early Access Launch",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:40+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Gematsu published a piece headlined: Zeverland launches in Early Access on February 17, 2027",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "source_date": "2026-12-24T13:35:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Zombie survival sandbox game Zeverland will launch in Early Access for PC via Steam on …",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "KeenGamer published a piece headlined: Hearts Gone Black Free Demo Hits Steam Ahead of 2027 Launch",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1o4TDdORk5xUnNPY0dhdFZlU1VsOEUwY2lmc0xGQ1hORV9HNGNRUU5EcmNFOGVaS19PWXdmSGFNZmVwZ2U5bVVnMW1BSlpvQ1h1ZXJBZkJBeld2RjNQMHBmcXFlOUl2ancxQTNlOEkxelpRbG9MSWZvMHdlYzU4ZC1TZXowaWxEMXV1OUJ6ZjRrMjB1N2dBNmtOSmRsenFia1E?oc=5",
+      "source_date": "2026-12-25T07:22:57+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Hearts Gone Black Free Demo Hits Steam Ahead of 2027 Launch KeenGamer",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Outsider Gaming published a piece headlined: Zeverland Release Date: Early Access in February 2027",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CdUE5NEhCWkZNQXM3TTZreS1zM3Z0LWMwbVl6UHpxSFRYaWZZc2JWNjlRbHBiWjh6X1ZFV3pka2hyYjNfZWNkVEFDYzJOemFYWmxLb2dHTjFiM2o4VDhR?oc=5",
+      "source_date": "2026-12-25T22:00:06+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Zeverland Release Date: Early Access in February 2027 Outsider Gaming",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Enduins published a piece headlined: Zeverland Launches in Steam Early Access on February 17, 2027",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFhXVjVtbVVkYXgzTU43SmFpbjZTQVM5MlZ0SS1HOXA5SGJoQXZsckZoSjZVUnotLWhycHRrTDc0UEd1VWM0VUd4Q1A5YURDVEE0OGEwY0NOZWdDbUtLdHJPU3NVTHlpX2hrSjZFT0VNU1RSYmVvOXRFSGRoSjI5bm1JdUdaYjlPazdIbC1IeDdiMjA?oc=5",
+      "source_date": "2026-12-26T03:43:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Zeverland Launches in Steam Early Access on February 17, 2027 Enduins",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "MIXED News published a piece headlined: Pin City’s free VR bowling demo gets three chapters and a Steam Frame launch option, but loses multiplayer",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEhwRWpPNjNwM2hOdlp6c0hYSTlmdVpaV1I4a2lzSXJnN3JNQmMxV2FzMWMyamI1X2trSjdtVGo3ZzdRSld1UVBDY084OXB6Y2tEYmRLNTJDQzFnRENHUm5GTS1fSTlxZ3IzNDZJU3piUmxTaVFXZThSQm9wV0dNYm1Hbm4tR0JQNldONg?oc=5",
+      "source_date": "2026-12-26T03:55:27+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pin City’s free VR bowling demo gets three chapters and a Steam Frame launch option, but loses multiplayer MIXED News",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Zeverland, a zombie survival sandbox by Quantum Quirks, launches in Early Access on PC via Steam on February 17, 2027, with a demo planned sometime before launch.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "source_date": "2026-12-24T13:35:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu: launches Early Access on Steam February 17, 2027; demo planned before launch.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Early Access adds base building (snap-to-grid, bulk building, farming and power systems), vehicle customization with hitching and containers, new off-roaders, lawnmowers, vacuum cleaners and inflatable rafts.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "source_date": "2026-12-24T13:35:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu feature list.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Early Access adds four new Zeds (quarterbacks, riot shield Zeds, quarantine doctors, flamethrower Zeds), high-level Fog Zones, a prison, a military base, ziplines and weapons including slingshots and katanas.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "source_date": "2026-12-24T13:35:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu combat and exploration list.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Four factions each have their own main story, side quests and dispatch quests: the Reindeer Union, the Purgers, Rainwatch and Hive Biotech; a transmog system is also added.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "source_date": "2026-12-24T13:35:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu factions and looks list.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Private servers have over 30 adjustable settings, mod support (cosmetic and gameplay) will be rolled out, and larger public PvE servers are planned.",
+      "source_id": "s1",
+      "source_url": "https://gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "source_date": "2026-12-24T13:35:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu quoting the Steam overview.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Zeverland was announced in November 2024 with a 2025 window, ran playtests in November 2025 and mid-2026, and passed 500,000 Steam wishlists in October 2026.",
+      "source_id": "s7",
+      "source_url": "https://www.allkeyshop.com/blog/zeverland-february-17-steam-early-access-launch-demo-news-r/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "AllKeyShop history section.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The date was confirmed in an official Steam announcement with a developer Q&A video; demo schedule and Early Access pricing are to be shared in an upcoming developer video.",
+      "source_id": "s7",
+      "source_url": "https://www.allkeyshop.com/blog/zeverland-february-17-steam-early-access-launch-demo-news-r/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "AllKeyShop: confirmed in Steam announcement alongside Q&A video; more details on demo schedule and pricing to come.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

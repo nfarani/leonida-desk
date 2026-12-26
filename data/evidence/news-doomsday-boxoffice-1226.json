@@ -1,0 +1,164 @@
+{
+  "packet_id": "news-doomsday-boxoffice-1226",
+  "story_id": 621,
+  "parent_event_id": null,
+  "story_ids": [
+    621
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-26T07:06:50+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 621,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127",
+      "title": "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
+      "published_at": "2026-12-25T16:38:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:51+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 621,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945",
+      "title": "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
+      "published_at": "2026-12-25T20:19:55+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-26T07:07:51+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Deadline published a piece headlined: ‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127",
+      "source_date": "2026-12-25T16:38:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "CHRISTMAS DAY UPDATE: Disney/Marvel’s Avengers: Doomsday began unwrapping more cash before its Christmas week blitz with an estimated $24.7M yesterday, the second best haul for a movie on Christmas Eve after Star Wars: The Force Awakens‘ $27.3M record for the day and ahead of 2019’s Star Wars: The Rise of Skywalker ($20.2M). That’s an awesome […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: ‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945",
+      "source_date": "2026-12-25T20:19:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "'Avengers: Doomsday' matches a historic pace to $500 million domestically as 'Werwulf' and 'Mr. Irrelevant' also debut as holiday newcomers.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Avengers: Doomsday took an estimated $24.7M on Christmas Eve, second-best Christmas Eve haul behind Star Wars: The Force Awakens' $27.3M and ahead of The Rise of Skywalker's $20.2M, per Deadline.",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127",
+      "source_date": "2026-12-25T16:38:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline Christmas Day update.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Doomsday crossed $500 million at the North American box office in its seventh day, tying Spider-Man: Brand New Day as the fastest to reach half a billion.",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127",
+      "source_date": "2026-12-25T16:38:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: fastest to half billion at 7 days, tying Brand New Day.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Deadline puts Doomsday's domestic total at an estimated $519.7M, and its global tally at $1.25 billion after Wednesday, making it the No. 3 global release of 2026 and No. 9 MCU film of all time ahead of Iron Man 3 ($1.21B).",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127",
+      "source_date": "2026-12-25T16:38:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The Hollywood Reporter puts Doomsday's Thursday (Christmas Eve) at $24.2 million and its domestic cume at $519.2 million, and says it is the third-highest-grossing 2026 release domestically behind Brand New Day ($968 million) and The Odyssey ($629 million).",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945",
+      "source_date": "2026-12-25T20:19:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Deadline says Doomsday's second weekend could land between $110M and $150M; the second-weekend record is The Force Awakens' $149.2M.",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127",
+      "source_date": "2026-12-25T16:38:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Jumanji: Open World earned $5.6 million in Thursday previews and was projected to open to around $45 million over three days; it holds a 44 percent critics score on Rotten Tomatoes.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945",
+      "source_date": "2026-12-25T20:19:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Doomsday set records for Monday ($47.2M) and Tuesday ($43.6M) and a record non-opening Wednesday ($38.8M, ahead of The Force Awakens' $38M and Brand New Day's first Wednesday of $32.7M).",
+      "source_id": "s1",
+      "source_url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127",
+      "source_date": "2026-12-25T16:38:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Brand New Day opened July 31 and holds the all-time domestic mark for 2026 at $968 million; Doomsday's domestic total is ahead of the lucrative week between Christmas and New Year's.",
+      "source_id": "s2",
+      "source_url": "https://hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945",
+      "source_date": "2026-12-25T20:19:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Deadline estimates Doomsday's domestic total at $519.7M and Christmas Eve at $24.7M; The Hollywood Reporter says $519.2M and $24.2M. Both are early estimates; the article gives both.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
