@@ -1,0 +1,150 @@
+{
+  "packet_id": "story-759-fortnite-lord-of-the-rings-crossover",
+  "story_id": 759,
+  "parent_event_id": null,
+  "story_ids": [
+    759
+  ],
+  "angle_id": "fortnite-lord-of-the-rings-crossover",
+  "angle": "x",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-27T07:08:17+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 759,
+      "publisher": "Nintendo Life",
+      "url": "https://nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "title": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
+      "published_at": "2026-12-27T01:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-27T07:08:28+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 759,
+      "publisher": "Nintendo Life",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzhOMWxSRGdKeDlKMWgyaUo1M0EtNTRBOFZjeXpCZHJaVEx4Qi1YbzhneFdlWFFTWEdzSnRwY1BSUGhyREZvMTlObGJ0SlhsY2RXX0FVUG43TldBSXBtUFM2UDJEdldWbUd0NzRmT0I3RVZmdEoxaXlJYzdqeUtQMTlnN2tSVVRPVGpIM3BDTUFWR2ZtQ1BLWEhPNHFjMFB0?oc=5",
+      "title": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
+      "published_at": "2026-12-27T01:00:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 759,
+      "publisher": "invenglobal.com",
+      "url": "https://www.invenglobal.com/articles/30482/lord-of-the-rings-journeys-into-fortnite-gandalf-aragorn-and-legolas-appear-in-new-trailer",
+      "title": "Lord of the Rings journeys into Fortnite: Gandalf, Aragorn and Legolas appear in new trailer",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-27T07:08:28+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Nintendo Life published a piece headlined: The Lord Of The Rings Journeys Into Fortnite's Next Update",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "source_date": "2026-12-27T01:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "One crossover to rule them all. Following the release of the first trailer for The Lord of The Rings: The Hunt for Gollum recently, Epic's popular free-to-play battle royale Fortnite has now announced a new crossover. It will see Gandalf and other heroes from Middle-earth join the Fortnite Shop. Gollum also features, and players are tasked with taking down Sauron. You can get the first-look at thi",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Nintendo Life published a piece headlined: The Lord Of The Rings Journeys Into Fortnite's Next Update",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzhOMWxSRGdKeDlKMWgyaUo1M0EtNTRBOFZjeXpCZHJaVEx4Qi1YbzhneFdlWFFTWEdzSnRwY1BSUGhyREZvMTlObGJ0SlhsY2RXX0FVUG43TldBSXBtUFM2UDJEdldWbUd0NzRmT0I3RVZmdEoxaXlJYzdqeUtQMTlnN2tSVVRPVGpIM3BDTUFWR2ZtQ1BLWEhPNHFjMFB0?oc=5",
+      "source_date": "2026-12-27T01:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Lord Of The Rings Journeys Into Fortnite's Next Update Nintendo Life",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Epic Games announced on December 25, 2026 that The Lord of the Rings is coming to the Fortnite Shop, through the game's official X account and a trailer on YouTube.",
+      "source_id": "s3",
+      "source_url": "https://www.invenglobal.com/articles/30482/lord-of-the-rings-journeys-into-fortnite-gandalf-aragorn-and-legolas-appear-in-new-trailer",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Inven Global reports the Dec. 25 announcement.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The roughly 46-second trailer shows Legolas, Aragorn and Gandalf, the One Ring, Gollum reaching for the ring, and a close-up of Sauron's helmet, ending on key art of Sauron with the Eye of Sauron above a volcanic mountain.",
+      "source_id": "s3",
+      "source_url": "https://www.invenglobal.com/articles/30482/lord-of-the-rings-journeys-into-fortnite-gandalf-aragorn-and-legolas-appear-in-new-trailer",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Inven Global's description of the trailer.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Epic had not announced when the crossover arrives in the Fortnite Shop or what it includes.",
+      "source_id": "s3",
+      "source_url": "https://www.invenglobal.com/articles/30482/lord-of-the-rings-journeys-into-fortnite-gandalf-aragorn-and-legolas-appear-in-new-trailer",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Inven Global: Epic has not officially announced timing or contents.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Nintendo Life reports that Gandalf and other Middle-earth heroes join the Fortnite Shop, Gollum also features, and players are tasked with taking down Sauron.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "source_date": "2026-12-27T01:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life summary of the crossover.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Fortnite's post says: Defeat the Sauron boss and earn the One Ring, starting December 31.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "source_date": "2026-12-27T01:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life quotes the Fortnite post.",
+      "quote": "Defeat the Sauron boss and earn the One Ring. Starting December 31!"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The announcement follows the recent launch of Fortnite Infinite and the Avengers: Doomsday crossover event, and a recent trailer for The Lord of the Rings: The Hunt for Gollum.",
+      "source_id": "s1",
+      "source_url": "https://nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "source_date": "2026-12-27T01:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Nintendo Life context paragraph.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

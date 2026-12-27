@@ -1,0 +1,148 @@
+{
+  "packet_id": "story-609-danganronpa-2x2-leak-spike-chunsoft-statement",
+  "story_id": 609,
+  "parent_event_id": null,
+  "story_ids": [
+    609
+  ],
+  "angle_id": "danganronpa-2x2-leak-spike-chunsoft-statement",
+  "angle": "Publisher statement on the leak",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-27T07:06:58+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 609,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+      "title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+      "published_at": "2026-12-26T17:00:56+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-27T07:07:10+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 609,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases",
+      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+      "published_at": "2026-12-26T18:29:55+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-27T07:07:10+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+      "source_date": "2026-12-26T17:00:56+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Footage of the upcoming Danganronpa began circulating online a month ahead of the game's release, threatening to spoil the high-stakes thriller for fans",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+      "source_id": "s2",
+      "source_url": "https://pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases",
+      "source_date": "2026-12-26T18:29:55+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Spike Chunsoft said on December 26, 2026 that numerous videos and images containing Danganronpa 2×2 footage appear to have been obtained through unauthorized means.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+      "source_date": "2026-12-26T17:00:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes the statement posted on the publisher's X account on December 26, 2026.",
+      "quote": "numerous videos and images containing footage of Danganronpa 2×2, which appear to have been obtained through unauthorized means"
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The statement says Spike Chunsoft will take firm action on infringements, including requesting removal of content, and will pursue further legal action in serious or malicious cases, including seeking disclosure of uploader information.",
+      "source_id": "s2",
+      "source_url": "https://pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases",
+      "source_date": "2026-12-26T18:29:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer quotes the statement.",
+      "quote": "we will pursue further legal action, including seeking the disclosure of uploader information through appropriate legal procedures"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Danganronpa 2×2 launches on January 13, and footage began leaking on social media near the start of December.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+      "source_date": "2026-12-26T17:00:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku says the game officially launches January 13th and that near the start of December fans began to notice footage leaking early.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "How the footage leaked has not been explained; one unconfirmed rumour says the Xbox version was briefly and erroneously available on its store page overnight.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+      "source_date": "2026-12-26T17:00:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: how copies leaked remains unanswered; one emerging rumor is that the Xbox version was erroneously made available on the store page; the theory is unconfirmed.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Danganronpa 2×2 is a remake and expansion of 2012's Danganronpa 2: Goodbye Despair, announced as part of the series' 15th anniversary, and adds a new campaign called Slayhem Mode.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+      "source_date": "2026-12-26T17:00:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku describes it as a remake of, and expansion upon, 2012's Danganronpa 2: Goodbye Despair, announced last year for the 15th anniversary, with a new campaign 'Slayhem Mode' featuring original characters.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Series creator Kazutaka Kodaka quote-reposted the statement and asked fans to report misconduct to Spike Chunsoft.",
+      "source_id": "s2",
+      "source_url": "https://pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases",
+      "source_date": "2026-12-26T18:29:55+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer reports Kodaka's repost, including a joke about a cursed technique.",
+      "quote": "Please report any misconduct to Spike Chunsoft."
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Spike Chunsoft says it will consider more severe legal action against leakers in cases involving particularly serious or malicious violations.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+      "source_date": "2026-12-26T17:00:56+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku paraphrases the statement.",
+      "quote": "cases involving particularly serious or malicious violations"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

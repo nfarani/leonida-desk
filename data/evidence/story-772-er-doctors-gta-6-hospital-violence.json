@@ -1,0 +1,139 @@
+{
+  "packet_id": "story-772-er-doctors-gta-6-hospital-violence",
+  "story_id": 772,
+  "parent_event_id": null,
+  "story_ids": [
+    772
+  ],
+  "angle_id": "er-doctors-gta-6-hospital-violence",
+  "angle": "ER doctors letter to Rockstar",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-27T07:07:03+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 772,
+      "publisher": "Forbes (contributor)",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeUZ3Wlk4QjhvVkpNeDZqMTI0cWhhOEJfdDNsX3FCUjZSLWpHUXZEQ3VjX1UtWnhWYWlUZnY2TkhjdmtiVll4dUF0b2hNVmQzaHdZMWw5YnVZbEJOLWRTLVBHQzZHX3ZBT3FNYUVfYzYweHdWWkx3eC02RFNVX2N4dmtMNmhycHFEWF9oU1N3U0UyTWlWcXpaQ2JyR29xU0NPZkY2MzZGbWFlejNzN2pxT0pJbDdZSXA4UU1xdHN2NjU1d3NOY2dHVU43dVB3TWUxN0oyb0xwTEJVZVdUcnFhVm1oM2pESlp3ZXpWZUctVTRxR3BnM01VWHpHcUM?oc=5",
+      "title": "ER Doctors Ask Rockstar to Ban Hospital Violence in 'GTA 6'",
+      "published_at": "2026-12-27T02:58:08+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 772,
+      "publisher": "fox13news.com",
+      "url": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
+      "title": "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-27T07:08:17+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 772,
+      "publisher": "wbez.org",
+      "url": "https://www.wbez.org/in-the-loop/2026/12/15/a-grand-theft-auto-vi-simulation-of-a-hospital-shooting-isnt-just-a-game-for-healthcare-workers",
+      "title": "A Grand Theft Auto VI simulation of a hospital shooting isn't just a game for healthcare workers",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-27T07:08:17+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Forbes (contributor) published a piece headlined: ER Doctors Ask Rockstar to Ban Hospital Violence in 'GTA 6'",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeUZ3Wlk4QjhvVkpNeDZqMTI0cWhhOEJfdDNsX3FCUjZSLWpHUXZEQ3VjX1UtWnhWYWlUZnY2TkhjdmtiVll4dUF0b2hNVmQzaHdZMWw5YnVZbEJOLWRTLVBHQzZHX3ZBT3FNYUVfYzYweHdWWkx3eC02RFNVX2N4dmtMNmhycHFEWF9oU1N3U0UyTWlWcXpaQ2JyR29xU0NPZkY2MzZGbWFlejNzN2pxT0pJbDdZSXA4UU1xdHN2NjU1d3NOY2dHVU43dVB3TWUxN0oyb0xwTEJVZVdUcnFhVm1oM2pESlp3ZXpWZUctVTRxR3BnM01VWHpHcUM?oc=5",
+      "source_date": "2026-12-27T02:58:08+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "ER Doctors Ask Rockstar to Ban Hospital Violence in 'GTA 6' Forbes",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "ACEP president Dr. Ryan Stanton sent a letter dated December 15 to Rockstar Games founder and president Sam Houser asking the company to remove missions and scenarios that encourage violence inside hospitals or against medical staff.",
+      "source_id": "s2",
+      "source_url": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Fox 13 describes the letter and its addressee.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The letter, written on behalf of 38,000 members, asks Rockstar to make hospitals protected environments, similar to how functioning schools and universities are excluded from the game, and to publicly acknowledge workplace violence against health care workers.",
+      "source_id": "s2",
+      "source_url": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Fox 13: letter written on behalf of 38,000 members; asks to designate hospitals as protected environments like functioning schools and universities; urges public acknowledgement of the epidemic of workplace violence.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "A 2024 poll found 91% of emergency doctors said they or a colleague had been threatened or attacked at work.",
+      "source_id": "s2",
+      "source_url": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Fox 13 brief cites a 2024 poll with 91%.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Rockstar had not responded to the letter or to Fox 13's request for comment, and it is unclear whether the company plans stronger restrictions or deterrents in free-roam mode.",
+      "source_id": "s2",
+      "source_url": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Fox 13: Rockstar has not yet responded; unclear whether stronger restrictions planned.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Chicago emergency physician Dr. Nicholas Cozzi of Rush University Medical Center came across a social media video of a teenage boy simulating an emergency room shooting in Grand Theft Auto VI.",
+      "source_id": "s3",
+      "source_url": "https://www.wbez.org/in-the-loop/2026/12/15/a-grand-theft-auto-vi-simulation-of-a-hospital-shooting-isnt-just-a-game-for-healthcare-workers",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "WBEZ's In the Loop summary of its guest Cozzi.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "WBEZ reports that 91 percent of ER physicians and medical staff have said they have faced threats or assaults, and that ER staff practice 'Run, Hide, Fight' active shooter drills every year.",
+      "source_id": "s3",
+      "source_url": "https://www.wbez.org/in-the-loop/2026/12/15/a-grand-theft-auto-vi-simulation-of-a-hospital-shooting-isnt-just-a-game-for-healthcare-workers",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "WBEZ page summary.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

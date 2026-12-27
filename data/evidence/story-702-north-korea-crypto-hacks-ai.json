@@ -1,0 +1,148 @@
+{
+  "packet_id": "story-702-north-korea-crypto-hacks-ai",
+  "story_id": 702,
+  "parent_event_id": null,
+  "story_ids": [
+    702
+  ],
+  "angle_id": "north-korea-crypto-hacks-ai",
+  "angle": "x",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-27T07:09:18+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 702,
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "published_at": "2026-12-26T21:30:32+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-27T07:09:43+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 702,
+      "publisher": "theregister.com",
+      "url": "https://theregister.com/cyber-crime/2026/11/12/doj-takes-aim-at-12b-in-binance-loot-as-fbi-disrupts-north-korean-scam/5309523",
+      "title": "DOJ takes aim at $1.2B in Binance loot as FBI disrupts North Korean scam",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-27T07:09:44+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "TechCrunch published a piece headlined: North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source_date": "2026-12-26T21:30:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "The Wall Street Journal reported that North Korean hackers had compromised the computers of at least five workers at Binance before a $6.3 billion hack this fall led Binance to pause withdrawals for several days.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source_date": "2026-12-26T21:30:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch summary of the WSJ report.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The WSJ says it reviewed data from servers tied to a North Korean operation the FBI calls FaceStealer; the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source_date": "2026-12-26T21:30:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch: 1,400 victims reportedly; FBI says more than $400 million.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The data reportedly shows the hackers used AI tools from American companies, including Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok, in nearly every stage of the hacks, alongside classic social engineering.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source_date": "2026-12-26T21:30:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch citing WSJ.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "One crypto founder described being tricked into a video meeting during which his computer was compromised and his face recorded; contacts who believed they had video calls with him then also had computers compromised and crypto stolen.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source_date": "2026-12-26T21:30:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch example.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Binance told the WSJ it was aware of the breaches and had addressed them at the time.",
+      "source_id": "s1",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source_date": "2026-12-26T21:30:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TechCrunch.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "On November 12 the US government said it had court authorization to seize or restrain over $1.2 billion stolen in the $6.3 billion Binance heist and to take down cloud infrastructure used in the FaceStealer scheme, which has amassed more than $400 million in 18 months.",
+      "source_id": "s2",
+      "source_url": "https://theregister.com/cyber-crime/2026/11/12/doj-takes-aim-at-12b-in-binance-loot-as-fbi-disrupts-north-korean-scam/5309523",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Register, 12 Nov 2026.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "FaceStealer is named for secretly recorded webcam videos; the FBI said it seized more than 900 webcam videos belonging to tech workers. Targets are typically crypto and web3 workers and open source developers and maintainers.",
+      "source_id": "s2",
+      "source_url": "https://theregister.com/cyber-crime/2026/11/12/doj-takes-aim-at-12b-in-binance-loot-as-fbi-disrupts-north-korean-scam/5309523",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Register.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The attack starts with an invitation to a video meeting sent from hijacked accounts the next victim may find familiar or credible.",
+      "source_id": "s2",
+      "source_url": "https://theregister.com/cyber-crime/2026/11/12/doj-takes-aim-at-12b-in-binance-loot-as-fbi-disrupts-north-korean-scam/5309523",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Register: here's how the attack works; first, invitation from hijacked accounts.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
