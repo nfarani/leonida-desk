@@ -1,0 +1,175 @@
+{
+  "packet_id": "story-633",
+  "story_id": 633,
+  "parent_event_id": null,
+  "story_ids": [
+    633
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-28T07:08:38+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 633,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "title": "Yuji Naka Responds To Alleged Sonic The Hedgehog Source Code Leak: ‘So Embarrassing’",
+      "published_at": "2026-12-27T21:02:35+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:58+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 633,
+      "publisher": "vgtimes.com",
+      "url": "https://vgtimes.com/gaming-news/178751-source-code-for-three-classic-sonic-games-including-a-lost-zone-released.html",
+      "title": "VGTimes: Sonic the Hedgehog Source Code Arrives as a Secret Santa Gift, With Cut Levels Inside",
+      "published_at": "2026-12-26",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:58+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Yuji Naka Responds To Alleged Sonic The Hedgehog Source Code Leak: ‘So Embarrassing’",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "source_date": "2026-12-27T21:02:35+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Seemingly confirming the validity of the files, fans have been given their first look at what could have been Sonic's own rock and roll animal band",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Preservation group The Hidden Palace obtained source code for Sonic the Hedgehog 1, 2 and Dr. Robotnik's Mean Bean Machine after a false start earlier in December.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "source_date": "2026-12-27T21:02:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku says Hidden Palace secured the source codes after a false start.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "VGTimes reports Hidden Palace and partner DevStash announced the release on Christmas; the group calls its donor 'Secret Santa'.",
+      "source_id": "s2",
+      "source_url": "https://vgtimes.com/gaming-news/178751-source-code-for-three-classic-sonic-games-including-a-lost-zone-released.html",
+      "source_date": "2026-12-26",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VGTimes: announced on Christmas; benefactor 'Secret Santa'.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The files include a later version of Sonic 2's cut Hidden Palace Zone, dated September 1992, and a disabled level select listing 17 planned zones.",
+      "source_id": "s2",
+      "source_url": "https://vgtimes.com/gaming-news/178751-source-code-for-three-classic-sonic-games-including-a-lost-zone-released.html",
+      "source_date": "2026-12-26",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VGTimes: later version with redrawn purple background and reworked layout; files date to Sept 1992; level select with 17 zones including Sand Zone and Snow World.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "VGTimes says the Sonic 2 files include a February 1992 test partner, a tanuki that predates Tails, and a tournament build of the first game that freezes after three minutes.",
+      "source_id": "s2",
+      "source_url": "https://vgtimes.com/gaming-news/178751-source-code-for-three-classic-sonic-games-including-a-lost-zone-released.html",
+      "source_date": "2026-12-26",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VGTimes lists the tanuki test partner and the tournament build.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Sprites for an unused animal band in Sonic 1's sound test appear in the files; Vector the Crocodile later joined the main series as a keyboard player.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "source_date": "2026-12-27T21:02:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku describes sprites of the band; Vector later appeared.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Surviving sprites are for bandmates Max, Vector, Sharps and Mach, without working code.",
+      "source_id": "s2",
+      "source_url": "https://vgtimes.com/gaming-news/178751-source-code-for-three-classic-sonic-games-including-a-lost-zone-released.html",
+      "source_date": "2026-12-26",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VGTimes names the bandmates and says sprites survive without working code.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Sonic creator Yuji Naka replied on X on December 26, 2026 that the files meant his source code had leaked and called it 'so embarrassing'.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "source_date": "2026-12-27T21:02:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku embeds Naka's Japanese post dated Dec 26, 2026 and translates it.",
+      "quote": "So embarrassing."
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Naka said he ran out of development time and left the feature out of the ROM, so he used the freed space for the 'SEGA!' voice from the Sega logo.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "source_date": "2026-12-27T21:02:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku translates Naka's post.",
+      "quote": "I didn’t have enough time to finish development, so I couldn’t include it in the ROM"
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Kotaku reports fans have also found lost levels and what appear to be lyrics to Billy Joel's 'My Life' in the code.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "source_date": "2026-12-27T21:02:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku says so.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Earlier in December, a release by Hidden Palace was criticised; Kotaku describes the group's earlier attempt as a false start.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "source_date": "2026-12-27T21:02:35+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: 'after a false start earlier in December'.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Kotaku's headline calls the files an 'alleged' leak; the body says the files are source code Hidden Palace obtained, and Naka's reply appears to accept they are genuine. VGTimes says a donor ('Secret Santa') supplied them. Provenance beyond that is not independently established.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

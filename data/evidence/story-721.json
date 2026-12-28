@@ -1,0 +1,179 @@
+{
+  "packet_id": "story-721",
+  "story_id": 721,
+  "parent_event_id": null,
+  "story_ids": [
+    721
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-28T07:06:58+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 721,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/gmail-pop-support-gmailify-ending-january-3750007",
+      "title": "Your Gmail inbox will soon stop pulling in mail from other accounts",
+      "published_at": "2026-12-28T03:46:16+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 721,
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/",
+      "title": "9to5Google: Google shutting down Gmailify after nearly 10 years",
+      "published_at": "2026-01-23",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:39+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 721,
+      "publisher": "ibtimes.co.uk",
+      "url": "https://ibtimes.co.uk/google-dismantles-gmail-third-party-email-hub-2027-1813344",
+      "title": "IBTimes UK: Google is quietly killing off Gmail's third-party email hub features",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:39+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 721,
+      "publisher": "neoteo.com",
+      "url": "https://www.neoteo.com/en/google-schedules-gmails-web-pop-fetching-to-end-in-january-2027",
+      "title": "NeoTeo: Google schedules Gmail's web POP fetching to end in January 2027",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:39+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Your Gmail inbox will soon stop pulling in mail from other accounts",
+      "source_id": "s1",
+      "source_url": "https://androidauthority.com/gmail-pop-support-gmailify-ending-january-3750007",
+      "source_date": "2026-12-28T03:46:16+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google is making it difficult for you to check all your email in one place.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Google is ending Gmailify and Gmail's 'Check mail from other accounts' POP fetching; 9to5Google reported it on January 23, 2026.",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/",
+      "source_date": "2026-01-23",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: Google is ending support for Gmailify and POP fetching.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Gmailify, launched in February 2016, applied Gmail spam protection, inbox categories and search to Yahoo, AOL or Outlook accounts.",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/",
+      "source_date": "2026-01-23",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google describes Gmailify's purpose and 2016 launch.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Google points web users to automatic forwarding from the other provider as the alternative, and says emails already imported remain available.",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/",
+      "source_date": "2026-01-23",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google quotes Google's guidance on forwarding and says imported mail remains.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Gmail for Android and iOS can still check third-party accounts using IMAP, without Gmailify's extra features.",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/",
+      "source_date": "2026-01-23",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google says this.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "IBTimes UK reports existing users can use Gmailify and web POP fetching until January 2027; POP fetching stopped supporting new users after the first quarter of 2026.",
+      "source_id": "s3",
+      "source_url": "https://ibtimes.co.uk/google-dismantles-gmail-third-party-email-hub-2027-1813344",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "IBTimes: Google's support page; existing users until January 2027; new users after Q1 2026.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "A one-time import of emails and contacts from another account remains available on Gmail on the web.",
+      "source_id": "s3",
+      "source_url": "https://ibtimes.co.uk/google-dismantles-gmail-third-party-email-hub-2027-1813344",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "IBTimes says users can still do one-time import.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "NeoTeo reports Google schedules all three features, including third-party 'Send as', to end in January 2027, and that Gmail-to-Gmail aliases and Google Workspace 'Send as' identities are unaffected.",
+      "source_id": "s4",
+      "source_url": "https://www.neoteo.com/en/google-schedules-gmails-web-pop-fetching-to-end-in-january-2027",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NeoTeo states the three features and the exceptions.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "NeoTeo says third-party email clients can still access a Gmail account using POP or IMAP, and that Google cautions third-party services claiming to replace 'Send as' may ask for credentials.",
+      "source_id": "s4",
+      "source_url": "https://www.neoteo.com/en/google-schedules-gmails-web-pop-fetching-to-end-in-january-2027",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "NeoTeo states this.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Sources differ on whether third-party 'Send as' ends in January 2027 (NeoTeo, Mailmeteor say yes; IBTimes does not mention it and a search summary suggested Google later kept it). Google's own support page returned 429 and could not be opened; Android Authority returned 403. Exact January day not announced.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

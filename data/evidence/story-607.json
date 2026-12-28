@@ -1,0 +1,201 @@
+{
+  "packet_id": "story-607",
+  "story_id": 607,
+  "parent_event_id": null,
+  "story_ids": [
+    607
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-28T07:08:26+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 607,
+      "publisher": "Billboard",
+      "url": "https://billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200",
+      "title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+      "published_at": "2026-12-27T20:09:47+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:40+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 607,
+      "publisher": "Rolling Stone (music)",
+      "url": "https://rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861",
+      "title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
+      "published_at": "2026-12-27T21:20:36+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:40+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 607,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/music/music-news/bing-crosby-first-no-1-album-since-1958-ultimate-christmas-1236786156",
+      "title": "Bing Crosby Earns First No. 1 Album Since 1958 With ‘Ultimate Christmas’",
+      "published_at": "2026-12-28T01:01:06+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:40+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 607,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863",
+      "title": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’",
+      "published_at": "2026-12-28T03:19:46+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:40+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Billboard published a piece headlined: Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200",
+      "source_date": "2026-12-27T20:09:47+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Plus, a record eight holiday albums decorate the top 10.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Rolling Stone (music) published a piece headlined: Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
+      "source_id": "s2",
+      "source_url": "https://rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861",
+      "source_date": "2026-12-27T21:20:36+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Sixty-eight years after his last chart-topper, late crooner now holds Billboard record for biggest gap between Number One albums",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: Bing Crosby Earns First No. 1 Album Since 1958 With ‘Ultimate Christmas’",
+      "source_id": "s3",
+      "source_url": "https://hollywoodreporter.com/music/music-news/bing-crosby-first-no-1-album-since-1958-ultimate-christmas-1236786156",
+      "source_date": "2026-12-28T01:01:06+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The last time the late Oscar winner topped the Billboard 200 chart was in January 1958 with his 'Merry Christmas' album.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’",
+      "source_id": "s4",
+      "source_url": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863",
+      "source_date": "2026-12-28T03:19:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "No holiday album had topped the Billboard 200 chart in a decade, but the man to break that dry spell has turned out to be — perhaps not surprisingly — Der Bingle. Bing Crosby’s “Ultimate Christmas” climbed one slot to the top slot in the latest chart results, supplanting Olivia Rodrigo’s “You Seem Pretty Sad […]",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Bing Crosby's Ultimate Christmas rose from No. 2 to No. 1 on the Billboard 200 dated Jan. 2, 2027, his first chart-topper since 1958.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200",
+      "source_date": "2026-12-27T20:09:47+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard says Crosby tops the chart for the first time in nearly 69 years as the collection climbs 2-1 on the list dated Jan. 2, 2027.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Ultimate Christmas earned 113,000 equivalent album units in the US in the tracking week of Dec. 18-24, up 45% week over week, according to Luminate.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200",
+      "source_date": "2026-12-27T20:09:47+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard reports 113,000 units, up 45%, largely from streaming, per Luminate.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "109,000 of the 113,000 units came from streaming equivalent albums, and the collection was first released in 2024.",
+      "source_id": "s2",
+      "source_url": "https://rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861",
+      "source_date": "2026-12-27T21:20:36+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone: 109,000 of the total from SEA; initially released in 2024; reached the top 10 only the previous week at No. 2.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Crosby sets records for the longest gap between No. 1 albums and the longest span of No. 1s; his previous No. 1 was Merry Christmas, which led the chart dated Jan. 6, 1958.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200",
+      "source_date": "2026-12-27T20:09:47+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard lists both records and the 1958 chart date for Merry Christmas.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "It is the first holiday album at No. 1 in a decade, since Pentatonix's A Pentatonix Christmas in January 2017, and only the 11th ever.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200",
+      "source_date": "2026-12-27T20:09:47+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: first in a decade; 11th holiday album to lead the Billboard 200.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "A record eight holiday albums sit in the top 10, including milestone moves for Nat King Cole and Andy Williams.",
+      "source_id": "s1",
+      "source_url": "https://billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200",
+      "source_date": "2026-12-27T20:09:47+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Billboard: record eight holiday albums in the top 10.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Ultimate Christmas replaced Olivia Rodrigo's You Seem Pretty Sad for a Girl So in Love at No. 1.",
+      "source_id": "s4",
+      "source_url": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863",
+      "source_date": "2026-12-28T03:19:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety says Crosby's album supplanted Rodrigo's on top of the chart.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Length of the gap since Crosby's last No. 1: Billboard says 'nearly 69 years' (Variety: 69 years), Rolling Stone says 68 years. Article uses Billboard's wording.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

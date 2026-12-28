@@ -1,0 +1,137 @@
+{
+  "packet_id": "story-682",
+  "story_id": 682,
+  "parent_event_id": null,
+  "story_ids": [
+    682
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-28T07:06:58+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 682,
+      "publisher": "Polygon",
+      "url": "https://polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date",
+      "title": "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release",
+      "published_at": "2026-12-28T00:45:17+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:58+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 682,
+      "publisher": "gizmodo.com",
+      "url": "https://gizmodo.com/shadowheart-from-baldurs-gate-3-is-getting-a-prequel-novel-2000843287",
+      "title": "Gizmodo: Shadowheart From Baldur's Gate 3 Is Getting a Prequel Novel",
+      "published_at": "2026-11-20",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:58+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Polygon published a piece headlined: Baldur's Gate 3 Prequel Officially Announced for June 2027 Release",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date",
+      "source_date": "2026-12-28T00:45:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "New Baldur’s Gate 3 book will explore Shadowheart’s past in an official prequel novel coming in 2027.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Baldur's Gate 3: Shadowheart is a prequel novel by Tasha Suri, due June 8, 2027 and available to preorder at major retailers.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date",
+      "source_date": "2026-12-28T00:45:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: author Tasha Suri, World Fantasy Award winner; scheduled June 8, 2027; preorder now.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Gizmodo reported the novel on November 20, 2026, with the release date June 8, 2027.",
+      "source_id": "s2",
+      "source_url": "https://gizmodo.com/shadowheart-from-baldurs-gate-3-is-getting-a-prequel-novel-2000843287",
+      "source_date": "2026-11-20",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gizmodo article published Nov 20, 2026, by Jen Lennon.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "According to the official description, Shadowheart investigates the murder of a member of her order in Baldur's Gate's wealthy Upper City alongside fellow acolytes Mirie, Caldan and Nocturne.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date",
+      "source_date": "2026-12-28T00:45:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon summarises the official book description; Gizmodo reproduces it from Penguin Random House.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The description comes from Penguin Random House; Gizmodo notes Suri also wrote The Isle in the Silver Sea and the Burning Kingdoms trilogy.",
+      "source_id": "s2",
+      "source_url": "https://gizmodo.com/shadowheart-from-baldurs-gate-3-is-getting-a-prequel-novel-2000843287",
+      "source_date": "2026-11-20",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gizmodo: official description from Penguin Random House; Suri credits.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Polygon notes the description does not reveal how the book's events connect to the game's timeline.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date",
+      "source_date": "2026-12-28T00:45:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon: 'the book's description doesn't reveal exactly how its events connect to the RPG's broader timeline'.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Astarion already has a prequel novel by T. Kingfisher, and HBO is developing a Baldur's Gate series from Craig Mazin that is expected to pick up after the game.",
+      "source_id": "s1",
+      "source_url": "https://polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date",
+      "source_date": "2026-12-28T00:45:17+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Polygon states both.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Gizmodo describes Shadowheart as the most frequently romanced character in Larian Studios' 2023 game.",
+      "source_id": "s2",
+      "source_url": "https://gizmodo.com/shadowheart-from-baldurs-gate-3-is-getting-a-prequel-novel-2000843287",
+      "source_date": "2026-11-20",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gizmodo states this.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

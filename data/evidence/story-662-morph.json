@@ -1,0 +1,161 @@
+{
+  "packet_id": "story-662-morph",
+  "story_id": 662,
+  "parent_event_id": null,
+  "story_ids": [
+    662
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-28T07:06:58+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 662,
+      "publisher": "Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdDNyTVNOVVNkZ0M1ZXFZZG9xS1YwV2tEZkoxemxHMTdELUd4ZG1MaG5wejFid0J4LUIteFZMVTZLaWppT3hEVzItZ0Z5aG1YRGtudVVvRHNVUGZFQzk4RDBBaF9WNTdOM2Z6RHFXd3FLZ2FDbnRfVDRxcFRnTnR0Z1VpWkhOWU8zRTluQmRHWG9aT2ttVkR4dEpJVThGajJJY3JTQWwyeUc2cm9RN2dUSEItaUYxNFZvY2twZA?oc=5",
+      "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+      "published_at": "2026-12-27T23:16:29+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 662,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+      "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+      "published_at": "2026-12-27T23:16:29+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:40+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 662,
+      "publisher": "beebom.com",
+      "url": "https://beebom.com/modder-plays-gta-6-on-pregnancy-test/",
+      "title": "Beebom: Forget PC, Someone Is Already Playing GTA 6 on a Pregnancy Test",
+      "published_at": "2026-12-22",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-28T07:08:40+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdDNyTVNOVVNkZ0M1ZXFZZG9xS1YwV2tEZkoxemxHMTdELUd4ZG1MaG5wejFid0J4LUIteFZMVTZLaWppT3hEVzItZ0Z5aG1YRGtudVVvRHNVUGZFQzk4RDBBaF9WNTdOM2Z6RHFXd3FLZ2FDbnRfVDRxcFRnTnR0Z1VpWkhOWU8zRTluQmRHWG9aT2ttVkR4dEpJVThGajJJY3JTQWwyeUc2cm9RN2dUSEItaUYxNFZvY2twZA?oc=5",
+      "source_date": "2026-12-27T23:16:29+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’ Kotaku",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+      "source_date": "2026-12-27T23:16:29+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Currently exclusive to consoles, one hacker is opening his mind to alternative, urine-proof devices to run Rockstar's latest masterpiece on",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "YouTuber MORPH set out to play GTA 6 on his girlfriend's Clearblue pregnancy test, running the game on an Xbox Series X and feeding capture footage through a MacBook to the test's display.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+      "source_date": "2026-12-27T23:16:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku describes MORPH, whose channel is about gags and pet lizards, using an Xbox Series X, capturing into a MacBook and feeding the test's pixel display.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "He replaced the test's display with a 160x80 pixel LCD, and spent two days getting the setup to run at a functional frame rate, ending at about 12 FPS.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+      "source_date": "2026-12-27T23:16:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: ordered a 160x80 LCD; two days of work; 12 FPS.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Beebom reports the build uses an ESP32-S3 microcontroller inside the test's housing to receive the video feed, which is sent over Wi-Fi, and that the game is controlled with an Xbox controller.",
+      "source_id": "s3",
+      "source_url": "https://beebom.com/modder-plays-gta-6-on-pregnancy-test/",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Beebom describes capture card, Wi-Fi transmission and ESP32-S3 driving the 160x80 display; controller input.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "MORPH tried for a five-star wanted level and failed to escape the police, but said the experiment was surprisingly fun.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+      "source_date": "2026-12-27T23:16:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: unsuccessful at the getaway; MORPH admitted it was surprisingly fun.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The game was not running on the test itself; the console renders it.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+      "source_date": "2026-12-27T23:16:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku and Beebom both say the Xbox runs the game; Beebom explicitly says it is not running natively on the test.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "A video of the project was shared on X by Spicy Rich on December 22, 2026.",
+      "source_id": "s3",
+      "source_url": "https://beebom.com/modder-plays-gta-6-on-pregnancy-test/",
+      "source_date": "2026-12-22",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Beebom states the video was shared by Spicy Rich on X on December 22, 2026.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Rockstar has not announced a PC version of GTA 6.",
+      "source_id": "s2",
+      "source_url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+      "source_date": "2026-12-27T23:16:29+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku says fans await Rockstar's official PC version.",
+      "quote": "As the rest of us await Rockstar’s official PC version"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
