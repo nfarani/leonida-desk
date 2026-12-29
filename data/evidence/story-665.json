@@ -1,0 +1,170 @@
+{
+  "packet_id": "story-665",
+  "story_id": 665,
+  "parent_event_id": null,
+  "story_ids": [
+    665
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-29T07:07:46+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 665,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
+      "published_at": "2026-12-29T00:45:52+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-29T07:08:21+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 665,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405",
+      "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+      "published_at": "2026-12-29T01:33:36+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-29T07:08:21+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "source_date": "2026-12-29T00:45:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The new TV adaptation of J.K. Rowling’s books debuted its first two episodes on Dec. 25.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405",
+      "source_date": "2026-12-29T01:33:36+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their history! What a testament to @jk_rowling extraordinary imagination and […]",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The first Harry Potter HBO episode was watched by 46.8 million people worldwide in its first three days of availability, beating House of the Dragon's 2022 debut as HBO's series-debut record, per HBO internal data reported by THR.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "source_date": "2026-12-29T00:45:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: 46.8 million worldwide over first three days, shattering House of the Dragon's 2022 record, per streamer's internal data.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The second episode drew 43.1 million viewers worldwide.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "source_date": "2026-12-29T00:45:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Variety reports the streamer described the 46.8 million figure as cross-platform global viewers in live+3, a record for HBO and HBO Max, and boasted 'unprecedented subscriber acquisition' with a record for sign-ups within 24 hours.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405",
+      "source_date": "2026-12-29T01:33:36+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety text.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Skydance CEO David Ellison posted on X that Harry Potter and the Philosopher's Stone became the biggest series premiere in HBO and HBO Max history.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "source_date": "2026-12-29T00:45:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR quotes the post.",
+      "quote": "becoming the biggest series premiere in their history"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Casey Bloys said the embrace of the story around the world exceeded even the company's highest expectations.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "source_date": "2026-12-29T00:45:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR quote.",
+      "quote": "The embrace of this story across the world exceeded even our highest expectations"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "From January 3, 2027 the series moves to Sunday nights at 8 p.m. ET and its eight-episode season runs through February 7.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405",
+      "source_date": "2026-12-29T01:33:36+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety text.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The first two episodes premiered on Christmas Day, December 25, on HBO Max; Dominic McLaughlin, Alastair Stout and Arabella Stanton star as Harry, Ron and Hermione.",
+      "source_id": "s2",
+      "source_url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405",
+      "source_date": "2026-12-29T01:33:36+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety and THR text.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Casey Bloys, co-chair and chief content officer of Skydance Direct-to-Consumer, said the embrace of the story exceeded the company's highest expectations.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "source_date": "2026-12-29T00:45:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "“The embrace of this story across the world exceeded even our highest expectations,” said Casey Bloys",
+      "quote": "The embrace of this story across the world exceeded even our highest expectations"
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Ellison wrote on X that the show became the biggest series premiere in HBO and HBO Max history.",
+      "source_id": "s1",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "source_date": "2026-12-29T00:45:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "“Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their history!”",
+      "quote": "becoming the biggest series premiere in their history"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

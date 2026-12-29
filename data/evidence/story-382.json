@@ -1,0 +1,371 @@
+{
+  "packet_id": "story-382",
+  "story_id": 382,
+  "parent_event_id": null,
+  "story_ids": [
+    382
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-29T07:06:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 382,
+      "publisher": "Pure Xbox",
+      "url": "https://purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+      "title": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
+      "published_at": "2026-12-28T11:10:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-29T07:08:20+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 382,
+      "publisher": "Pure Xbox",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHF4V25fMENJdUFYX2RjSXAwWmFKMnUydkRReGNJQkluSGppYmsxaUNuZGNYVkZlZFRvS1JYZE91N3RONnRCcHpBZlBzVVVEekV3eGFUWUFsekZtQWFhMEY2eUlQaWhrYTNyVlJLNmVETEIwXzlEbGdjNndfc2VpVE9aX3ZaSDFMeS1yTFhsMFZxVy0zcTBDa2l4VUM3MkUtREdjcw?oc=5",
+      "title": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
+      "published_at": "2026-12-28T11:10:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 382,
+      "publisher": "Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkpsMlBmNEVlNnp1OTJ3SU5FcmRvdmVSOXc0ZnRTZXBZNnVDNm1vcnBzakx2Q3VKa2d4bmVCc0FBUHliaGw3SXluU19PTWR4UjdITEdscHpocHR0eThlcDM4cC1QZzNwT25QQWk3MjZobk1xZzlOa2d6UlVTUFVVNDFmdV8wZUhEUlE?oc=5",
+      "title": "Fable's Release Date Is Bad News for Another Xbox Game Pass RPG",
+      "published_at": "2026-12-28T13:32:44+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 382,
+      "publisher": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LUVI1S2FpRDJqUjRPZE1rT2RsNURna04wVzNEUVJncFVBZ0xpYlpJenR2X1liRkVJODdIN20yeUZ0b1BqanBmdXdjaW51ZHBmN1ZmdTN1TmlfZUV3SUg0elkwS1FRcVRrRE94WGY4Qk1jdlJ3?oc=5",
+      "title": "Rust on Game Pass: Xbox, PC and Cloud Play Explained",
+      "published_at": "2026-12-28T18:43:09+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 382,
+      "publisher": "Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcG9MMXl5Q09meWNHcWE5dG13TmZiRlFubGdVZEVTWk95c0NwcEJBc29rMHlFVFQzZjBRWUl4TmxFR1JMNGxjMnppN00tM0pLRmdnNDdIemVqbV92eEZ5c1JYam12T3ZkblRIeGlsVFVVVTJSNTlWWElRNUVwc2NWbmM4bDlRY2locm9lcXB2OEFvSmZXQkQ0T1pGSmNraFBUQm05c1RlV2o2bU1u?oc=5",
+      "title": "Is Rust on Xbox Game Pass? Purchase, Cloud Streaming and PC Requirements",
+      "published_at": "2026-12-28T19:39:46+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 382,
+      "publisher": "dLcompare",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0h5ekNVT0hJb3ZNRVRUQTd4NTFodVYzQmpocndMaTd6cU9yRlpQRWUxODlHVGFVUlBNYzhVV3BKR2ZPeHRhY3hhT2FzRnJwVGc2aU13UHBsR3hrdVRNSVBjZUJ4WmFITlA2cl9qdjdOVDU2T1Z6OGZjYnplTk9ySUhnc1J5MHRYbmVJdVU3U1p0anJpQk1ON1Z0d3ZwbHh6eWl1c0hQQm1wNGZ2dU9F?oc=5",
+      "title": "Is Armatus on Game Pass? Release Date, Platforms and PC Requirements",
+      "published_at": "2026-12-28T20:17:31+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s7",
+      "story_id": 382,
+      "publisher": "Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlJ1ZUlqTHdodEJySU5xRURIS1FjbVA2NGpnR3VUUlpCSDdJeFdkc3llQWhLYVF5ZTB2d0VnczhhSEVXTzNhVTh6R3J4MUFmNGt5WGhibFVsaE9reThiS2ZwV3l6bW9QdVRzS1dTbXB1QXROV0trMGFMZ2JTQ09SaWFmWDRtd1B0ZmN0dWRDU09DWGF5UlZCWXZ2cHlzS3dXbTA5U0F4Uy1LLWNWUEc3aGZtYl82c2Eyb1ZZNGRn?oc=5",
+      "title": "Xbox 2027 Reset: Asha Sharma’s Studio Cuts, Game Pass Changes and Fable on PlayStation",
+      "published_at": "2026-12-28T21:37:16+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s8",
+      "story_id": 382,
+      "publisher": "se7en.ws",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hdS1nRVl5Z0ZRV2J5WDdkQ2xVc1N4WkhNMUk3YUV6d1kzSkt2Z3U2RlNxc0lRczlja3FIaTZFZkFEeXNIZzhmZXdwak1KdVQwbkxjbjdFbUdCOEo5ajFxU3lSU1hNQ3lIazNzSHhtclFnMGVmRVkwQnl3?oc=5",
+      "title": "10 Best Xbox Game Pass Games to Play in 2027",
+      "published_at": "2026-12-28T22:12:43+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s9",
+      "story_id": 382,
+      "publisher": "Screen Rant",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Rm5uN1dIYlRBaUQtZ08zVlk5V0NlMlcyMTk1c0FoLTNjbnd5TjFZMVRwa01NRXM3ZmUzLUY5WU5QVHVOMm1MTGRpSmRTWUlOSHpib0VNMVRIc1VYb1MyLWIzLXY?oc=5",
+      "title": "Xbox Adds 2 New Free Games You Don't Need Game Pass For",
+      "published_at": "2026-12-29T06:00:20+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s10",
+      "story_id": 382,
+      "publisher": "ea.com",
+      "url": "https://www.ea.com/legal/service-updates/a-h",
+      "title": "EA: Service updates, product titles A-H (EA Play removals)",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-29T07:08:00+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s11",
+      "story_id": 382,
+      "publisher": "ea.com",
+      "url": "https://www.ea.com/legal/service-updates/r-z",
+      "title": "EA: Service updates, product titles R-Z (EA Play removals)",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-29T07:08:00+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s12",
+      "story_id": 382,
+      "publisher": "ea.com",
+      "url": "https://www.ea.com/legal/service-updates/i-q",
+      "title": "EA: Service updates, product titles I-Q (EA Play removals)",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-29T07:08:20+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Pure Xbox published a piece headlined: Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
+      "source_id": "s1",
+      "source_url": "https://purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+      "source_date": "2026-12-28T11:10:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Our first departure confirmations for next year. We've still got a few days to go until we lose our final batch of Xbox Game Pass titles for December 2026, after which we'll get an announcement for January's leavers around the 3rd, but we've also got a few other departures to mention. EA has recently updated its Service Updates website to mention that three games will be leaving the EA Play List i",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Pure Xbox published a piece headlined: Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHF4V25fMENJdUFYX2RjSXAwWmFKMnUydkRReGNJQkluSGppYmsxaUNuZGNYVkZlZFRvS1JYZE91N3RONnRCcHpBZlBzVVVEekV3eGFUWUFsekZtQWFhMEY2eUlQaWhrYTNyVlJLNmVETEIwXzlEbGdjNndfc2VpVE9aX3ZaSDFMeS1yTFhsMFZxVy0zcTBDa2l4VUM3MkUtREdjcw?oc=5",
+      "source_date": "2026-12-28T11:10:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027 Pure Xbox",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Yahoo Tech published a piece headlined: Fable's Release Date Is Bad News for Another Xbox Game Pass RPG",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkpsMlBmNEVlNnp1OTJ3SU5FcmRvdmVSOXc0ZnRTZXBZNnVDNm1vcnBzakx2Q3VKa2d4bmVCc0FBUHliaGw3SXluU19PTWR4UjdITEdscHpocHR0eThlcDM4cC1QZzNwT25QQWk3MjZobk1xZzlOa2d6UlVTUFVVNDFmdV8wZUhEUlE?oc=5",
+      "source_date": "2026-12-28T13:32:44+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Fable's Release Date Is Bad News for Another Xbox Game Pass RPG Yahoo Tech",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "games.gg published a piece headlined: Rust on Game Pass: Xbox, PC and Cloud Play Explained",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LUVI1S2FpRDJqUjRPZE1rT2RsNURna04wVzNEUVJncFVBZ0xpYlpJenR2X1liRkVJODdIN20yeUZ0b1BqanBmdXdjaW51ZHBmN1ZmdTN1TmlfZUV3SUg0elkwS1FRcVRrRE94WGY4Qk1jdlJ3?oc=5",
+      "source_date": "2026-12-28T18:43:09+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Rust on Game Pass: Xbox, PC and Cloud Play Explained games.gg",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Windows Forum published a piece headlined: Is Rust on Xbox Game Pass? Purchase, Cloud Streaming and PC Requirements",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcG9MMXl5Q09meWNHcWE5dG13TmZiRlFubGdVZEVTWk95c0NwcEJBc29rMHlFVFQzZjBRWUl4TmxFR1JMNGxjMnppN00tM0pLRmdnNDdIemVqbV92eEZ5c1JYam12T3ZkblRIeGlsVFVVVTJSNTlWWElRNUVwc2NWbmM4bDlRY2locm9lcXB2OEFvSmZXQkQ0T1pGSmNraFBUQm05c1RlV2o2bU1u?oc=5",
+      "source_date": "2026-12-28T19:39:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Is Rust on Xbox Game Pass? Purchase, Cloud Streaming and PC Requirements Windows Forum",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "dLcompare published a piece headlined: Is Armatus on Game Pass? Release Date, Platforms and PC Requirements",
+      "source_id": "s6",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0h5ekNVT0hJb3ZNRVRUQTd4NTFodVYzQmpocndMaTd6cU9yRlpQRWUxODlHVGFVUlBNYzhVV3BKR2ZPeHRhY3hhT2FzRnJwVGc2aU13UHBsR3hrdVRNSVBjZUJ4WmFITlA2cl9qdjdOVDU2T1Z6OGZjYnplTk9ySUhnc1J5MHRYbmVJdVU3U1p0anJpQk1ON1Z0d3ZwbHh6eWl1c0hQQm1wNGZ2dU9F?oc=5",
+      "source_date": "2026-12-28T20:17:31+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Is Armatus on Game Pass? Release Date, Platforms and PC Requirements dLcompare",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "headline",
+      "claim": "Windows Forum published a piece headlined: Xbox 2027 Reset: Asha Sharma’s Studio Cuts, Game Pass Changes and Fable on PlayStation",
+      "source_id": "s7",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlJ1ZUlqTHdodEJySU5xRURIS1FjbVA2NGpnR3VUUlpCSDdJeFdkc3llQWhLYVF5ZTB2d0VnczhhSEVXTzNhVTh6R3J4MUFmNGt5WGhibFVsaE9reThiS2ZwV3l6bW9QdVRzS1dTbXB1QXROV0trMGFMZ2JTQ09SaWFmWDRtd1B0ZmN0dWRDU09DWGF5UlZCWXZ2cHlzS3dXbTA5U0F4Uy1LLWNWUEc3aGZtYl82c2Eyb1ZZNGRn?oc=5",
+      "source_date": "2026-12-28T21:37:16+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Xbox 2027 Reset: Asha Sharma’s Studio Cuts, Game Pass Changes and Fable on PlayStation Windows Forum",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "headline",
+      "claim": "se7en.ws published a piece headlined: 10 Best Xbox Game Pass Games to Play in 2027",
+      "source_id": "s8",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hdS1nRVl5Z0ZRV2J5WDdkQ2xVc1N4WkhNMUk3YUV6d1kzSkt2Z3U2RlNxc0lRczlja3FIaTZFZkFEeXNIZzhmZXdwak1KdVQwbkxjbjdFbUdCOEo5ajFxU3lSU1hNQ3lIazNzSHhtclFnMGVmRVkwQnl3?oc=5",
+      "source_date": "2026-12-28T22:12:43+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "10 Best Xbox Game Pass Games to Play in 2027 se7en.ws",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "headline",
+      "claim": "Screen Rant published a piece headlined: Xbox Adds 2 New Free Games You Don't Need Game Pass For",
+      "source_id": "s9",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Rm5uN1dIYlRBaUQtZ08zVlk5V0NlMlcyMTk1c0FoLTNjbnd5TjFZMVRwa01NRXM3ZmUzLUY5WU5QVHVOMm1MTGRpSmRTWUlOSHpib0VNMVRIc1VYb1MyLWIzLXY?oc=5",
+      "source_date": "2026-12-29T06:00:20+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Xbox Adds 2 New Free Games You Don't Need Game Pass For ScreenRant",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "EA has updated its service updates page to say three games will leave the EA Play list in early 2027, which also removes them from Xbox Game Pass Ultimate and in some cases PC Game Pass, per Pure Xbox.",
+      "source_id": "s1",
+      "source_url": "https://purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+      "source_date": "2026-12-28T11:10:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pure Xbox: three games leaving EA Play list in early 2027, so removed from Game Pass Ultimate and in some cases PC Game Pass.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "EA's own notice says College Football 25 leaves The Play List on January 14, 2027.",
+      "source_id": "s10",
+      "source_url": "https://www.ea.com/legal/service-updates/a-h",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "EA service updates page: removing College Football 25 from The Play List on January 14, 2027.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "EA's own notice says Sea of Solitude leaves The Play List on February 15, 2027.",
+      "source_id": "s11",
+      "source_url": "https://www.ea.com/legal/service-updates/r-z",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "EA service updates page R-Z.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "EA's own notice says EA Sports Madden NFL 25 leaves The Play List on March 16, 2027.",
+      "source_id": "s12",
+      "source_url": "https://www.ea.com/legal/service-updates/i-q",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "EA service updates page I-Q.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Pure Xbox says EA's website lists both January and May 5, 2027 as departure windows for College Football 25 and advises assuming January.",
+      "source_id": "s1",
+      "source_url": "https://purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+      "source_date": "2026-12-28T11:10:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pure Xbox: College Football 25 (January 14, 2027 or May 5, 2027); EA quotes both for some reason; best assume January.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "Pure Xbox says Sea of Solitude appears to be leaving because a Director's Cut is coming to Xbox Series X|S in spring 2027 with improved visuals and rewritten dialogue; it is unknown whether that version will launch into EA Play.",
+      "source_id": "s1",
+      "source_url": "https://purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+      "source_date": "2026-12-28T11:10:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pure Xbox text on the Director's Cut (its own inference: 'appears to be').",
+      "quote": null
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "College Football 26 and Madden NFL 26 are already on Xbox Game Pass Ultimate via EA Play, per Pure Xbox.",
+      "source_id": "s1",
+      "source_url": "https://purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+      "source_date": "2026-12-28T11:10:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pure Xbox final paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c17",
+      "kind": "fact",
+      "claim": "Pure Xbox says eight games leave Game Pass on December 31 and January's leavers are due to be announced around January 3.",
+      "source_id": "s1",
+      "source_url": "https://purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+      "source_date": "2026-12-28T11:10:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pure Xbox opening and closing paragraphs.",
+      "quote": null
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Pure Xbox (citing EA) lists two possible College Football 25 removal dates, January 14 and May 5, 2027; the EA service-updates page we opened lists January 14, 2027 only.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

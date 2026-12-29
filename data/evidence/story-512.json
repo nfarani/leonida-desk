@@ -1,0 +1,216 @@
+{
+  "packet_id": "story-512",
+  "story_id": 512,
+  "parent_event_id": null,
+  "story_ids": [
+    512
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-29T07:06:51+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 512,
+      "publisher": "GamesRadar+",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObEdWalA4UUM3VkwtREtmV1hQbmpobXV2ZFFyZnpBUkwySVkwNnRXY1pwelhKbTFYcnhSTnk3Mk16MzdVeVBYQVlMWTVzbk9ybGRrbS00Tm0tYzdhbGRkOWlNZzYwbEU5U2drLW85MVNjTHBEWXVlckNiVWdwOFotU1g5VEJ5Z2diRjNrTnd5blVWM3U5UU5DNlUyYUVkd0JRNVJ3MXpXNUllMzBxV2pkbmVlNzlrMTVPNnY1bmhUcFMzUy1FU2lJSHU5MUNObHRSTzg5enpfSThYTXhxcTQ3dmluYzFNbzItVTczMmxzVVdXcmZVNndYdHc1YVp2dVg2?oc=5",
+      "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory,\" because that \"didn't make sense\" for Jason and Lucia",
+      "published_at": "2026-12-28T17:24:38+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 512,
+      "publisher": "GamesRadar+",
+      "url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
+      "published_at": "2026-12-28T17:24:38+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-29T07:08:20+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 512,
+      "publisher": "VGC",
+      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
+      "title": "VGC: The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more",
+      "published_at": "2026-12-22",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-29T07:07:59+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory,\" because that \"didn't make sense\" for Jason and Lucia",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObEdWalA4UUM3VkwtREtmV1hQbmpobXV2ZFFyZnpBUkwySVkwNnRXY1pwelhKbTFYcnhSTnk3Mk16MzdVeVBYQVlMWTVzbk9ybGRrbS00Tm0tYzdhbGRkOWlNZzYwbEU5U2drLW85MVNjTHBEWXVlckNiVWdwOFotU1g5VEJ5Z2diRjNrTnd5blVWM3U5UU5DNlUyYUVkd0JRNVJ3MXpXNUllMzBxV2pkbmVlNzlrMTVPNnY1bmhUcFMzUy1FU2lJSHU5MUNObHRSTzg5enpfSThYTXhxcTQ3dmluYzFNbzItVTczMmxzVVdXcmZVNndYdHc1YVp2dVg2?oc=5",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory,\" because that \"didn't make sense\" for Jason and Lucia GamesRadar+",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "GamesRadar+ published a piece headlined: Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "\"Why would they still be criminals?\"",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Rockstar North co-studio head Rob Nelson told VGC he replayed GTA 4 while GTA 6 was in development, having worked on The Ballad of Gay Tony and the PC version but not the base game.",
+      "source_id": "s3",
+      "source_url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
+      "source_date": "2026-12-22",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC interview: Nelson says he went back and played GTA 4, did not work on 4 itself but did work on The Ballad of Gay Tony and some PC work.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "GamesRadar+ reports Nelson said that when GTA 4 finished and he was spawned back into the world as the characters, it felt empty, like a purgatory.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ quotes Nelson on feeling empty after finishing GTA 4.",
+      "quote": "It felt like this purgatory."
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "After completing GTA 6, players are sent into Vice City at the moment before the game's final mission begins, according to GamesRadar+.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ article states you are sent back to the moment before the final mission begins.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Nelson said Rockstar considered setting the post-game after the story's events but it would not make sense, because the team would have to support many different game states, for example if one character is alive and one is not.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ paraphrases and quotes Nelson on why an after-the-ending state was rejected.",
+      "quote": "What if one of them is alive and one of them isn't, or they decide to go their separate ways, it would be so many different game states that we'd have to support."
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Nelson said the story is about Jason and Lucia wanting to get out of Vice City to live their lives, so it did not make sense for them to still be criminals afterward.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ quotes Nelson.",
+      "quote": "It just didn't make sense for their story to persist"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Nelson told VGC the end-game state gives players a penthouse with the biggest safe house Rockstar has given in a GTA game, with a garage full of supercars and a helipad, but that the characters cannot have their freedom or Tommy.",
+      "source_id": "s3",
+      "source_url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
+      "source_date": "2026-12-22",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC quotes Nelson describing the endgame state: penthouse, biggest safe house, garage of supercars, helipad, but not freedom or Tommy.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Nelson said some friction from GTA 4, such as health that did not regenerate and having to prepare before missions, influenced GTA 6.",
+      "source_id": "s3",
+      "source_url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
+      "source_date": "2026-12-22",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC: Nelson cites no health regen, health packs, and the option to go to the gun store before a mission as things he liked.",
+      "quote": "Your health didn't regen; you had to get the health packs."
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The VGC interview was published as part two of a spoiler interview, with a warning that it contains spoilers for GTA 6's ending.",
+      "source_id": "s3",
+      "source_url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
+      "source_date": "2026-12-22",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC headline and warning text.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Nelson on GTA 4's ending: it felt like a purgatory.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "When I played 4, and it finished, you're spawned back in the world as these characters and I felt quite empty. It felt like this purgatory.",
+      "quote": "It felt like this purgatory."
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Nelson on why the story would not continue: it did not make sense for Jason and Lucia's story to persist.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "It just didn't make sense for their story to persist, so we needed an ending",
+      "quote": "It just didn't make sense for their story to persist"
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Nelson on game states.",
+      "source_id": "s2",
+      "source_url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
+      "source_date": "2026-12-28T17:24:38+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "What if one of them is alive and one of them isn't, or they decide to go their separate ways, it would be so many different game states that we'd have to support.",
+      "quote": "What if one of them is alive and one of them isn't, or they decide to go their separate ways, it would be so many different game states that we'd have to support."
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Nelson on GTA 4 friction.",
+      "source_id": "s3",
+      "source_url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
+      "source_date": "2026-12-22",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Your health didn't regen; you had to get the health packs.",
+      "quote": "Your health didn't regen; you had to get the health packs."
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
