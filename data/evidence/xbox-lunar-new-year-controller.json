@@ -1,0 +1,257 @@
+{
+  "packet_id": "story-504",
+  "story_id": 504,
+  "parent_event_id": null,
+  "story_ids": [
+    504
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CONFIRMED",
+  "built_at": "2026-12-30T07:06:59+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 504,
+      "publisher": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller",
+      "title": "Introducing the Lunar New Year Special Edition Controller",
+      "published_at": "2026-12-29T17:05:00+00:00",
+      "tier": 0,
+      "source_type": "primary",
+      "opened": true,
+      "opened_at": "2026-12-30T07:07:09+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 504,
+      "publisher": "Xbox Wire",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEZfbk5fb3NPU0l4X3U3NG5uUjdaQUtJTy1WQ1d2MW9mMG5sZ3RfRm9HOUFoRkNId0Q0aVh6RlAzUlZ0Mjc2V1Q0LWlmUlFVU1U5UHBhZktZNk5scWlmcllnaTlVR0kzSGpOdDdJSlFTbTc1Nm8yZi1OTFYwbnBGcGYwQUVHdzA4WHQwMlUyNNIBlAFBVV95cUxQc0dDSEhhaVRzMzJmb0YzVE9reEFRT014NU9vaHdNRGxGbnB2NnY2SDg1QS0tcGFiWWZTd1ZRUU9RQXAwOVA0SVJNQl9KcWdJUTJtS2FralI2dTdKbE00X0lTenBiNEplMlZiX0ViSjJvZDVHYmFfaml1ckpJcl9wd1VHU0RVeGpIM1ZlWThSQ2w4Wnl4?oc=5",
+      "title": "Introducing the Lunar New Year Special Edition Controller",
+      "published_at": "2026-12-29T17:07:35+00:00",
+      "tier": 0,
+      "source_type": "primary",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 504,
+      "publisher": "Pure Xbox",
+      "url": "https://purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller",
+      "title": "Xbox Unveils Lunar New Year Special Edition Controller",
+      "published_at": "2026-12-29T17:45:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:07:09+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 504,
+      "publisher": "Pure Xbox",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUMtbmdicGxwSzVhNm9hZUNCTl9MZzRRV0VzOWJ4Q0ZKSkR4NEVTYUgzUG9YWDd6TVU3bGdLcVgzbnYwazhoZG1vN1BORmF4bzFEdmpoM2I4X1JnV3JFT0FhOVZURTVyb1FvRnZkdlVSMzNIdDQtMWJFSFZMdElPT2pCa3A4a18yeXFaVlpvSEw2NTJEc1Fj?oc=5",
+      "title": "Xbox Unveils Lunar New Year Special Edition Controller",
+      "published_at": "2026-12-29T17:45:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 504,
+      "publisher": "Sportskeeda",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmx5YzVYVU5LM203WlVKYmRqVloxOVFxY0lHWGFwUXlSeHpXQk1jUEZwMzdlOTFZTU1laTNjWEhqZHRtaEtPVktBbThaZmxmSVl2VTRYcjFmbWdDeGZTSmpDZGpsS0sxVFVTdE9zaGJoMzlSTXRqazUzUGR2Rnd4bjdGT0tqT252Y0otcGU4WG9ScDlWLV85MW52dkVFRWk0Y0xHZlU1WUV6OTZjRmtBb2FDMGlETFRhQUY0?oc=5",
+      "title": "How to buy the Xbox Lunar New Year Special Edition controller: Price, release date, and more",
+      "published_at": "2026-12-29T18:07:02+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 504,
+      "publisher": "Game News Plus",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNekdycVhrenZPeWJQMnhyU2lpYi1CbTgyWVRuSmxZajMzNllQUlYzUkRwNFJLSVhnRHJ4Y05YQWQyZk4zVXdoOGtQTmUtZXFtRU1kM053WERCLURzaDZ4a05FLXNuaFo2aVFFT0JPYXNIYWltcEVwTEZkeHBZaVhxaWJ5T3N5MmNCYWM5VF95ZHZWYWY5WHp0OXRIMVpHTXlCT0FUNDdBMUlEX0hrdE43VkRB?oc=5",
+      "title": "Xbox Wireless Controller Lunar New Year Edition Arrives January 26",
+      "published_at": "2026-12-29T22:07:43+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s7",
+      "story_id": 504,
+      "publisher": "GameGPU",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZm5WN3hZd2NXRll3ZGp5VzlRa2Q3dVpTa3BRa2U1WXR6bUhTckN1WFVXc3pycG9GVVFyWndMQ0NRejdITEkzclh4X2pkY2VjTnVyZmk4enhFS3phZVB3LThqdlNCTEdiWHd3V1VNUGJPdG1GNVV6bl83dEhzQVdNTW5WZGJ6QTlvUENtb0RKUXVwYUNVSXpTcm80cWs1RU4tMGp1ckx5ZFNKN1hJOFJBaWY4YnZva3ItUWhoRXpQbUc5RFp4TVBtZ0JISEVpVHF3WW5NRmE2UC1xVmU5ajM1OGV1eW1uR3M?oc=5",
+      "title": "Xbox will release the red Lunar New Year Special Edition controller with a gold D-pad on January 26, 2027, for $79.99.",
+      "published_at": "2026-12-30T02:21:57+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Xbox Wire published a piece headlined: Introducing the Lunar New Year Special Edition Controller",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller",
+      "source_date": "2026-12-29T17:05:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "The Breaker Series started with three. Now it’s time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year Special Edition. To celebrate Lunar New Year in red and gold, this controller pairs vibrant reds with flecks of radiant, metallic gold to heat up your game. Whether […] The post Introducing the Lunar New Year Special Edition Controller appeared first",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Xbox Wire published a piece headlined: Introducing the Lunar New Year Special Edition Controller",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEZfbk5fb3NPU0l4X3U3NG5uUjdaQUtJTy1WQ1d2MW9mMG5sZ3RfRm9HOUFoRkNId0Q0aVh6RlAzUlZ0Mjc2V1Q0LWlmUlFVU1U5UHBhZktZNk5scWlmcllnaTlVR0kzSGpOdDdJSlFTbTc1Nm8yZi1OTFYwbnBGcGYwQUVHdzA4WHQwMlUyNNIBlAFBVV95cUxQc0dDSEhhaVRzMzJmb0YzVE9reEFRT014NU9vaHdNRGxGbnB2NnY2SDg1QS0tcGFiWWZTd1ZRUU9RQXAwOVA0SVJNQl9KcWdJUTJtS2FralI2dTdKbE00X0lTenBiNEplMlZiX0ViSjJvZDVHYmFfaml1ckpJcl9wd1VHU0RVeGpIM1ZlWThSQ2w4Wnl4?oc=5",
+      "source_date": "2026-12-29T17:07:35+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Introducing the Lunar New Year Special Edition Controller XBOX Wire",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Pure Xbox published a piece headlined: Xbox Unveils Lunar New Year Special Edition Controller",
+      "source_id": "s3",
+      "source_url": "https://purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller",
+      "source_date": "2026-12-29T17:45:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pre-orders start next week! Xbox announced the Lunar New Year Special Edition Xbox Wireless Controller today, rounding off its series of Breaker gamepads. The bold red controller features metallic gold accents and aims to bring in 2027 with style. Pre-orders for the new controller start sometime next week, which is described as follows: Read the full article on purexbox.com",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Pure Xbox published a piece headlined: Xbox Unveils Lunar New Year Special Edition Controller",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUMtbmdicGxwSzVhNm9hZUNCTl9MZzRRV0VzOWJ4Q0ZKSkR4NEVTYUgzUG9YWDd6TVU3bGdLcVgzbnYwazhoZG1vN1BORmF4bzFEdmpoM2I4X1JnV3JFT0FhOVZURTVyb1FvRnZkdlVSMzNIdDQtMWJFSFZMdElPT2pCa3A4a18yeXFaVlpvSEw2NTJEc1Fj?oc=5",
+      "source_date": "2026-12-29T17:45:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Xbox Unveils Lunar New Year Special Edition Controller Pure Xbox",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Sportskeeda published a piece headlined: How to buy the Xbox Lunar New Year Special Edition controller: Price, release date, and more",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmx5YzVYVU5LM203WlVKYmRqVloxOVFxY0lHWGFwUXlSeHpXQk1jUEZwMzdlOTFZTU1laTNjWEhqZHRtaEtPVktBbThaZmxmSVl2VTRYcjFmbWdDeGZTSmpDZGpsS0sxVFVTdE9zaGJoMzlSTXRqazUzUGR2Rnd4bjdGT0tqT252Y0otcGU4WG9ScDlWLV85MW52dkVFRWk0Y0xHZlU1WUV6OTZjRmtBb2FDMGlETFRhQUY0?oc=5",
+      "source_date": "2026-12-29T18:07:02+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "How to buy the Xbox Lunar New Year Special Edition controller: Price, release date, and more Sportskeeda Tech",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "Game News Plus published a piece headlined: Xbox Wireless Controller Lunar New Year Edition Arrives January 26",
+      "source_id": "s6",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNekdycVhrenZPeWJQMnhyU2lpYi1CbTgyWVRuSmxZajMzNllQUlYzUkRwNFJLSVhnRHJ4Y05YQWQyZk4zVXdoOGtQTmUtZXFtRU1kM053WERCLURzaDZ4a05FLXNuaFo2aVFFT0JPYXNIYWltcEVwTEZkeHBZaVhxaWJ5T3N5MmNCYWM5VF95ZHZWYWY5WHp0OXRIMVpHTXlCT0FUNDdBMUlEX0hrdE43VkRB?oc=5",
+      "source_date": "2026-12-29T22:07:43+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Xbox Wireless Controller Lunar New Year Edition Arrives January 26 Game News Plus",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "headline",
+      "claim": "GameGPU published a piece headlined: Xbox will release the red Lunar New Year Special Edition controller with a gold D-pad on January 26, 2027, for $79.99.",
+      "source_id": "s7",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZm5WN3hZd2NXRll3ZGp5VzlRa2Q3dVpTa3BRa2U1WXR6bUhTckN1WFVXc3pycG9GVVFyWndMQ0NRejdITEkzclh4X2pkY2VjTnVyZmk4enhFS3phZVB3LThqdlNCTEdiWHd3V1VNUGJPdG1GNVV6bl83dEhzQVdNTW5WZGJ6QTlvUENtb0RKUXVwYUNVSXpTcm80cWs1RU4tMGp1ckx5ZFNKN1hJOFJBaWY4YnZva3ItUWhoRXpQbUc5RFp4TVBtZ0JISEVpVHF3WW5NRmE2UC1xVmU5ajM1OGV1eW1uR3M?oc=5",
+      "source_date": "2026-12-30T02:21:57+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Xbox will release the red Lunar New Year Special Edition controller with a gold D-pad on January 26, 2027, for $79.99. GameGPU",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Xbox announced the Xbox Wireless Controller – Lunar New Year Special Edition, the fourth and final controller in the Breaker Series.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller",
+      "source_date": "2026-12-29T17:05:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Xbox Wire says the Breaker Series started with three and the Lunar New Year edition is the fourth and final member; it joins Heart Breaker, Ice Breaker and Storm Breaker.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The controller pairs red with metallic gold flecks, with a metallic gold D-pad, textured triggers and bumpers and deep red knurled side grips.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller",
+      "source_date": "2026-12-29T17:05:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Xbox Wire design description: vibrant reds with flecks of metallic gold; centerpiece is a metallic gold D-pad; textured triggers/bumpers; deep red knurled side grips.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "It costs $79.99 USD MSRP and goes on sale January 26, at retailers and online in Xbox markets worldwide.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller",
+      "source_date": "2026-12-29T17:05:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Xbox Wire gives $79.99 USD MSRP, availability January 26, retailers and online in markets worldwide.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Pre-orders start next week through the Microsoft Store, which Xbox says offers fast, free delivery.",
+      "source_id": "s1",
+      "source_url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller",
+      "source_date": "2026-12-29T17:05:00+00:00",
+      "verification": "CONFIRMED",
+      "evidence": "Xbox Wire: 'Get fast, free delivery with MS Store, pre-order starting next week.'",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Pure Xbox lists the UK price as £74.99 alongside $79.99.",
+      "source_id": "s3",
+      "source_url": "https://purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller",
+      "source_date": "2026-12-29T17:45:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pure Xbox: priced at £74.99 / $79.99.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Xbox announced the controller on December 29, 2026.",
+      "source_id": "s3",
+      "source_url": "https://purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller",
+      "source_date": "2026-12-29T17:45:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Xbox Wire URL dated 2026/12/29 and Pure Xbox says Xbox announced it 'today'; story published 29 Dec.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

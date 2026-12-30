@@ -1,0 +1,174 @@
+{
+  "packet_id": "story-406",
+  "story_id": 406,
+  "parent_event_id": null,
+  "story_ids": [
+    406
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-30T07:06:59+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 406,
+      "publisher": "Push Square",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWI4RDVkRl9nUnUwbWVfd254QVljaVhMelRhaEFBVVp4UXh2Y0RYVmF0cHlsa2RWSHN4N1U1WDBYOG9PTldUdHZ5bWpJUmFiZTdoYzk1bEI5bEcxenBaZDNjaWVZeHRCYTFaYWlmbFNhM21MT0pqRl9UZTNoVUdTenVaWkQ5cXJFcE9FRXF4TDlsbjF2ZWdYdUJHUEpqWWUxUmow?oc=5",
+      "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+      "published_at": "2026-12-29T13:15:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 406,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+      "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+      "published_at": "2026-12-29T13:15:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:08:42+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 406,
+      "publisher": "Dexerto",
+      "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303",
+      "title": "Dexerto: GTA 6 patch add long-requested vignette setting but it's hidden from players",
+      "published_at": null,
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:08:32+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 406,
+      "publisher": "kitguru.net",
+      "url": "https://www.kitguru.net/gaming/matthew-wilson/gta-vi-may-finally-let-players-reduce-its-heavy-vignette-effect/",
+      "title": "KitGuru: GTA VI may finally let players reduce its heavy vignette effect",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:08:32+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWI4RDVkRl9nUnUwbWVfd254QVljaVhMelRhaEFBVVp4UXh2Y0RYVmF0cHlsa2RWSHN4N1U1WDBYOG9PTldUdHZ5bWpJUmFiZTdoYzk1bEI5bEcxenBaZDNjaWVZeHRCYTFaYWlmbFNhM21MT0pqRl9UZTNoVUdTenVaWkQ5cXJFcE9FRXF4TDlsbjF2ZWdYdUJHUEpqWWUxUmow?oc=5",
+      "source_date": "2026-12-29T13:15:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints Push Square",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+      "source_id": "s2",
+      "source_url": "https://pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+      "source_date": "2026-12-29T13:15:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Back of the vignette. GTA 6 is universally beloved, but it’s not a perfect game by any stretch. One thing that’s frustrated fans since launch is its heavy use of vignetting, which darkens the image around its perimeter. Read the full article on pushsquare.com",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Dexerto reports that on December 26 Rockstar dataminer Tex2 said a recent GTA 6 patch added a 'Reduce Vignetting' option that is currently hidden from the settings menu.",
+      "source_id": "s3",
+      "source_url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Dexerto: On December 26, Rockstar insider Tex2 revealed the developer had added a 'Reduce Vignetting' option in one of the game's latest patches; currently hidden from the settings menu.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "According to the X post as reported by Dexerto, the setting's description reads: 'Softens camera vignetting effects applied to the screen.'",
+      "source_id": "s3",
+      "source_url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Dexerto quotes the description.",
+      "quote": "Softens camera vignetting effects applied to the screen."
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Tex2 claims Rockstar can enable the setting server-side; Dexerto says it is unclear when it will become available or whether it would remove the effect entirely.",
+      "source_id": "s3",
+      "source_url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Dexerto: Tex2 claims Rockstar can enable it server-side; remains unclear when available or whether it lets players eliminate the effect entirely.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Dexerto says Rockstar VP of Dynamic Art Michael Kane told Wccftech the vignette was 'an artistic choice' and that the developers had fixed an issue that made the effect stronger than intended in certain circumstances.",
+      "source_id": "s3",
+      "source_url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Dexerto paraphrase of Wccftech interview.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Dexerto says GTA 6 released November 19, and that one Reddit post criticizing the vignette received more than 11,000 upvotes.",
+      "source_id": "s3",
+      "source_url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Dexerto background paragraphs.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Push Square describes the vignette, which darkens the image around its perimeter, as something that has frustrated fans since launch, and says it expects the option to be enabled in an upcoming patch though a server-side switch could mean no update is needed.",
+      "source_id": "s2",
+      "source_url": "https://pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+      "source_date": "2026-12-29T13:15:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square: vignetting darkens image around perimeter; frustrated fans since launch; editor suspects it will be enabled in upcoming patch; Tex2 claims server-side; 'Given the Christmas break, we'll probably have to wait until the New Year.' (editorial opinion)",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "KitGuru also reports the hidden 'Reduce Vignetting' setting per Tex2 and says the option is not currently in the settings menu.",
+      "source_id": "s4",
+      "source_url": "https://www.kitguru.net/gaming/matthew-wilson/gta-vi-may-finally-let-players-reduce-its-heavy-vignette-effect/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "KitGuru: According to Rockstar dataminer Tex2, a recent GTA VI patch added a hidden setting called 'Reduce Vignetting'... not currently available in settings menu.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

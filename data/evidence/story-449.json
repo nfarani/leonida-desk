@@ -1,0 +1,261 @@
+{
+  "packet_id": "story-449",
+  "story_id": 449,
+  "parent_event_id": 449,
+  "story_ids": [
+    449,
+    457
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-30T07:06:59+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 449,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/warhammer-40k-rpg-dark-heresy-gets-a-month-long-delay-and-fans-are-relieved-2001014460",
+      "title": "Warhammer 40K RPG Dark Heresy Gets A Month-Long Delay And Fans Are Relieved",
+      "published_at": "2026-12-29T15:30:24+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:07:41+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 449,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
+      "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
+      "published_at": "2026-12-29T15:38:59+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:07:41+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 449,
+      "publisher": "Gematsu",
+      "url": "https://gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+      "title": "Warhammer 40,000: Dark Heresy delayed to February 25, 2027",
+      "published_at": "2026-12-29T15:10:46+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:07:41+00:00",
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 449,
+      "publisher": "GameTrader.SG",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWXR0TUJUUHNXYWo1aTNGQVp1X2xKUGpEYlhDR1F2WVdIUVlJLUNjRFVsMFFuN3U5cU5ZWVltazJ4NVRwMzY5TXN4MXh5LWZFV2VOZjJTd21PM3RGYmhnVTFwS3A4eS1sSjhLZlVqTV84SUMyN0VmUDR4V2Z6VmJ0ckxLX1BoZEU?oc=5",
+      "title": "Dark Heresy Delayed to 25 Feb 2027 on PS5, Xbox, PC",
+      "published_at": "2026-12-29T16:10:42+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 449,
+      "publisher": "Worthplaying",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2hVcVd0TElSanFQaVQ3MU14eE5Kc3U5OHNnZS1SQ242UWFqS2lCSlRiNHJJVVRuLUxTT3FNU2FOemNFa3ExYjBPWm1OZXpWQV94TlZod1NaSGNHejlFRm42RF9qS3YtR3k2ZmdydHdFRlRack5wY0Y1bTB1c25aaUZTbUl3RjJ6clR3bnJobzQ0aXNfV25VTkZRVi1Dckw5bENoc3dNc1BwZzlhWTNwSnp5eUM1MFhnbTI4dzhwanZQelhQOXlMTHBsaGJzSmI2X1JseXZFNDlTZjhBalhaTy1B?oc=5",
+      "title": "'Warhammer 40,000: Dark Heresy' Delayed, Comes To PS5, Xbox Series X|S And PC In February 2027",
+      "published_at": "2026-12-29T19:25:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 457,
+      "publisher": "Push Square",
+      "url": "https://pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
+      "title": "Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date",
+      "published_at": "2026-12-29T15:30:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:07:41+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Warhammer 40K RPG Dark Heresy Gets A Month-Long Delay And Fans Are Relieved",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/warhammer-40k-rpg-dark-heresy-gets-a-month-long-delay-and-fans-are-relieved-2001014460",
+      "source_date": "2026-12-29T15:30:24+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "That's a bummer",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
+      "source_date": "2026-12-29T15:38:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Hotly anticipated cRPG Warhammer: 40,000: Dark Heresy suffers month-long delay.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Gematsu published a piece headlined: Warhammer 40,000: Dark Heresy delayed to February 25, 2027",
+      "source_id": "s3",
+      "source_url": "https://gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+      "source_date": "2026-12-29T15:10:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Owlcat Games has delayed party-based, story-driven cRPG Warhammer 40,000: Dark Heresy from its previously planned …",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "GameTrader.SG published a piece headlined: Dark Heresy Delayed to 25 Feb 2027 on PS5, Xbox, PC",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWXR0TUJUUHNXYWo1aTNGQVp1X2xKUGpEYlhDR1F2WVdIUVlJLUNjRFVsMFFuN3U5cU5ZWVltazJ4NVRwMzY5TXN4MXh5LWZFV2VOZjJTd21PM3RGYmhnVTFwS3A4eS1sSjhLZlVqTV84SUMyN0VmUDR4V2Z6VmJ0ckxLX1BoZEU?oc=5",
+      "source_date": "2026-12-29T16:10:42+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Dark Heresy Delayed to 25 Feb 2027 on PS5, Xbox, PC GameTrader.SG",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Worthplaying published a piece headlined: 'Warhammer 40,000: Dark Heresy' Delayed, Comes To PS5, Xbox Series X|S And PC In February 2027",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2hVcVd0TElSanFQaVQ3MU14eE5Kc3U5OHNnZS1SQ242UWFqS2lCSlRiNHJJVVRuLUxTT3FNU2FOemNFa3ExYjBPWm1OZXpWQV94TlZod1NaSGNHejlFRm42RF9qS3YtR3k2ZmdydHdFRlRack5wY0Y1bTB1c25aaUZTbUl3RjJ6clR3bnJobzQ0aXNfV25VTkZRVi1Dckw5bENoc3dNc1BwZzlhWTNwSnp5eUM1MFhnbTI4dzhwanZQelhQOXlMTHBsaGJzSmI2X1JseXZFNDlTZjhBalhaTy1B?oc=5",
+      "source_date": "2026-12-29T19:25:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "'Warhammer 40,000: Dark Heresy' Delayed, Comes To PS5, Xbox Series X|S And PC In February 2027 Worthplaying",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "Push Square published a piece headlined: Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date",
+      "source_id": "s6",
+      "source_url": "https://pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
+      "source_date": "2026-12-29T15:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "By the Emperor's will. Warhammer 40,000: Dark Heresy has been hit with a delay. The RPG, developed by the genre specialists at OwlCat Games, was previously set to release on the 28th January, but it's now been pushed back by about a month. Read the full article on pushsquare.com",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Owlcat Games delayed Warhammer 40,000: Dark Heresy from January 28, 2027 to February 25.",
+      "source_id": "s3",
+      "source_url": "https://gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+      "source_date": "2026-12-29T15:10:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu: delayed from its previously planned January 28, 2027 release date to February 25.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "IGN also reports the delay from January 28 to February 25, and quotes Owlcat's note to press that 'the God Emperor grants the developers more time.'",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
+      "source_date": "2026-12-29T15:38:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: delayed a month from January 28, 2027 to February 25th; studio said in a note to press 'the God Emperor grants the developers more time.'",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The game is planned for PlayStation 5, Xbox Series and PC via Steam, Epic Games Store and GOG, followed by Switch 2 at a later date.",
+      "source_id": "s3",
+      "source_url": "https://gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+      "source_date": "2026-12-29T15:10:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu platform line: PS5, Xbox Series, PC via Steam, Epic Games Store, GOG, followed by Switch 2 at a later date.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Because of the delay, Founder's Packs can now be bought until February 4, and the founders' beta will close on February 11.",
+      "source_id": "s3",
+      "source_url": "https://gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+      "source_date": "2026-12-29T15:10:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gematsu: Founder's Packs purchasable until February 4; beta, currently open to all founders, will close on February 11.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Owlcat said the extra time will go on polishing issues and on making the game available to as many players as possible on day one, with more to be announced later.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
+      "source_date": "2026-12-29T15:38:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quotes Owlcat: team will spend the time on polishing issues and 'making sure that the game will be available to as many players as possible on day one. More about this will be announced at a later date.'",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Kotaku reports Owlcat announced the delay on December 29 and describes Dark Heresy as the studio's next cRPG after 2023's Warhammer 40,000: Rogue Trader.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/warhammer-40k-rpg-dark-heresy-gets-a-month-long-delay-and-fans-are-relieved-2001014460",
+      "source_date": "2026-12-29T15:30:24+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: studio announced on December 29 that launch has been delayed by roughly a month; Dark Heresy is the next cRPG from Owlcat, maker of 2023's Rogue Trader.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Push Square notes the new date leaves the game more room in a busy release schedule, and that January's schedule is crowded.",
+      "source_id": "s6",
+      "source_url": "https://pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
+      "source_date": "2026-12-29T15:30:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Push Square: 'January's schedule is manic... February's... is less demanding overall' (editorial view of Push Square).",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Owlcat said in a note to press that the God Emperor grants the developers more time.",
+      "source_id": "s2",
+      "source_url": "https://ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
+      "source_date": "2026-12-29T15:38:59+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quotes the studio note to press.",
+      "quote": "the God Emperor grants the developers more time."
+    }
+  ],
+  "conflicts": [
+    {
+      "description": "Kotaku gives the original release date as January 29; IGN, Gematsu and Push Square give January 28. The article uses January 28.",
+      "resolved": false
+    }
+  ],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

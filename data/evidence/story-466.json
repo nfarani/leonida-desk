@@ -1,0 +1,150 @@
+{
+  "packet_id": "story-466",
+  "story_id": 466,
+  "parent_event_id": null,
+  "story_ids": [
+    466
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-30T07:06:59+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 466,
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied",
+      "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+      "published_at": "2026-12-29T15:57:12+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:08:42+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 466,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838",
+      "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+      "published_at": "2026-12-30T06:38:50+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 466,
+      "publisher": "digitaltrends.com",
+      "url": "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+      "title": "Digital Trends: Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-30T07:08:32+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "9to5Google published a piece headlined: Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied",
+      "source_date": "2026-12-29T15:57:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google announced today that a “cyber intrusion” last week resulted in an attacker obtaining the code of Gemini 4 Hydrogen and Gemini 4 Carbon. more…",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+      "source_id": "s2",
+      "source_url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838",
+      "source_date": "2026-12-30T06:38:50+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The company says that no user data was accessed.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Google announced on December 29 that a cyber intrusion last week let an attacker obtain the code of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied",
+      "source_date": "2026-12-29T15:57:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: Google announced today that a 'cyber intrusion' last week resulted in an attacker obtaining the code of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Google says the attacker exploited a vulnerability involving an employee credential to reach a standalone cloud testing environment hosting Gemini models; the exfiltration occurred on December 24 and 25, 2026.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied",
+      "source_date": "2026-12-29T15:57:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google quotes Google blog post: attacker exploited a vulnerability involving an employee credential; unauthorized exfiltration on Dec 24 and 25.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Google says there are no signs of unauthorized access to customer, user or training data, of model tampering or of insider involvement, and no indication the attacker reached other models including unreleased next-generation ones.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied",
+      "source_date": "2026-12-29T15:57:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google quoting Google's blog post.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Google says it is working with law enforcement to identify the attacker, and that its products and operations continue to run normally.",
+      "source_id": "s3",
+      "source_url": "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Digital Trends and 9to5Google: working with law enforcement; products and operations continue to operate normally.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "9to5Google says Gemini Carbon was announced on October 28 and began rolling out to consumers on November 10, and Hydrogen was released on November 12; Carbon remains Google's highest-end model while Hydrogen has been superseded by Helium.",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied",
+      "source_date": "2026-12-29T15:57:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google background paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Google says it has seen a number of attempts to access, distill or exfiltrate code of AI models from Google and other AI companies, and counters them with automated detection, anti-distillation sampling, rapid account enforcement and its Secure AI Framework (SAIF).",
+      "source_id": "s1",
+      "source_url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied",
+      "source_date": "2026-12-29T15:57:12+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google quoting Google's blog.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
