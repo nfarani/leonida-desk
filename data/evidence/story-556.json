@@ -1,0 +1,216 @@
+{
+  "packet_id": "story-556",
+  "story_id": 556,
+  "parent_event_id": null,
+  "story_ids": [
+    556
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-31T07:09:42+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 556,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "title": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+      "published_at": "2026-12-30T22:40:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-31T07:10:02+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 556,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298",
+      "title": "Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix",
+      "published_at": "2026-12-30T22:40:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-31T07:10:02+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 556,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651",
+      "title": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
+      "published_at": "2026-12-30T23:56:30+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Netflix broadcast of the Buffalo Bills’ victory over the Denver Broncos on Christmas Day is officially the most-watched NFL game ever on streaming. According to Netflix, the Bills’ 24-20 comeback victory averaged 36 million US viewers, rising to 40 million viewers when factoring in worldwide streaming. That surpasses the record set by a streaming […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Deadline published a piece headlined: Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "On Christmas Day, Josh Allen, quarterback of the Buffalo Bills, threw a 46-yard “bomb touchdown” to DJ Moore with just over a minute to go as the AFC East leaders got revenge on the Denver Broncos, who beat them in overtime in the playoffs last season. The win ended the Broncos’ record run of 18 […]",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
+      "source_id": "s3",
+      "source_url": "https://hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651",
+      "source_date": "2026-12-30T23:56:30+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The game drew 36 million viewers, while the Bears-Packers game averaged 30.3 million, topping Fox's Seahawks-Rams game, which drew 25.6 million.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Netflix's broadcast of the Buffalo Bills' 24-20 win over the Denver Broncos on Christmas Day averaged 36 million US viewers, and 40 million including worldwide streaming, according to Netflix.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: Bills' 24-20 comeback victory averaged 36 million US viewers, 40 million worldwide, per Netflix.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Variety says it is the most-watched NFL game ever on streaming, passing the January 2026 Packers-Bears game on Amazon Prime Video, which averaged 31.6 million US viewers.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: officially most-watched NFL game ever on streaming; surpasses January 2026 Packers vs Bears on Prime Video with 31.6 million US viewers.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "It is also the biggest audience for a Christmas Day NFL game since 1989, when Bengals-Vikings drew 33.1 million viewers on ABC.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: biggest audience for a Christmas Day NFL game since 1989, Bengals vs Vikings 33.1 million on ABC.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Netflix's other Christmas Day game, Packers-Bears, averaged 30.3 million US viewers and 33.3 million worldwide.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: Netflix also aired Packers vs Bears on Christmas day, 30.3 million US and 33.3 million worldwide.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Netflix's next NFL broadcasts are a Week 18 game on January 9 and NFL Honors on February 13.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety: Netflix will air a Week 18 game on Jan. 9 at 1 p.m. ET and then the NFL Honors on Feb. 13.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Figures are Nielsen average minute audience (Live + SD), including out-of-home, NBC local-market, NFL+ and mobile and web viewing on Netflix; US figures include English and Spanish broadcasts; international data is Netflix first-party Live + 1 plus NFL-reported distributor data.",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Variety methodology note.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Deadline says Josh Allen threw a 46-yard touchdown to DJ Moore with just over a minute left, ending the Broncos' record run of 18 consecutive one-score wins.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: Allen 46-yard 'bomb touchdown' to DJ Moore with just over a minute to go; win ended Broncos' record run of 18 consecutive one-score wins.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Deadline says the 36M audience was the most-watched Christmas Day NFL game ever, breaking the 1989 record of 33.1M.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: watched by 36M viewers, most-watched Christmas Day NFL game ever, breaking record set in 1989 (33.1M).",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Fox's Christmas Day game between the Seahawks and Rams averaged 25.7 million viewers, according to Deadline.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: Seahawks all but ended LA Rams' playoff hopes, average of 25.7M viewers on Fox.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Netflix started streaming NFL games on Christmas Day in 2024.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: Netflix started streaming NFL games on Christmas Day in 2024.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Netflix's first NFL Christmas Day games in 2024 drew 25.8M (Chiefs-Steelers) and 27.2M (Ravens-Texans) viewers, the latter helped in part by the Beyoncé Bowl halftime show.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298",
+      "source_date": "2026-12-30T22:40:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: 2024 Chiefs beat Steelers watched by 25.8M; Ravens-Texans 27.2M, helped in part by Beyoncé Bowl halftime show.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

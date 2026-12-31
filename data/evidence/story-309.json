@@ -1,0 +1,244 @@
+{
+  "packet_id": "story-309",
+  "story_id": 309,
+  "parent_event_id": null,
+  "story_ids": [
+    309
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-31T07:06:47+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 309,
+      "publisher": "IGN",
+      "url": "https://ign.com/articles/relationship-level-patch-gta-6",
+      "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+      "published_at": "2026-12-30T12:20:11+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-31T07:07:00+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 309,
+      "publisher": "Pure Xbox",
+      "url": "https://purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-harder-to-maintain-your-relationship",
+      "title": "GTA 6 Update Quietly Makes It Harder To Maintain Your Relationship",
+      "published_at": "2026-12-30T11:31:00+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-31T07:07:00+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 309,
+      "publisher": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVy1lQ0lqSWVjQ19ERDJPT1VGRXFTT055M1hOcHlhRU0ybkRiazZ3aWJhempCTkFILTRoSkNCRTJKd1Bmcmd1T0RHM0liYzI3aVFxMV8tV3hueUlsSGhfSU1GQmJMNnEyaV9WTE9OSnBuZ3Q4UUh5eFZ4Q2ljWTlzcFNkR1M?oc=5",
+      "title": "GTA 6 Update Makes Jason and Lucia’s Relationship Harder to Maintain",
+      "published_at": "2026-12-29T22:06:36+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 309,
+      "publisher": "Sportskeeda",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOFVsVnhVb0tsbHQ3dk50d0p2MHJrQTcxdEJnVHNERnYxYTBrZFFVUjMyS2lTMV9oYmJLSEZ6aEpwLXpOOVlHcXhsRU5RUWlQZ2RLMmNLUnU2OWQ5V29uVnRJOHRFNkF6dXFVOFFtbE5ZOGVPVFZyWFZ5X1h1VDdIWFNlWlBYc1Z0c21oWDAtdll3QXQ5Q2c?oc=5",
+      "title": "Did Rockstar change Jason and Lucia's relationship system in GTA 6?",
+      "published_at": "2026-12-30T09:53:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 309,
+      "publisher": "Game News Plus",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT2I4T0xieGVoZHJqXzF1bkk0TzZMQzZyVE9XcVFxZ3lSeHBhNk9UMktWWERQb0ZhOXhLQ1lLMVh3bU50WEhNS0h0XzVndHBVanZCOGd1dTJWSl80aURWUVYtWnliaFpDZjVQSUQ2QXBEVzN1akpwdXhnOHpSZjZoUzNsNUlQSEVHWjE1eExpUWE1eDVfbFpIaGU4VEJfTWdCaE8zNTRtQjB2WjB5SEVJTkkxLTZhbm84dmRPTzFWVUpndw?oc=5",
+      "title": "GTA 6 Jason and Lucia Relationship Reportedly Harder to Maintain",
+      "published_at": "2026-12-30T16:12:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 309,
+      "publisher": "LADbible",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHBDLTJEWF9zODRoNXdacmM4Ym9CcTJpME80cXc4cmY5aWQwYnRIdHJqT01UODVBb1dwVkttd1ZITVJrT1FHTjE5SmEzVnFZNjlKWG0ycUxTc1ZxMXUzVHIxMC1WNjlZRVJPcFJzUW9jZnpuY2NzVmN1RjkyZkttSkxnUU1ObG43ZlphQ1laSktoSXMwa2FLOW1ZOHY0dzVkSmRabWpYU2Mzekc4dE5heUJfYVg?oc=5",
+      "title": "Rockstar Games makes it harder to maintain Jason and Lucia‘s relationship in GTA 6 in ‘annoying’ change",
+      "published_at": "2026-12-30T19:28:42+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/relationship-level-patch-gta-6",
+      "source_date": "2026-12-30T12:20:11+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Pure Xbox published a piece headlined: GTA 6 Update Quietly Makes It Harder To Maintain Your Relationship",
+      "source_id": "s2",
+      "source_url": "https://purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-harder-to-maintain-your-relationship",
+      "source_date": "2026-12-30T11:31:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Checking in. Over the Christmas break, I've played GTA 6 for over 100 hours. Time I could have spent bonding with loved ones and not cruising Leonida with Jason and Lucia. But hang on, I'm not talking about real-world companionship here. Instead, Rockstar Games appears to have nerfed GTA 6's relationship system in a recent patch, and I'm afraid it's bad news for the romantics. Yesterday, we shared",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "VICE published a piece headlined: GTA 6 Update Makes Jason and Lucia’s Relationship Harder to Maintain",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVy1lQ0lqSWVjQ19ERDJPT1VGRXFTT055M1hOcHlhRU0ybkRiazZ3aWJhempCTkFILTRoSkNCRTJKd1Bmcmd1T0RHM0liYzI3aVFxMV8tV3hueUlsSGhfSU1GQmJMNnEyaV9WTE9OSnBuZ3Q4UUh5eFZ4Q2ljWTlzcFNkR1M?oc=5",
+      "source_date": "2026-12-29T22:06:36+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Update Makes Jason and Lucia’s Relationship Harder to Maintain VICE",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Sportskeeda published a piece headlined: Did Rockstar change Jason and Lucia's relationship system in GTA 6?",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOFVsVnhVb0tsbHQ3dk50d0p2MHJrQTcxdEJnVHNERnYxYTBrZFFVUjMyS2lTMV9oYmJLSEZ6aEpwLXpOOVlHcXhsRU5RUWlQZ2RLMmNLUnU2OWQ5V29uVnRJOHRFNkF6dXFVOFFtbE5ZOGVPVFZyWFZ5X1h1VDdIWFNlWlBYc1Z0c21oWDAtdll3QXQ5Q2c?oc=5",
+      "source_date": "2026-12-30T09:53:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Did Rockstar change Jason and Lucia's relationship system in GTA 6? Sportskeeda",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "Game News Plus published a piece headlined: GTA 6 Jason and Lucia Relationship Reportedly Harder to Maintain",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT2I4T0xieGVoZHJqXzF1bkk0TzZMQzZyVE9XcVFxZ3lSeHBhNk9UMktWWERQb0ZhOXhLQ1lLMVh3bU50WEhNS0h0XzVndHBVanZCOGd1dTJWSl80aURWUVYtWnliaFpDZjVQSUQ2QXBEVzN1akpwdXhnOHpSZjZoUzNsNUlQSEVHWjE1eExpUWE1eDVfbFpIaGU4VEJfTWdCaE8zNTRtQjB2WjB5SEVJTkkxLTZhbm84dmRPTzFWVUpndw?oc=5",
+      "source_date": "2026-12-30T16:12:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Jason and Lucia Relationship Reportedly Harder to Maintain Game News Plus",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "headline",
+      "claim": "LADbible published a piece headlined: Rockstar Games makes it harder to maintain Jason and Lucia‘s relationship in GTA 6 in ‘annoying’ change",
+      "source_id": "s6",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHBDLTJEWF9zODRoNXdacmM4Ym9CcTJpME80cXc4cmY5aWQwYnRIdHJqT01UODVBb1dwVkttd1ZITVJrT1FHTjE5SmEzVnFZNjlKWG0ycUxTc1ZxMXUzVHIxMC1WNjlZRVJPcFJzUW9jZnpuY2NzVmN1RjkyZkttSkxnUU1ObG43ZlphQ1laSktoSXMwa2FLOW1ZOHY0dzVkSmRabWpYU2Mzekc4dE5heUJfYVg?oc=5",
+      "source_date": "2026-12-30T19:28:42+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Rockstar Games makes it harder to maintain Jason and Lucia‘s relationship in GTA 6 in ‘annoying’ change LADbible",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "IGN reports that GTA Forums user Tex2, a Rockstar fan account that has been digging through the game's metadata, believes Rockstar quietly nerfed relationship activity boosts in GTA 6.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/relationship-level-patch-gta-6",
+      "source_date": "2026-12-30T12:20:11+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: fan account digging through metadata believes Rockstar nerfed relationship activity boosts, making a high relationship level harder to maintain between Jason and Lucia.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Tex2 said Rockstar reduced the points given by many activities and cut the relationship decay timer from six in-game hours to three, with the timer pausing at home and checking in resetting it.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/relationship-level-patch-gta-6",
+      "source_date": "2026-12-30T12:20:11+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN quotes Tex2: nerfed the points from a lot of activities, dropped decay timer from six in-game hours to three; timer pauses at home, checking in resets it.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "According to Tex2, the option to check in with your partner takes around 15 minutes of real time to appear after you split up following time out together.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/relationship-level-patch-gta-6",
+      "source_date": "2026-12-30T12:20:11+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: Tex2 says it takes around 15 minutes real-time for the check-in option to appear.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Rockstar has not confirmed any change, and IGN has reached out for comment.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/relationship-level-patch-gta-6",
+      "source_date": "2026-12-30T12:20:11+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN: it's worth noting Rockstar has yet to confirm any change at all; IGN reached out for comment but is unlikely to hear back until mid-January.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "IGN's writer said they played the game before launch and never felt they needed to try particularly hard to keep the relationship at max level.",
+      "source_id": "s1",
+      "source_url": "https://ign.com/articles/relationship-level-patch-gta-6",
+      "source_date": "2026-12-30T12:20:11+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "IGN contributor: played before launch, did not feel a need to try hard to keep relationship at max.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Pure Xbox says the change was not mentioned in recent patch notes, and that the same dataminer, Tex2, recently surfaced a hidden Reduce Vignetting graphics option in a patch.",
+      "source_id": "s2",
+      "source_url": "https://purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-harder-to-maintain-your-relationship",
+      "source_date": "2026-12-30T11:31:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pure Xbox: Tex2 shared in the GTA Forums thread about another quiet change not mentioned in recent patch notes; day before they shared the hidden Reduce Vignetting option.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Reader comments on Pure Xbox are split: some say the relationship was too easy to keep at top level, others say it already decayed too fast.",
+      "source_id": "s2",
+      "source_url": "https://purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-harder-to-maintain-your-relationship",
+      "source_date": "2026-12-30T11:31:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pure Xbox comment section: one reader found it ridiculously easy to reach and keep Hot Together; another says it was stupidly easy to deteriorate.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,159 @@
+{
+  "packet_id": "story-582",
+  "story_id": 582,
+  "parent_event_id": null,
+  "story_ids": [
+    582
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2026-12-31T07:08:11+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 582,
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "published_at": "2026-12-31T01:04:52+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-31T07:08:27+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 582,
+      "publisher": "kbytechnologies.com",
+      "url": "https://www.kbytechnologies.com/news-security/37signals-key-in-public-code-exposed-76000-basecamp-hey-accounts",
+      "title": "KBY: 37signals Breach: 76,000 Basecamp and HEY Accounts Exposed",
+      "published_at": "2026-12-31",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-31T07:08:27+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "9to5Mac published a piece headlined: Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source_date": "2026-12-31T01:04:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details. more…",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "37signals confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source_date": "2026-12-31T01:04:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac: 37signals today confirmed someone accessed details from about 76,000 accounts using an internal key mistakenly published in public code.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The affected accounts include those for Basecamp, HEY, Fizzy and 37signals' older products.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source_date": "2026-12-31T01:04:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac: accounts include Basecamp, HEY, Fizzy, and older products.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "According to 37signals, the key had been public for over a year; its logs go back about a month and show no outside use before December 30, but the company cannot rule out earlier access.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source_date": "2026-12-31T01:04:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac: key public for over a year; logs go back about a month; no evidence of outside use before December 30; cannot rule out earlier access.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "For every affected account, the owner's name and email address, the account's name and plan, and when it was opened were accessed.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source_date": "2026-12-31T01:04:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac list of what was accessed for every affected account.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "For some accounts the data also included invoice dates and amounts, last-used date and storage used, the card's brand, last four digits and expiration date, an extra invoice email address and notes, and a short internal note. 37signals says this is not enough to charge the card.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source_date": "2026-12-31T01:04:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac: for some accounts, invoice dates and amounts, last use and storage, card brand/last four/expiry (not enough to charge), extra invoice email and notes, internal note.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "37signals says passwords, full card numbers and anything customers keep in its products were not accessed, and it has found no changes to customer accounts.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source_date": "2026-12-31T01:04:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac quoting 37signals: they didn't get passwords, full card numbers, or anything customers keep in products; no changes to accounts found.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Owners of affected accounts are being contacted by email, though 37signals may be unable to reach former HEY users with closed accounts; users can email privacy@37signals.com for more information and are told to watch for phishing emails.",
+      "source_id": "s1",
+      "source_url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source_date": "2026-12-31T01:04:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Mac: owners contacted via email; may not reach former HEY users; privacy@37signals.com; watch for phishing.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "KBY reports that the key was used on Wednesday, December 30, and that 37signals shut it off the same day.",
+      "source_id": "s2",
+      "source_url": "https://www.kbytechnologies.com/news-security/37signals-key-in-public-code-exposed-76000-basecamp-hey-accounts",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "KBY: key published by mistake was used on Wednesday 30 December; company says it shut the key off the same day.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "It is not known whether the earlier, unlogged period saw any use, or how many of the 76,000 accounts had billing details exposed.",
+      "source_id": "s2",
+      "source_url": "https://www.kbytechnologies.com/news-security/37signals-key-in-public-code-exposed-76000-basecamp-hey-accounts",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "KBY 'What we still do not know' section.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

@@ -1,0 +1,148 @@
+{
+  "packet_id": "story-566",
+  "story_id": 566,
+  "parent_event_id": null,
+  "story_ids": [
+    566
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2026-12-31T07:08:11+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 566,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971",
+      "title": "That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking",
+      "published_at": "2026-12-30T23:26:12+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-31T07:08:27+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 566,
+      "publisher": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
+      "title": "GamesRadar+: Jurassic Park Survival has to blow people away, says Saber boss",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2026-12-31T07:08:27+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971",
+      "source_date": "2026-12-30T23:26:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Jurassic Park Survival was announced back at the Game Awards in 2023 and still doesn't have a release date",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Saber Interactive CEO Matt Karch told Game File that Jurassic Park Survival is still in development, as reported by Kotaku.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971",
+      "source_date": "2026-12-30T23:26:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Saber's CEO says it's still in development in an interview with Game File.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The game was first shown as a pre-rendered reveal trailer at the 2023 Game Awards, with only one small look since, in summer 2025.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971",
+      "source_date": "2026-12-30T23:26:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: first seen via pre-rendered reveal trailer at 2023 Game Awards; only one small look back in summer 2025.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Karch said he got a 'little frustrated with the speed and the cost' needed to reach a point where everyone involved was happy.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971",
+      "source_date": "2026-12-30T23:26:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes Karch admitting he was a little frustrated with speed and cost.",
+      "quote": "little frustrated with the speed and the cost"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Karch teased that actors involved with the game will be revealed soon; there is no release date.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971",
+      "source_date": "2026-12-30T23:26:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Karch teased reveal of some actors 'soon'; no release date yet.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Karch said the game isn't five years off anymore.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971",
+      "source_date": "2026-12-30T23:26:12+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Karch assured fans the game isn't 'five years off anymore'.",
+      "quote": "five years off anymore"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Karch described the game as a bespoke experience that has to blow people away, and said the delay involved a lot of prototyping and experimentation and collaboration with Amblin Entertainment on the story.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ quoting Karch: bespoke; has to blow people away; a lot of prototyping, a lot of experimentation; collaboration with Amblin.",
+      "quote": "it's one that has to blow people away"
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "GamesRadar describes the game as a single-player survival horror set in the immediate aftermath of the 1993 film.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+: single-player survival horror romp taking place in the immediate aftermath of the 1993 Spielberg film.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Karch said Saber has secured some really good actors, some of whom will be announced soon.",
+      "source_id": "s2",
+      "source_url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GamesRadar+ quoting Karch: 'We secured some really good actors, some of which we will announce soon.'",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
