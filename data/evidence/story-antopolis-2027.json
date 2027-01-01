@@ -1,0 +1,183 @@
+{
+  "packet_id": "story-antopolis-2027",
+  "story_id": 591,
+  "parent_event_id": null,
+  "story_ids": [
+    591
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2027-01-01T07:09:59+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 591,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "title": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+      "published_at": "2026-12-31T19:00:14+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:10:34+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 591,
+      "publisher": "Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHZJTUhfbXoyY2dQaFpwQ3IyVVE1UGc4c3piUk1uUS1POG5GQTF0VDJIY0h6YndOcGZPQUFCMzNxX2xxajVVX0E3My1Ld1BSR0piNlgzTUdpekRySnhMM3pGRUNPYkVEZDUySXRkRjZMREk5SzVEdkxWajBNYm1BdENOTFRIUzloYjFUSUdFQm5vamc4aXg5eDNEZGlxbnBEdUlPT0lIdVdyanNQc0xGV2E2ekpNNFA5eFlPQWpkaXZqQVRIdTZSTE9NeENtWjA?oc=5",
+      "title": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+      "published_at": "2026-12-31T19:00:14+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 591,
+      "publisher": "pixelherald.com",
+      "url": "https://pixelherald.com/is-antopolis-horror-build-an-anti-piracy-trick-what-we-know/",
+      "title": "Is Antopolis' Horror Build an Anti-Piracy Trick? What We Know",
+      "published_at": "2026-12-31",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:10:34+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "source_date": "2026-12-31T19:00:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHZJTUhfbXoyY2dQaFpwQ3IyVVE1UGc4c3piUk1uUS1POG5GQTF0VDJIY0h6YndOcGZPQUFCMzNxX2xxajVVX0E3My1Ld1BSR0piNlgzTUdpekRySnhMM3pGRUNPYkVEZDUySXRkRjZMREk5SzVEdkxWajBNYm1BdENOTFRIUzloYjFUSUdFQm5vamc4aXg5eDNEZGlxbnBEdUlPT0lIdVdyanNQc0xGV2E2ekpNNFA5eFlPQWpkaXZqQVRIdTZSTE9NeENtWjA?oc=5",
+      "source_date": "2026-12-31T19:00:14+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings Kotaku",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Antopolis: The Ant Colony Simulator, a real-time strategy and colony sim by Emily Horton, released on December 16 on Steam.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "source_date": "2026-12-31T19:00:14+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Kotaku: Emily Horton's Antopolis, a relatively new real-time strategy and colony sim released on December 16, dropped on Steam this month.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "On December 30 a user on r/PiratedGames shared a menu screenshot of the pirated copy showing a distorted image of Audrey Tautou from the Amélie poster, which Kotaku says is the face of the repacker FitGirl.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "source_date": "2026-12-31T19:00:14+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Kotaku: On December 30, a user on r/PiratedGames shared an image of the menu screen with a distorted image of Audrey Tautou's face from the poster of Amelie; recognised as the face of anonymous repacker FitGirl.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Another Reddit user said the pirated copy contains 7 acts, 3 endings, custom sound effects, jumpscares and a separate save file that remembers what happened between launches.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "source_date": "2026-12-31T19:00:14+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Kotaku quotes a user in the thread.",
+      "quote": "7 acts, 3 endings, custom sound effects, jumpscares and a separate save file that remembers what happened between launches"
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Kotaku could not find any videos of the reported version and says the users may be making it up, but considers it likely real because a developer on the Steam board has played along.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "source_date": "2026-12-31T19:00:14+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Kotaku: there is always the chance users are just making this up, as I couldn't find any videos; inclined to believe it's real because one of the game's devs on the Steam Discussion Board has been feeding into the hype.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Kotaku says the developer post, which mentions a major update on January 7, may be marketing.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "source_date": "2026-12-31T19:00:14+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Kotaku: As BobOfCows' post also stated the team has a major update coming out on Jan 7th, I think this is just some genius-level marketing.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The developer BobOfCows wrote on the Steam forum on December 30 that the studio did not make the horror version and people are free to download it.",
+      "source_id": "s3",
+      "source_url": "https://pixelherald.com/is-antopolis-horror-build-an-anti-piracy-trick-what-we-know/",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pixel Herald quotes the Steam thread: We didn't develop it.",
+      "quote": "We didn’t develop it"
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "A Reddit user who says they decompiled the files claims the build checks for two known Steam emulators and then launches a different copy with the horror campaign; Pixel Herald could not open the Reddit post or the build.",
+      "source_id": "s3",
+      "source_url": "https://pixelherald.com/is-antopolis-horror-build-an-anti-piracy-trick-what-we-know/",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pixel Herald: user who says they decompiled the files reports the build checks for two known Steam emulators; We could not open the Reddit post or the build, so that is a claim instead of a finding.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Antopolis launched in Early Access on December 16, 2026 at $29.99 on Windows, with single-player and online player-versus-player modes.",
+      "source_id": "s3",
+      "source_url": "https://pixelherald.com/is-antopolis-horror-build-an-anti-piracy-trick-what-we-know/",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pixel Herald: launched in Early Access on December 16, 2026 at $29.99 on Windows, with single-player and online PvP.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "In a follow-up the developer wrote that the main thing was that it is nothing nefarious and that it seems like a fun prank.",
+      "source_id": "s3",
+      "source_url": "https://pixelherald.com/is-antopolis-horror-build-an-anti-piracy-trick-what-we-know/",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Pixel Herald quotes developer: All that mattered to me is that it’s nothing nefarious, but it just seems like a fun prank.",
+      "quote": "it just seems like a fun prank"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

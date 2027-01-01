@@ -1,0 +1,290 @@
+{
+  "packet_id": "story-506",
+  "story_id": 506,
+  "parent_event_id": null,
+  "story_ids": [
+    506
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2027-01-01T07:06:54+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 506,
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+      "published_at": "2026-12-31T15:15:46+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:08:19+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 506,
+      "publisher": "Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVN2MUhOU2d4MHlLQ2lCZTFVWWFFM0JNaFl1emQ1LTRGckx1UFhIN3Q2M0ppMTFybTBscng1UFhFWFhiMEtud25ZdXdXdGZvOENETExuaGhLeFFnT2VycmFIaFd2YXNwdUZvSFAtR0I5Ny14RkxjWG5oNjBCZ0ZxdVdoSHp6Y3lhOTlRbXJIMA?oc=5",
+      "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+      "published_at": "2026-12-31T15:15:46+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 506,
+      "publisher": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVkRERWFXYmI5dXJJVGhPeENsRF9GdXhjYmxjYldIbVRpSmdWWHlFTktZZWdUeWtXSU1yOGVVUlUzU0pnXzF1VElhU1dyaUVJc2ZqMXVhYTUwY0dWLUNaaVBKTzE1NzFXSS1aeWZ6V1BLT0djN0s3VDRjSlRwTjA1dGRuUDBTZ3oxVWNB?oc=5",
+      "title": "Sony Sues US Government to Get Full Tariff Refund Back",
+      "published_at": "2026-12-31T17:47:23+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 506,
+      "publisher": "TheGamer",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fRENPMDlxVkNyOWdoSE1HT0FTd0Q2eElEY1dENEFsbnBtWVU4TWlrN21XNlB2TEpBYUlBcXh1ZUMybTFOWFphaEtBQ2hSM1VaY0lMcFJ0R3ZQUm5DWHhQV3ljeEYtaE5MWXoxUlZ6bHlqTlZUdXB1bUM1SThqZw?oc=5",
+      "title": "Sony Is Officially Suing The US Government Over Tariffs",
+      "published_at": "2026-12-31T22:29:37+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 506,
+      "publisher": "Game Rant",
+      "url": "https://gamerant.com/sony-suing-us-government/",
+      "title": "Sony is Suing the US Government",
+      "published_at": "2026-12-31",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:08:18+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s6",
+      "story_id": 506,
+      "publisher": "powerupgaming.co.uk",
+      "url": "https://powerupgaming.co.uk/2026/12/31/sony-sues-us-government-for-tariff-refunds/",
+      "title": "Sony Sues US Government for Tariff Refunds After Increasing PS5 Prices",
+      "published_at": "2026-12-31",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:08:19+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s7",
+      "story_id": 506,
+      "publisher": "fortune.com",
+      "url": "https://fortune.com/2026/12/21/sony-500-million-tariff-refunds-lawsuit-none-to-playstation-ps5-customers",
+      "title": "Sony to receive $500 million in tariff refunds but judge says it won't have to give any to customers",
+      "published_at": "2026-12-21",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:08:19+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The PlayStation 5 maker is demanding a prompt refund while an appeal is underway",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Kotaku published a piece headlined: Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVN2MUhOU2d4MHlLQ2lCZTFVWWFFM0JNaFl1emQ1LTRGckx1UFhIN3Q2M0ppMTFybTBscng1UFhFWFhiMEtud25ZdXdXdGZvOENETExuaGhLeFFnT2VycmFIaFd2YXNwdUZvSFAtR0I5Ny14RkxjWG5oNjBCZ0ZxdVdoSHp6Y3lhOTlRbXJIMA?oc=5",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Sony Sues Trump Government To Get Its Full Tariff Refund Back Kotaku",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: Sony Sues US Government to Get Full Tariff Refund Back",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVkRERWFXYmI5dXJJVGhPeENsRF9GdXhjYmxjYldIbVRpSmdWWHlFTktZZWdUeWtXSU1yOGVVUlUzU0pnXzF1VElhU1dyaUVJc2ZqMXVhYTUwY0dWLUNaaVBKTzE1NzFXSS1aeWZ6V1BLT0djN0s3VDRjSlRwTjA1dGRuUDBTZ3oxVWNB?oc=5",
+      "source_date": "2026-12-31T17:47:23+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Sony Sues US Government to Get Full Tariff Refund Back IGN",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "TheGamer published a piece headlined: Sony Is Officially Suing The US Government Over Tariffs",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fRENPMDlxVkNyOWdoSE1HT0FTd0Q2eElEY1dENEFsbnBtWVU4TWlrN21XNlB2TEpBYUlBcXh1ZUMybTFOWFphaEtBQ2hSM1VaY0lMcFJ0R3ZQUm5DWHhQV3ljeEYtaE5MWXoxUlZ6bHlqTlZUdXB1bUM1SThqZw?oc=5",
+      "source_date": "2026-12-31T22:29:37+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Sony Is Officially Suing The US Government Over Tariffs TheGamer",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Sony filed a lawsuit in the US Court of International Trade on December 28, 2026, demanding the \"prompt\" return of its tariff refund; Sony Interactive Entertainment is among the plaintiffs.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: Sony has filed a lawsuit in the US Court of International Trade demanding the prompt return of its tariff refund; filed December 28; includes Sony Interactive Entertainment as plaintiff.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The complaint says defendants have not yet refunded all IEEPA duties and may seek to limit refunds by entry date, liquidation status or protest status.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes the complaint: Defendants have not yet refunded all IEEPA duties paid by Plaintiffs despite the Supreme Court's decision in Learning Resources; may seek to limit refunds based on entry date, liquidation status, or protest status.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The US has paid about $100 billion of the estimated refunds, with $66 billion pending; Sony has not said whether any refund will go to customers.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: US has paid about $100 billion, $66 billion pending; Sony has yet to signal publicly whether any of its refund will be paid back to customers.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Sony raised the US PS5 price by $50 in August 2025, blaming a challenging economic environment; the Supreme Court struck the tariffs down in February 2026.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: That August, Sony raised the price of the PS5 by $50 just in the US and blamed 'a challenging economic environment'; Supreme Court knocked down the tariffs in February 2026.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "A consumer suit against Sony over refunds was dismissed in December after a judge ruled players could not prove they had been unduly harmed; a similar case against Nintendo is ongoing.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku: The one against Sony was tossed out earlier this month; A case against Nintendo is ongoing.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Defendants are the United States and US Customs and Border Protection; the suit seeks prompt refunds with interest, not restricted by entry date, liquidation status or protest status.",
+      "source_id": "s6",
+      "source_url": "https://powerupgaming.co.uk/2026/12/31/sony-sues-us-government-for-tariff-refunds/",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Power Up Gaming: defendants include the United States and US Customs and Border Protection; demands prompt refunds including interest without restricting eligibility by import-entry dates, liquidation status, or protest status.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Sony CFO Lin Tao estimated Sony Group could receive approximately $508 million in US tariff refunds.",
+      "source_id": "s6",
+      "source_url": "https://powerupgaming.co.uk/2026/12/31/sony-sues-us-government-for-tariff-refunds/",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Power Up Gaming: Sony's CFO Lin Tao estimated that Sony Group could receive approximately $508 million in US tariff refunds.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Sony raised PS5 prices again in April 2026, which Game Rant attributes to the DRAM shortage rather than tariffs.",
+      "source_id": "s5",
+      "source_url": "https://gamerant.com/sony-suing-us-government/",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Game Rant: another PlayStation price hike taking place in April 2026; the latter was due to the ongoing DRAM shortage.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "A federal judge in the Northern District of California dismissed the class action, saying plaintiffs were not entitled to a share of Sony's refunds; plaintiffs may file an amended complaint.",
+      "source_id": "s7",
+      "source_url": "https://fortune.com/2026/12/21/sony-500-million-tariff-refunds-lawsuit-none-to-playstation-ps5-customers",
+      "source_date": "2026-12-21",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Fortune: Judge Charles Breyer agreed to dismiss the class action; Court disagrees plaintiffs entitled to a share; Plaintiffs will be able to file an amended lawsuit.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Sony's complaint says defendants have not refunded all IEEPA duties and may seek to limit refunds.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes the complaint.",
+      "quote": "Defendants have not yet refunded all IEEPA duties paid by Plaintiffs despite the Supreme Court’s decision in Learning Resources."
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "The complaint says defendants may not intend to refund IEEPA tariffs with interest on all entries.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku quotes the complaint.",
+      "quote": "Defendants may not intend to refund IEEPA tariffs, with interest, on all entries made by Plaintiffs, but may instead seek to limit refunds"
+    },
+    {
+      "id": "c16",
+      "kind": "fact",
+      "claim": "Sony blamed the August 2025 PS5 price increase on a challenging economic environment.",
+      "source_id": "s1",
+      "source_url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "source_date": "2026-12-31T15:15:46+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Kotaku.",
+      "quote": "a challenging economic environment"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

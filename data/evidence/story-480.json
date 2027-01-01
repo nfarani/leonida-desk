@@ -1,0 +1,255 @@
+{
+  "packet_id": "story-480",
+  "story_id": 480,
+  "parent_event_id": null,
+  "story_ids": [
+    480
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2027-01-01T07:06:54+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 480,
+      "publisher": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR080ZDFUOEpiTlc5NVJUUlExXzFpODd1ZFNGbjV3cFJoYW1YQ3pnMmJnSkhqV05zNXB2ZEVVQ3pTSnp3UDVYckxOcjAtaWtiYUZtZVpBM3MwXy14dTlwRHE0Z0h1eHNGOG92SGJ2VDZaNVhneWhOd0JUVjBlR3d4cGI1Y0ZtLUpCSVljTWYyWFR1eHloUkd0aDJrMnBEZDctSVE?oc=5",
+      "title": "GTA 6 Reportedly Generates $5.7 Billion in Total Revenue",
+      "published_at": "2026-12-31T14:16:09+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 480,
+      "publisher": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "title": "GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days",
+      "published_at": "2026-12-31T14:45:54+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:07:50+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 480,
+      "publisher": "Forex Factory",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjl0Tlo5MlA1NEpINW9jbVY3MFJyVGdWV1lvTVl2d1dMSkh4SW1KQTBMMVp0MEFrSDZzNmE2WGNZLUNwZU5ySzI0TUpqZFF4Qk05NTEwNzdIdmtfZXJVQlplSW5xS2NLOTNjMUxSNnQ4RFMxMk9ZQ05OWExhQ2czU2pmYm5VRnlD0gGOAUFVX3lxTE9oSkVGbnZzUkJrZUU3VmFKMHRCb2JIZkI2V21nSlNRdnlCX1NPN3pjOGo0bFU1cE1ZdWhmUEowN1BDTHZnSWU5a1RMQ3RocDFVZUZvaUhVdHkyY2lZOTRIREYtQThKcEZXRzZ2SGI3eXBKVjNqMk9RZVAxcW1hMFp2Vnh4TDNDVURMX041U3c?oc=5",
+      "title": "GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days",
+      "published_at": "2026-12-31T19:09:00+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 480,
+      "publisher": "gamesbeat.com",
+      "url": "https://gamesbeat.com/gta-vi-reaches-65-4-million-sales-with-estimated-revenue-approaching-6-billion/",
+      "title": "GTA VI reaches 65.4 million sales, with estimated revenue approaching $6 billion",
+      "published_at": "2026-12-31",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:07:40+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s5",
+      "story_id": 480,
+      "publisher": "geekradar.co",
+      "url": "https://geekradar.co/article/gta-vi-retail-sales-take-two-quarter-end",
+      "title": "What GTA VI's estimated $5.7 billion can tell us about Take-Two's quarter",
+      "published_at": "2026-12-31",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:07:40+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s6",
+      "story_id": 480,
+      "publisher": "thetab.com",
+      "url": "https://thetab.com/2026/12/23/a-full-breakdown-of-how-much-money-gta-6-has-made-in-its-first-month",
+      "title": "A full breakdown of how much money GTA 6 has made in its first month",
+      "published_at": "2026-12-23",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:07:40+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "IGN published a piece headlined: GTA 6 Reportedly Generates $5.7 Billion in Total Revenue",
+      "source_id": "s1",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR080ZDFUOEpiTlc5NVJUUlExXzFpODd1ZFNGbjV3cFJoYW1YQ3pnMmJnSkhqV05zNXB2ZEVVQ3pTSnp3UDVYckxOcjAtaWtiYUZtZVpBM3MwXy14dTlwRHE0Z0h1eHNGOG92SGJ2VDZaNVhneWhOd0JUVjBlR3d4cGI1Y0ZtLUpCSVljTWYyWFR1eHloUkd0aDJrMnBEZDctSVE?oc=5",
+      "source_date": "2026-12-31T14:16:09+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "GTA 6 Reportedly Generates $5.7 Billion in Total Revenue IGN India",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "VICE published a piece headlined: GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "source_date": "2026-12-31T14:45:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days VICE",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Forex Factory published a piece headlined: GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjl0Tlo5MlA1NEpINW9jbVY3MFJyVGdWV1lvTVl2d1dMSkh4SW1KQTBMMVp0MEFrSDZzNmE2WGNZLUNwZU5ySzI0TUpqZFF4Qk05NTEwNzdIdmtfZXJVQlplSW5xS2NLOTNjMUxSNnQ4RFMxMk9ZQ05OWExhQ2czU2pmYm5VRnlD0gGOAUFVX3lxTE9oSkVGbnZzUkJrZUU3VmFKMHRCb2JIZkI2V21nSlNRdnlCX1NPN3pjOGo0bFU1cE1ZdWhmUEowN1BDTHZnSWU5a1RMQ3RocDFVZUZvaUhVdHkyY2lZOTRIREYtQThKcEZXRzZ2SGI3eXBKVjNqMk9RZVAxcW1hMFp2Vnh4TDNDVURMX041U3c?oc=5",
+      "source_date": "2026-12-31T19:09:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days Forex Factory",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Alinea Analytics estimates GTA VI had generated $5.7 billion in worldwide revenue as of December 28, 2026, per a December 29 report.",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "source_date": "2026-12-31T14:45:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE: as of December 28, 2026 GTA 6 has reportedly generated $5.7 billion; figures from a December 29 Alinea Analytics report.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Alinea estimates GTA VI has sold 65.4 million copies on PS5 and Xbox Series X|S as of December 28, 5.4 million more than its 60 million estimate for December 10.",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "source_date": "2026-12-31T14:45:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE: 65.4 million copies as of Dec 28; 5.4 million more since the 60 million milestone on Dec 10.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Alinea estimates about 2.5 million copies sold between December 22 and 28, generating $203.9 million, with 751,000 copies on Boxing Day alone.",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "source_date": "2026-12-31T14:45:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE: approx 2.5 million copies Dec 22-28 and $203.9 million; 751,000 copies sold on Boxing Day.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Christmas-week revenue was 67% higher than the previous week, and about 3.6 times the other four games in Alinea's ranking combined.",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "source_date": "2026-12-31T14:45:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE: GTA 6 generated 67% more revenue than previous week and about 3.6 times as much as the other four games in the rankings combined.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Alinea's figures are estimates of gross game sales revenue based on retail pricing; Rockstar and Take-Two have not confirmed the $5.7 billion figure.",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "source_date": "2026-12-31T14:45:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE: Alinea figures are estimates of gross game sales revenue based on retail pricing; not officially confirmed by Rockstar or Take-Two.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "GTA VI is yet to launch on PC and has no online multiplayer mode yet; VICE notes GTA V had reportedly generated $6 billion by April 2018.",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "source_date": "2026-12-31T14:45:54+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "VICE: without a PC port or its online multiplayer mode; GTA V reportedly $6 billion by April 2018, more than four and a half years after release.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The $5.7 billion is estimated revenue, not necessarily the amount Rockstar or Take-Two receive after platform fees, taxes, distribution costs and other deductions.",
+      "source_id": "s4",
+      "source_url": "https://gamesbeat.com/gta-vi-reaches-65-4-million-sales-with-estimated-revenue-approaching-6-billion/",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "GamesBeat: reported $5.7 billion relates to estimated revenue rather than necessarily the amount received by Rockstar or Take-Two after platform fees, taxes, distribution costs and other deductions.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Take-Two's quarter ends December 31, and Alinea's estimate stops three days before it; Take-Two's November guidance for the quarter was $3.27 billion to $3.42 billion in net revenue for the whole company.",
+      "source_id": "s5",
+      "source_url": "https://geekradar.co/article/gta-vi-retail-sales-take-two-quarter-end",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Geek Radar: December 31 closes the reporting period; Alinea's estimate stops three days before quarter end; November forecast US$3.27 billion to US$3.42 billion in quarterly net revenue for the entire company.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Take-Two's official figures measure different things from Alinea's: the $3.79 billion launch figure is retail sales described as an estimate, and the company records what it receives from storefronts such as PlayStation Network.",
+      "source_id": "s5",
+      "source_url": "https://geekradar.co/article/gta-vi-retail-sales-take-two-quarter-end",
+      "source_date": "2026-12-31",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Geek Radar: Take-Two's November 20 release calls its US$3.79 billion figure retail sales and identifies it as an estimate; under arrangements with PSN and Xbox Live it records the consideration it receives from the storefront.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Take-Two officially reported 32.5 million copies sold before release and $3.79 billion in day-one retail sales; GTA VI launched November 19.",
+      "source_id": "s6",
+      "source_url": "https://thetab.com/2026/12/23/a-full-breakdown-of-how-much-money-gta-6-has-made-in-its-first-month",
+      "source_date": "2026-12-23",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Tab: GTA 6 arrived 19 November; 32.5 million pre-orders confirmed by Take-Two; $3.79 billion first day per official statistics.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Alinea's earlier estimates were $4.7 billion on November 26, $5 billion on December 2 and $5.4 billion on December 14.",
+      "source_id": "s6",
+      "source_url": "https://thetab.com/2026/12/23/a-full-breakdown-of-how-much-money-gta-6-has-made-in-its-first-month",
+      "source_date": "2026-12-23",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Tab: Alinea: $4.7 billion on 26th November, $5 billion by 2nd December, $5.4 billion as of 14th December.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

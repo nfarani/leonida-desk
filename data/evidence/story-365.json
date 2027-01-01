@@ -1,0 +1,196 @@
+{
+  "packet_id": "story-365",
+  "story_id": 365,
+  "parent_event_id": null,
+  "story_ids": [
+    365
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2027-01-01T07:08:53+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 365,
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "title": "The TVs from CES 2027 that have been announced so far",
+      "published_at": "2026-12-30T23:04:48+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:09:03+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 365,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/ces-2027-what-to-expect-3748244",
+      "title": "CES 2027: What to expect from the world’s biggest tech expo?",
+      "published_at": "2026-12-31T07:47:05+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 365,
+      "publisher": "Engadget",
+      "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+      "title": "The TVs from CES 2027 that have been announced so far",
+      "published_at": "2026-12-30",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:08:53+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s4",
+      "story_id": 365,
+      "publisher": "gizmochina.com",
+      "url": "https://www.gizmochina.com/2026/12/23/tcl-will-debut-a-115-inch-sqd-mini-led-tv-at-ces-2027/",
+      "title": "TCL will debut a 115-inch SQD-Mini LED TV at CES 2027",
+      "published_at": "2026-12-23",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:08:53+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Engadget published a piece headlined: The TVs from CES 2027 that have been announced so far",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "source_date": "2026-12-30T23:04:48+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: CES 2027: What to expect from the world’s biggest tech expo?",
+      "source_id": "s2",
+      "source_url": "https://androidauthority.com/ces-2027-what-to-expect-3748244",
+      "source_date": "2026-12-31T07:47:05+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "From CES itself to potential announcements, here's what you need to know.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "CES 2027 formally starts January 6, and Engadget says TV makers are going all in on Micro RGB (also branded RGB Mini LED) this year.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "source_date": "2026-12-30T23:04:48+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: formal start of the show on January 6; this year TV makers are going all in on the hot new panel type, Micro RGB.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "LG announced the Quad Color Micro RGB AI TV, a 116-inch panel with a four-color RGBC backlight that adds cyan, covering up to 130 percent of BT.2020 per LG, with up to 180Hz variable refresh rate and the Alpha 11 AI Processor 27.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "source_date": "2026-12-30T23:04:48+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: 116-inch panel, Ultra Density RGB Color Tech with Quad Color Enhancer, RGBC; up to 130 percent of BT.2020 according to LG; VRR up to 180Hz; Alpha 11 AI Processor 27.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "LG will use the RGBC system in its LG Micro RGB evo AI TV lineup and will share more at its January 5 press conference.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "source_date": "2026-12-30T23:04:48+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: four-color RGBC system will also be used in the more approachable LG Micro RGB evo AI TV lineup; press conference on January 5.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Hisense's Multi-Primary RGB Mini LED TV adds cyan to red, green and blue; Hisense calls it the biggest leap in TV color since BT.2020; its press conference is January 5.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "source_date": "2026-12-30T23:04:48+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: Hisense Multi-Primary RGB Mini LED TV introduces cyan; quote from company; press conference January 5; Engadget says we need to see it in person.",
+      "quote": "the biggest leap in TV color since BT.2020 was published"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "TCL will show a new 115-inch SQD-Mini LED TV; TCL has shared little about what improves, and the 2026 models used Super Quantum Dots, a CSOT UltraColor Filter and a Color Purity Algorithm.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "source_date": "2026-12-30T23:04:48+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: TCL has already announced a new 115-inch SQD-Mini LED TV; TCL has shared little; original used Deep Color System combining those.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Samsung has only confirmed AI-powered TVs to be shown at its The First Look event on January 4; Samsung Display will show a QD-OLED panel reaching 5,200 nits, up from 4,500 nits, in an 83-inch size plus 55, 65 and 77-inch.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "source_date": "2026-12-30T23:04:48+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: Samsung The First Look January 4; Samsung Display new QD-OLED panel 5,200 nits peak brightness, 83-inch, previous high 4,500 nits, 55/65/77 sizes; panels do not guarantee what Samsung will sell.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Samsung announced a new flagship HW-Q1000J soundbar with dual subwoofers and AI-assisted dynamic bass control.",
+      "source_id": "s1",
+      "source_url": "https://engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "source_date": "2026-12-30T23:04:48+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Engadget: new flagship HW-Q1000J soundbar includes dual subwoofers and AI-assisted dynamic bass control.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "TCL's 2026 X11L SQD-Mini LED TVs came in 75, 85 and 98 inches; TCL has not revealed peak brightness, dimming zones, model name or pricing for the 115-inch set.",
+      "source_id": "s4",
+      "source_url": "https://www.gizmochina.com/2026/12/23/tcl-will-debut-a-115-inch-sqd-mini-led-tv-at-ces-2027/",
+      "source_date": "2026-12-23",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gizmochina: X11L in 75-inch, 85-inch and 98-inch; details such as peak brightness, local dimming zones, model name and pricing remain under wraps.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "TCL will also show what it calls the world's first SQD-Mini LED monitor and the 32X3B OLED+ monitor; CES 2027 runs January 6 to 9 in Las Vegas.",
+      "source_id": "s4",
+      "source_url": "https://www.gizmochina.com/2026/12/23/tcl-will-debut-a-115-inch-sqd-mini-led-tv-at-ces-2027/",
+      "source_date": "2026-12-23",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Gizmochina: teasing world's first SQD-Mini LED monitor alongside the TCL 32X3B OLED+ Monitor; CES 2027 runs from January 6 to 9 in Las Vegas.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

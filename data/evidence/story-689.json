@@ -1,0 +1,253 @@
+{
+  "packet_id": "story-689",
+  "story_id": 689,
+  "parent_event_id": null,
+  "story_ids": [
+    689
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "HIGH_CONFIDENCE_REPORT",
+  "built_at": "2027-01-01T07:09:21+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 689,
+      "publisher": "Variety",
+      "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254",
+      "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+      "published_at": "2027-01-01T05:20:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 689,
+      "publisher": "Deadline",
+      "url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "title": "Alicia Keys Returns To Host 2027 Grammys On ABC",
+      "published_at": "2027-01-01T05:20:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:09:30+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 689,
+      "publisher": "Billboard",
+      "url": "https://billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685",
+      "title": "Alicia Keys Set to Host 2027 Grammys",
+      "published_at": "2027-01-01T05:20:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 689,
+      "publisher": "Rolling Stone (music)",
+      "url": "https://rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964",
+      "title": "Alicia Keys to Host 2027 Grammys",
+      "published_at": "2027-01-01T05:20:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 689,
+      "publisher": "The Hollywood Reporter",
+      "url": "https://hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483",
+      "title": "Alicia Keys to Return as Host of the 2027 Grammys",
+      "published_at": "2027-01-01T05:21:24+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-01T07:09:30+00:00",
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Variety published a piece headlined: Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+      "source_id": "s1",
+      "source_url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019 and 2020. The announcement came shortly into the new year on the east coast, […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Deadline published a piece headlined: Alicia Keys Returns To Host 2027 Grammys On ABC",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came just after midnight Friday, live on ABC and […]",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Billboard published a piece headlined: Alicia Keys Set to Host 2027 Grammys",
+      "source_id": "s3",
+      "source_url": "https://billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Keys will become the first woman to host Music’s Biggest Night three times.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "Rolling Stone (music) published a piece headlined: Alicia Keys to Host 2027 Grammys",
+      "source_id": "s4",
+      "source_url": "https://rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Music's Biggest Night gig arrives during busy week that will see Keys perform during Super Bowl pregame and release new album Lovers Rose with husband Swizz Beatz",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "The Hollywood Reporter published a piece headlined: Alicia Keys to Return as Host of the 2027 Grammys",
+      "source_id": "s5",
+      "source_url": "https://hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483",
+      "source_date": "2027-01-01T05:21:24+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The 17-time Grammy winner served as the host of music's biggest night in 2019 and 2020.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Alicia Keys will host the 2027 Grammys, her third time after 2019 and 2020; the announcement came just after midnight on Dick Clark's New Year's Rockin' Eve.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: third time as host, after 2019 and 2020 on CBS; announcement just after midnight Friday live on ABC and Disney+ during Rockin' Eve.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The 2027 Grammys air live on ABC, Disney+ and Hulu from Crypto.com Arena in Los Angeles on Sunday, February 7, 2027 at 7 p.m. ET, returning to ABC for the first time since 1972.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: return to ABC for the first time since 1972; live across ABC, Disney+ and Hulu from Crypto.com Arena Sunday Feb. 7 2027 7 p.m. ET/4 p.m. PT.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Fulwell Entertainment produces the telecast for the Recording Academy, with Ben Winston, Raj Kapoor and Jesse Collins as executive producers.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: produced by Fulwell Entertainment for the Recording Academy, with Ben Winston, Raj Kapoor and Jesse Collins serving as executive producers.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Raye leads the 2027 nominations with 11 and Rosalia has nine.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: Leading the 2027 Grammy nominations are Raye with 11 noms and Rosalia with nine.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Keys and Swizz Beatz release their first joint album, Lovers Rose, on February 5, and Keys performs at the Super Bowl LXI opening ceremony on February 14 at SoFi Stadium.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline: On Friday, Feb. 5 release Lovers Rose; a week after hosting, on Feb. 14, Keys will perform at the Super Bowl LXI opening ceremony at SoFi Stadium with a special appearance by Swizz Beatz.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Keys said the Grammys have been part of her story since she was 21 and that hosting in the same week as the album release feels full circle.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline quotes Keys.",
+      "quote": "The Grammys have been part of my story since I was 21 years old, and every time I walk onto that stage, I feel something special"
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Recording Academy CEO Harvey Mason jr. welcomed Keys back as host.",
+      "source_id": "s2",
+      "source_url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894",
+      "source_date": "2027-01-01T05:20:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Deadline quotes Mason jr.",
+      "quote": "We’re thrilled to welcome the incredibly talented Alicia Keys back as host of the 2027 Grammys"
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Keys is a 17-time Grammy winner who won five in a single night at 21 and has performed on the Grammy stage nine times.",
+      "source_id": "s5",
+      "source_url": "https://hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483",
+      "source_date": "2027-01-01T05:21:24+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: she's a 17-time Grammy winner who won five Grammys in a single night at the age of 21 and performed on the Grammy stage nine times.",
+      "quote": null
+    },
+    {
+      "id": "c14",
+      "kind": "fact",
+      "claim": "Trevor Noah hosted the Grammys from 2021 to 2026; when Keys hosted in 2020 she presided over the ceremony hours after Kobe Bryant died.",
+      "source_id": "s5",
+      "source_url": "https://hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483",
+      "source_date": "2027-01-01T05:21:24+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: Trevor Noah emceed from 2021-2026; Keys presided over Staples Center ceremony just hours after Kobe Bryant died.",
+      "quote": null
+    },
+    {
+      "id": "c15",
+      "kind": "fact",
+      "claim": "In the announcement video Keys said she is going to host the 2027 Grammys, and she and Swizz Beatz referred to themselves as the Deans.",
+      "source_id": "s5",
+      "source_url": "https://hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483",
+      "source_date": "2027-01-01T05:21:24+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "THR: I didn't know I was going to do this again; Keys and Swizz Beatz referred to themselves as the Deans.",
+      "quote": "I didn’t know I was going to do this again"
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
