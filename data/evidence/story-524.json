@@ -1,0 +1,170 @@
+{
+  "packet_id": "story-524",
+  "story_id": 524,
+  "parent_event_id": null,
+  "story_ids": [
+    524
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2027-01-02T07:08:24+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 524,
+      "publisher": "VGC",
+      "url": "https://videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed",
+      "title": "‘I’m doing fine’: Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots",
+      "published_at": "2027-01-01T15:03:05+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:08:33+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 524,
+      "publisher": "automaton-media.com",
+      "url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+      "title": "Nagoshi Studio had Gang of Dragon alpha version ready right before its closure, Toshihiro Nagoshi reveals",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:08:33+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "VGC published a piece headlined: ‘I’m doing fine’: Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed",
+      "source_date": "2027-01-01T15:03:05+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Like A Dragon series creator apologizes for not being able to deliver Gang of Dragon",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Nagoshi spoke for the first time since his NetEase-backed studio's closure was confirmed, on a Famitsu live stream, after NetEase pulled funding for Gang of Dragon.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed",
+      "source_date": "2027-01-01T15:03:05+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC opening paragraph and stream paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "Nagoshi Studio was formed in 2021 and announced Gang of Dragon in December 2025; NetEase reportedly told the studio it would cut funding, and the closure was confirmed by November.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed",
+      "source_date": "2027-01-01T15:03:05+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC background paragraph.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Nagoshi said 'One could say too many things happened [this year], but I'm doing fine' and apologised for not delivering Gang of Dragon.",
+      "source_id": "s2",
+      "source_url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Both VGC and Automaton quote this, translated via Automaton.",
+      "quote": "One could say too many things happened [this year], but I'm doing fine"
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "Around four and a half years into development the team already had an alpha version of Gang of Dragon, according to Nagoshi; the trailer shown at last year's Game Awards was the only release.",
+      "source_id": "s2",
+      "source_url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Automaton.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Nagoshi said 'To be completely honest, I really did want to see [Gang of Dragon] through to the end.'",
+      "source_id": "s2",
+      "source_url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Automaton quote.",
+      "quote": "I really did want to see [GANG OF DRAGON] through to the end"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Nagoshi did not explain how the studio shut down or what happened to the game, but said he might talk about it in future.",
+      "source_id": "s2",
+      "source_url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Automaton/VGC.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Famitsu roundtable was broadcast on December 27 via Famitsu's YouTube and NicoNico channels, alongside Hideki Kamiya, Katsuhiro Harada, Kazutaka Kodaka and Kotaro Uchikoshi.",
+      "source_id": "s2",
+      "source_url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Automaton intro.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Nagoshi said he is doing something akin to freelance work, and is also planning to explore fields other than game creation, including nurturing young talent; it may be some time before he announces anything.",
+      "source_id": "s2",
+      "source_url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Automaton.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "In a Famitsu feature published December 25, Nagoshi named 'returning to one's roots' as his motto for 2027, aiming to reexamine his experience and deliver works that bring joy to others in a way that's authentically his own.",
+      "source_id": "s2",
+      "source_url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Automaton and VGC.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "Bloomberg earlier reported NetEase cut funding after finding the project needed an additional 7 billion yen (about $44.4 million) to reach completion.",
+      "source_id": "s1",
+      "source_url": "https://videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed",
+      "source_date": "2027-01-01T15:03:05+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

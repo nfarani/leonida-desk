@@ -1,0 +1,183 @@
+{
+  "packet_id": "story-576",
+  "story_id": 576,
+  "parent_event_id": null,
+  "story_ids": [
+    576
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2027-01-02T07:06:30+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 576,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "title": "It's happening! Skyblivion finally has a release date",
+      "published_at": "2027-01-01T17:50:25+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:07:21+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 576,
+      "publisher": "skyblivion.com",
+      "url": "https://skyblivion.com/dev_diary/skyblivion-summit/",
+      "title": "Skyblivion Summit: Release Date Revealed & Final Developer Diary",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:07:10+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 576,
+      "publisher": "godisageek.com",
+      "url": "https://godisageek.com/2026/12/skyblivion-release-date-q1-2027/",
+      "title": "Skyblivion Locks In Q1 2027 Launch as Team Plans Release Date Reveal",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:07:11+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: It's happening! Skyblivion finally has a release date",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "source_date": "2027-01-01T17:50:25+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "Skyblivion launches on March 20, 2027, according to the project's own final developer diary post dated January 1, 2027.",
+      "source_id": "s2",
+      "source_url": "https://skyblivion.com/dev_diary/skyblivion-summit/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The Skyblivion Summit post says the mod launches on March 20th, 2027.",
+      "quote": "when Skyblivion launches on March 20th, 2027"
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "The date matches the anniversary of Oblivion's original launch on March 20, 2006, per PC Gamer.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "source_date": "2027-01-01T17:50:25+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer notes Oblivion launched March 20, 2006 and the date was not random.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "The final developer diary includes over half an hour of new footage.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "source_date": "2027-01-01T17:50:25+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer says there is over a half hour of new footage in the final developer diary.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The project began remaking Oblivion in the Skyrim engine in 2012.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "source_date": "2027-01-01T17:50:25+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: mod that began remaking The Elder Scrolls 4: Oblivion in the Skyrim engine in 2012.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The project lead says nothing in Skyblivion is procedurally generated; every flower, shrub, stone, mudcrab and bandit was hand-placed.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "source_date": "2027-01-01T17:50:25+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer quotes the project lead on hand-placed landscaping.",
+      "quote": "Nothing in Skyblivion is procedurally generated"
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Cities, forts and dungeons have been expanded and rebuilt, every item recreated from scratch, and all original quests are present with enhancements, such as challenging former arena champions after becoming arena champion.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "source_date": "2027-01-01T17:50:25+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer describes expanded cities, forts, dungeons, recreated items, and an extended Imperial City arena questline.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The team also plans to recreate all nine pieces of Oblivion DLC, including the Shivering Isles expansion, after launch.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "source_date": "2027-01-01T17:50:25+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer: launch isn't the end; team plans to recreate all nine DLC pieces including Shivering Isles.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "The team announced on November 30, 2026 that it had locked in a Q1 2027 release, and the mod was previously moved from 2025 to 2026 on December 3, 2025.",
+      "source_id": "s3",
+      "source_url": "https://godisageek.com/2026/12/skyblivion-release-date-q1-2027/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "God Is a Geek: window revealed on X on Nov 30, 2026; on Dec 3, 2025 target moved into 2026.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Skyblivion is free and is listed on GOG for Windows PC; players need Oblivion Game of the Year Edition Deluxe and Skyrim Special Edition.",
+      "source_id": "s3",
+      "source_url": "https://godisageek.com/2026/12/skyblivion-release-date-q1-2027/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "God Is a Geek cites the GOG listing: free, Windows, requires both games.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "PC Gamer notes Oblivion Remastered (2025) already exists, but with a performance cost and a dollar cost.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "source_date": "2027-01-01T17:50:25+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer compares footage to Oblivion: Remastered, mentions optimization complaints.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

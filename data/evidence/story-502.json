@@ -1,0 +1,183 @@
+{
+  "packet_id": "story-502",
+  "story_id": 502,
+  "parent_event_id": null,
+  "story_ids": [
+    502
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2027-01-02T07:09:10+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 502,
+      "publisher": "PC Gamer",
+      "url": "https://pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:10:00+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 502,
+      "publisher": "VGC",
+      "url": "https://videogameschronicle.com/news/take-two-files-subpoenas-to-microsoft-and-discord-in-hunt-for-gta-6-leaker/",
+      "title": "Take-Two files subpoenas asking Microsoft and Discord for records in hunt for GTA 6 leaker",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:10:00+00:00",
+      "note": "added from a web search"
+    },
+    {
+      "id": "s3",
+      "story_id": 502,
+      "publisher": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/with-gta-6-leaker-hunt-rapidly-evolving-take-two-asks-court-to-keep-latest-subpoena-request-sealed-to-avoid-tipping-off-leakers/",
+      "title": "With GTA 6 leaker hunt rapidly evolving, Take-Two asks court to keep latest subpoena request sealed",
+      "published_at": null,
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:10:00+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "PC Gamer published a piece headlined: Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
+      "source_date": "2027-01-01T14:00:00+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "fact",
+      "claim": "PC Gamer says the leaker known as Cyberleek is still at large, four months after two clips resembling GTA 6 and purported map screenshots appeared online on August 18.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
+      "source_date": "2027-01-01T14:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer column.",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "fact",
+      "claim": "PC Gamer says Cyberleek posted a manifesto, sold a crypto token, went quiet after cash was withdrawn on August 27, and returned in October with a 25-minute video.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
+      "source_date": "2027-01-01T14:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer column.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "According to PC Gamer, on November 19, the console release date, Cyberleek claimed to drop a near-complete build of the Xbox version and promised an executable release on November 23.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
+      "source_date": "2027-01-01T14:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer column.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "PC Gamer notes Take-Two reported $3.79 billion in day-one retail sales for GTA 6 and says the PC release, still to come, leaves more potential for trouble.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
+      "source_date": "2027-01-01T14:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer column.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "PC Gamer says Take-Two asked to keep an August subpoena request sealed to avoid tipping off its target, and compares the case to D.B. Cooper while saying it expects Cyberleek will likely eventually be caught.",
+      "source_id": "s1",
+      "source_url": "https://pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
+      "source_date": "2027-01-01T14:00:00+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer column opinion, attributed.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "Take-Two filed subpoenas in the Southern District of New York on August 20 asking Microsoft and Discord for records tied to the cyberleek persona, as reported by Kotaku and VGC.",
+      "source_id": "s2",
+      "source_url": "https://videogameschronicle.com/news/take-two-files-subpoenas-to-microsoft-and-discord-in-hunt-for-gta-6-leaker/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Discord request sought identifying information for accounts in certain servers from June 1, 2026 to present.",
+      "source_id": "s2",
+      "source_url": "https://videogameschronicle.com/news/take-two-files-subpoenas-to-microsoft-and-discord-in-hunt-for-gta-6-leaker/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "VGC.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "A later August 28 filing, reported via TorrentFreak, was narrower: Take-Two said it had identified one additional Discord user, and its investigation was 'rapidly evolving and ongoing'; details of that filing were sealed.",
+      "source_id": "s3",
+      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/with-gta-6-leaker-hunt-rapidly-evolving-take-two-asks-court-to-keep-latest-subpoena-request-sealed-to-avoid-tipping-off-leakers/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "PC Gamer updated that a judge granted Take-Two's request for the new Discord subpoena and appeared set to grant the request to keep it sealed.",
+      "source_id": "s3",
+      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/with-gta-6-leaker-hunt-rapidly-evolving-take-two-asks-court-to-keep-latest-subpoena-request-sealed-to-avoid-tipping-off-leakers/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer update.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "PC Gamer says subsequent subpoenas seeking similar information were filed with X and YouTube.",
+      "source_id": "s3",
+      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/with-gta-6-leaker-hunt-rapidly-evolving-take-two-asks-court-to-keep-latest-subpoena-request-sealed-to-avoid-tipping-off-leakers/",
+      "source_date": null,
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "PC Gamer.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

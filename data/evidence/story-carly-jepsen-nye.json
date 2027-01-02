@@ -1,0 +1,235 @@
+{
+  "packet_id": "story-carly-jepsen-nye",
+  "story_id": 506,
+  "parent_event_id": 506,
+  "story_ids": [
+    506,
+    513,
+    602
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2027-01-02T07:09:10+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 506,
+      "publisher": "Rolling Stone (music)",
+      "url": "https://rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289",
+      "title": "Watch Carly Rae Jepsen Perform \u2018GTA 6\u2019 Hit \u2018Run Away With Me\u2019 for \u2018New Year\u2019s Rockin\u2019 Eve\u2019",
+      "published_at": "2027-01-01T14:11:52+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:09:24+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 506,
+      "publisher": "Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkpxMWx4UDQzM0l1d09CbWRnUjVNb0V2c2NGeTFzZ1BKTlJXSktkbUtRQV9kZGNkSXZ4dER1aG5uLUU1VEJsT3RwS1NDWXNHNGhWNzgzaGl6WkpYQWhUVjRZWXhHZ0NmTnBicjA2QUpjRDFpdWhpaV92QWdmLUZlTFRNWEgzbElFSURzZVY1bDRCblpvaW9PaHNlU1FNLUxYWFhRZmhnZl9SNEU?oc=5",
+      "title": "Why did Carly Rae Jepsen sing 'Run Away With Me' on New Year's Rockin' Eve? GTA 6 brought it back",
+      "published_at": "2027-01-01T14:44:15+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 506,
+      "publisher": "KeenGamer",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN25HVkd0N1dlc3ZGQlBEN3lodXlRRlcxN29qX2xkOENwOHNmRXhNVXQ3WXctLWsxWThJVUFoZGI5ZHVkM0s0d0RZMlBLbjk0LUkzTG5pZERnYmUwT3BvaEpvQkhOM3hBLUM2N2FmNElxVFdPOEExYXQtZ0JCdE9fTndwT1dmV0VydGJVVnAzZjNyOFMyXzdocnVhUUdCS3UyUkJVVXRGOWc0N3hhY1E?oc=5",
+      "title": "Carly Rae Jepsen Performs GTA 6 Hit \"Run Away With Me\" in Times Square",
+      "published_at": "2027-01-01T20:31:31+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s4",
+      "story_id": 513,
+      "publisher": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wQnViWG5vNTNWOTJJR0ZSX1U1bWdHLXFmLUZ4LS1ITlBlbmVtekRMR1JBZTZsYXhUOFRWOFNVdDAwc3ZvNVpRYzBGM0l5a2RjZklWVm9mLVlzUlI3aHVDczl2Wm5LX25MOUYyZA?oc=5",
+      "title": "Carly Rae Jepsen GTA 6 Song Explained \u2013 Why It\u2019s Trending Again",
+      "published_at": "2027-01-01T14:30:38+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s5",
+      "story_id": 602,
+      "publisher": "International Business Times UK",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTVXaGN2S3NXQnFMbTRieTk3czVQS2hNS0RkMmJMZHdCSW9uYXRjSGxlQjE4cGhwQ2d1NUI3NTBnUXl4anp0cWY1cVVGNHA3SG44Uy1DRVNBeWJzanRSUkxUdzM1ODZ2MUl0MzhhNlBFQ2xPYUtxODI5cWNFS0ZUbHpmOA?oc=5",
+      "title": "From 'GTA VI' To Times Square: How an 11-Year-Old Carly Rae Jepsen Anthem Stole New Year's Eve 2027",
+      "published_at": "2027-01-01T19:11:47+00:00",
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    },
+    {
+      "id": "s6",
+      "story_id": 506,
+      "publisher": "secretnyc.co",
+      "url": "https://secretnyc.co/carly-rae-jepsen-run-away-with-me-times-square/",
+      "title": "Carly Rae Jepsen to perform Run Away With Me in Times Square (SecretNYC)",
+      "published_at": null,
+      "tier": 3,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:09:24+00:00",
+      "note": "added from a web search"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "Rolling Stone (music) published a piece headlined: Watch Carly Rae Jepsen Perform \u2018GTA 6\u2019 Hit \u2018Run Away With Me\u2019 for \u2018New Year\u2019s Rockin\u2019 Eve\u2019",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289",
+      "source_date": "2027-01-01T14:11:52+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "The musician closes out a stellar year, releasing new album Day and Night and having an older song climb the charts",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "Nacionale published a piece headlined: Why did Carly Rae Jepsen sing 'Run Away With Me' on New Year's Rockin' Eve? GTA 6 brought it back",
+      "source_id": "s2",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkpxMWx4UDQzM0l1d09CbWRnUjVNb0V2c2NGeTFzZ1BKTlJXSktkbUtRQV9kZGNkSXZ4dER1aG5uLUU1VEJsT3RwS1NDWXNHNGhWNzgzaGl6WkpYQWhUVjRZWXhHZ0NmTnBicjA2QUpjRDFpdWhpaV92QWdmLUZlTFRNWEgzbElFSURzZVY1bDRCblpvaW9PaHNlU1FNLUxYWFhRZmhnZl9SNEU?oc=5",
+      "source_date": "2027-01-01T14:44:15+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Why did Carly Rae Jepsen sing 'Run Away With Me' on New Year's Rockin' Eve? GTA 6 brought it back Nacionale",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "KeenGamer published a piece headlined: Carly Rae Jepsen Performs GTA 6 Hit \"Run Away With Me\" in Times Square",
+      "source_id": "s3",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN25HVkd0N1dlc3ZGQlBEN3lodXlRRlcxN29qX2xkOENwOHNmRXhNVXQ3WXctLWsxWThJVUFoZGI5ZHVkM0s0d0RZMlBLbjk0LUkzTG5pZERnYmUwT3BvaEpvQkhOM3hBLUM2N2FmNElxVFdPOEExYXQtZ0JCdE9fTndwT1dmV0VydGJVVnAzZjNyOFMyXzdocnVhUUdCS3UyUkJVVXRGOWc0N3hhY1E?oc=5",
+      "source_date": "2027-01-01T20:31:31+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Carly Rae Jepsen Performs GTA 6 Hit \"Run Away With Me\" in Times Square KeenGamer",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "headline",
+      "claim": "VICE published a piece headlined: Carly Rae Jepsen GTA 6 Song Explained \u2013 Why It\u2019s Trending Again",
+      "source_id": "s4",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wQnViWG5vNTNWOTJJR0ZSX1U1bWdHLXFmLUZ4LS1ITlBlbmVtekRMR1JBZTZsYXhUOFRWOFNVdDAwc3ZvNVpRYzBGM0l5a2RjZklWVm9mLVlzUlI3aHVDczl2Wm5LX25MOUYyZA?oc=5",
+      "source_date": "2027-01-01T14:30:38+00:00",
+      "verification": "SPECULATION",
+      "evidence": "Carly Rae Jepsen GTA 6 Song Explained \u2013 Why It\u2019s Trending Again VICE",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "headline",
+      "claim": "International Business Times UK published a piece headlined: From 'GTA VI' To Times Square: How an 11-Year-Old Carly Rae Jepsen Anthem Stole New Year's Eve 2027",
+      "source_id": "s5",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTVXaGN2S3NXQnFMbTRieTk3czVQS2hNS0RkMmJMZHdCSW9uYXRjSGxlQjE4cGhwQ2d1NUI3NTBnUXl4anp0cWY1cVVGNHA3SG44Uy1DRVNBeWJzanRSUkxUdzM1ODZ2MUl0MzhhNlBFQ2xPYUtxODI5cWNFS0ZUbHpmOA?oc=5",
+      "source_date": "2027-01-01T19:11:47+00:00",
+      "verification": "SPECULATION",
+      "evidence": "From 'GTA VI' To Times Square: How an 11-Year-Old Carly Rae Jepsen Anthem Stole New Year's Eve 2027 International Business Times UK",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "Carly Rae Jepsen performed 'Run Away With Me' on Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027 in Times Square; host Ryan Seacrest noted the song's surge from Grand Theft Auto VI when introducing her.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289",
+      "source_date": "2027-01-01T14:11:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone, Jan 1 2027.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The song is the lead-off track of her 2015 album Emotion and cracked the Billboard Hot 100 in early December, debuting at number 89, after the game's November release.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289",
+      "source_date": "2027-01-01T14:11:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "Jepsen had her first child in March, released double album Day and Night in September, followed by Day and Night (Continued) with eight B-sides.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289",
+      "source_date": "2027-01-01T14:11:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "She is co-writing music for the 2027 Broadway adaptation of 10 Things I Hate About You and starts her Day and Night tour in April.",
+      "source_id": "s1",
+      "source_url": "https://rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289",
+      "source_date": "2027-01-01T14:11:52+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "Rolling Stone.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "Her appearance was confirmed in a December 15, 2026 SecretNYC report, which says the song came out over a decade ago and was long considered a deep cut by fans.",
+      "source_id": "s6",
+      "source_url": "https://secretnyc.co/carly-rae-jepsen-run-away-with-me-times-square/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SecretNYC.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "SecretNYC says Grand Theft Auto VI: The Album made chart history as the first video game soundtrack to debut at number 1 on the Billboard chart; it credits the game as the catalyst for the song's Hot 100 debut.",
+      "source_id": "s6",
+      "source_url": "https://secretnyc.co/carly-rae-jepsen-run-away-with-me-times-square/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SecretNYC.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "The broadcast aired on ABC and Disney+ from 8pm ET, streaming next day on Hulu.",
+      "source_id": "s6",
+      "source_url": "https://secretnyc.co/carly-rae-jepsen-run-away-with-me-times-square/",
+      "source_date": null,
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "SecretNYC.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}

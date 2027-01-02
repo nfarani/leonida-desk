@@ -1,0 +1,205 @@
+{
+  "packet_id": "story-558",
+  "story_id": 558,
+  "parent_event_id": null,
+  "story_ids": [
+    558
+  ],
+  "angle_id": null,
+  "angle": "",
+  "editorial_bucket": null,
+  "story_label": "CREDIBLE_RUMOUR",
+  "built_at": "2027-01-02T07:06:30+00:00",
+  "sources": [
+    {
+      "id": "s1",
+      "story_id": 558,
+      "publisher": "The Verge (tech)",
+      "url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "published_at": "2027-01-01T18:03:32+00:00",
+      "tier": 1,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:07:49+00:00",
+      "note": ""
+    },
+    {
+      "id": "s2",
+      "story_id": 558,
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027",
+      "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
+      "published_at": "2027-01-01T16:49:46+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": true,
+      "opened_at": "2027-01-02T07:07:49+00:00",
+      "note": ""
+    },
+    {
+      "id": "s3",
+      "story_id": 558,
+      "publisher": "Android Authority",
+      "url": "https://androidauthority.com/google-pixel-11-price-hike-january-2027-3751268",
+      "title": "Google quietly hikes Pixel 11 prices by up to $350!",
+      "published_at": "2027-01-02T02:52:43+00:00",
+      "tier": 2,
+      "source_type": "journalism",
+      "opened": false,
+      "opened_at": null,
+      "note": ""
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "headline",
+      "claim": "The Verge (tech) published a piece headlined: Google raises Pixel 11 prices by up to $350",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_date": "2027-01-01T18:03:32+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "quote": null
+    },
+    {
+      "id": "c2",
+      "kind": "headline",
+      "claim": "9to5Google published a piece headlined: Google raises Pixel 11 prices to start 2027, up to $350 more",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027",
+      "source_date": "2027-01-01T16:49:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Google has kicked off the new year with some new price hikes on the Pixel 11 series, with some variants up by hundreds. more…",
+      "quote": null
+    },
+    {
+      "id": "c3",
+      "kind": "headline",
+      "claim": "Android Authority published a piece headlined: Google quietly hikes Pixel 11 prices by up to $350!",
+      "source_id": "s3",
+      "source_url": "https://androidauthority.com/google-pixel-11-price-hike-january-2027-3751268",
+      "source_date": "2027-01-02T02:52:43+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "Only two models in the lineup have escaped the increase in the US.",
+      "quote": null
+    },
+    {
+      "id": "c4",
+      "kind": "fact",
+      "claim": "Google raised prices across the Pixel 11 lineup by up to $350, mainly on higher-storage models.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_date": "2027-01-01T18:03:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: Google has raised prices across its Pixel 11 lineup; the 1TB Pro rose $350.",
+      "quote": null
+    },
+    {
+      "id": "c5",
+      "kind": "fact",
+      "claim": "The Pixel 11 Pro (256GB) rose from $1,099 to $1,199, the Pro (512GB) from $1,219 to $1,399 and the Pro (1TB) from $1,449 to $1,799.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_date": "2027-01-01T18:03:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge price rundown.",
+      "quote": null
+    },
+    {
+      "id": "c6",
+      "kind": "fact",
+      "claim": "The Pixel 11 Pro XL (512GB) went from $1,419 to $1,499 and the Pro XL (1TB) from $1,649 to $1,899.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_date": "2027-01-01T18:03:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge price rundown.",
+      "quote": null
+    },
+    {
+      "id": "c7",
+      "kind": "fact",
+      "claim": "The Pixel 11 Pro Fold rose to $1,999 (256GB, from $1,899), $2,199 (512GB, from $2,019) and $2,599 (1TB, from $2,249).",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_date": "2027-01-01T18:03:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge price rundown.",
+      "quote": null
+    },
+    {
+      "id": "c8",
+      "kind": "fact",
+      "claim": "The Verge ties the increase to a wave of tech price hikes as AI demand strains memory and storage markets, and notes the Pixel 11 launched at higher starting prices than the Pixel 10.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_date": "2027-01-01T18:03:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge: yet another price increase in the wave over the past year as AI demands strain memory and storage.",
+      "quote": null
+    },
+    {
+      "id": "c9",
+      "kind": "fact",
+      "claim": "Google did not immediately respond to The Verge's request for comment.",
+      "source_id": "s1",
+      "source_url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_date": "2027-01-01T18:03:32+00:00",
+      "verification": "HIGH_CONFIDENCE_REPORT",
+      "evidence": "The Verge states this.",
+      "quote": null
+    },
+    {
+      "id": "c10",
+      "kind": "fact",
+      "claim": "The new US prices are effective immediately across the Google Store; the original $899 starting price is unchanged, and increases range from $80 to $350.",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027",
+      "source_date": "2027-01-01T16:49:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google: effective immediately in the US; $899 start unchanged; +$80 to +$350.",
+      "quote": null
+    },
+    {
+      "id": "c11",
+      "kind": "fact",
+      "claim": "The Pixel 11 series launched in August with a price hike over the prior generation.",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027",
+      "source_date": "2027-01-01T16:49:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google states the August launch came with a price hike.",
+      "quote": null
+    },
+    {
+      "id": "c12",
+      "kind": "fact",
+      "claim": "Earlier reports had said the Pixel 11 would see a price hike in India; the US changes are described as a surprise, and the Pixel 10a and Watch 5 are not affected at this time.",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027",
+      "source_date": "2027-01-01T16:49:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google.",
+      "quote": null
+    },
+    {
+      "id": "c13",
+      "kind": "fact",
+      "claim": "Droid-Life noted Amazon prices are changing too, though not across all variants yet.",
+      "source_id": "s2",
+      "source_url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027",
+      "source_date": "2027-01-01T16:49:46+00:00",
+      "verification": "CREDIBLE_RUMOUR",
+      "evidence": "9to5Google.",
+      "quote": null
+    }
+  ],
+  "conflicts": [],
+  "media": {
+    "status": "none",
+    "note": "No hero media selected."
+  },
+  "sensitive": false
+}
